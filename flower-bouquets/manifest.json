@@ -1,0 +1,6656 @@
+[
+ {
+  "id": 1,
+  "file": "svg/bouquet-001.svg",
+  "name": "Secret Tropical Dome",
+  "layout": "Classic Dome",
+  "wrap": "vase",
+  "palette": "Tropical Punch",
+  "color_mode": "vertical ombre",
+  "focal": "ranunculus",
+  "flowers": [
+   "cherry blossom",
+   "lavender",
+   "ranunculus"
+  ],
+  "foliage": [
+   "olive",
+   "fern"
+  ],
+  "background": "rays",
+  "seed": 2041,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 2,
+  "file": "svg/bouquet-002.svg",
+  "name": "Starlit Vintage Tower",
+  "layout": "Grand Tower",
+  "wrap": "double",
+  "palette": "Vintage Rose",
+  "color_mode": "monochrome",
+  "focal": "rose",
+  "flowers": [
+   "cornflower",
+   "hydrangea",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "rays",
+  "seed": 2067,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 3,
+  "file": "svg/bouquet-003.svg",
+  "name": "Garden Nordic Heart",
+  "layout": "Sweetheart",
+  "wrap": "sleeve",
+  "palette": "Nordic Frost",
+  "color_mode": "rainbow sweep",
+  "focal": "dahlia",
+  "flowers": [
+   "baby's breath",
+   "cornflower",
+   "dahlia"
+  ],
+  "foliage": [
+   "berries",
+   "leaf",
+   "wheat"
+  ],
+  "background": "frame",
+  "seed": 2087,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 4,
+  "file": "svg/bouquet-004.svg",
+  "name": "Desert Plum Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "glass",
+  "palette": "Plum Velvet",
+  "color_mode": "rainbow sweep",
+  "focal": "poppy",
+  "flowers": [
+   "cosmos",
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "none",
+  "seed": 2090,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 5,
+  "file": "svg/bouquet-005.svg",
+  "name": "Moonlit Autumn Pyramid",
+  "layout": "Pyramid",
+  "wrap": "kraft",
+  "palette": "Autumn Ember",
+  "color_mode": "vertical ombre",
+  "focal": "peony",
+  "flowers": [
+   "carnation",
+   "cosmos",
+   "lavender",
+   "peony"
+  ],
+  "foliage": [
+   "wheat",
+   "berries"
+  ],
+  "background": "none",
+  "seed": 2091,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 6,
+  "file": "svg/bouquet-006.svg",
+  "name": "Silken Moonlit Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "ribbon",
+  "palette": "Moonlit Blues",
+  "color_mode": "rainbow sweep",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "lavender"
+  ],
+  "foliage": [
+   "grass",
+   "leaf"
+  ],
+  "background": "arch",
+  "seed": 2111,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 7,
+  "file": "svg/bouquet-007.svg",
+  "name": "Moonlit Cotton Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "double",
+  "palette": "Cotton Candy",
+  "color_mode": "mixed",
+  "focal": "carnation",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "cornflower",
+   "daisy"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "arch",
+  "seed": 2118,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 8,
+  "file": "svg/bouquet-008.svg",
+  "name": "Opal Coral Fan",
+  "layout": "Peacock Fan",
+  "wrap": "double",
+  "palette": "Coral Reef",
+  "color_mode": "rainbow sweep",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily",
+   "lavender",
+   "tulip"
+  ],
+  "foliage": [
+   "wheat",
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "arch",
+  "seed": 2132,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 9,
+  "file": "svg/bouquet-009.svg",
+  "name": "Moonlit Sunset Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "kraft",
+  "palette": "Sunset Dunes",
+  "color_mode": "radial ombre",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "cosmos",
+   "lavender",
+   "rose"
+  ],
+  "foliage": [
+   "leaf",
+   "berries",
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 2143,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 10,
+  "file": "svg/bouquet-010.svg",
+  "name": "Royal Berry Posy",
+  "layout": "Petite Posy",
+  "wrap": "glass",
+  "palette": "Berry Jam",
+  "color_mode": "monochrome",
+  "focal": "peony",
+  "flowers": [
+   "hydrangea",
+   "peony",
+   "poppy"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "dots",
+  "seed": 2151,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 11,
+  "file": "svg/bouquet-011.svg",
+  "name": "Crystal Pearl Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Pearl & Ink",
+  "color_mode": "vertical ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "baby's breath",
+   "chrysanthemum",
+   "cornflower"
+  ],
+  "foliage": [
+   "olive",
+   "wheat"
+  ],
+  "background": "stripes",
+  "seed": 2156,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 12,
+  "file": "svg/bouquet-012.svg",
+  "name": "Moonlit Terracotta Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Terracotta",
+  "color_mode": "radial ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum",
+   "daisy",
+   "lavender"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 2177,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 13,
+  "file": "svg/bouquet-013.svg",
+  "name": "Silken Berry Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Berry Jam",
+  "color_mode": "monochrome",
+  "focal": "lily",
+  "flowers": [
+   "lily",
+   "poppy"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "dots",
+  "seed": 2188,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 14,
+  "file": "svg/bouquet-014.svg",
+  "name": "Serene Pearl Solitaire",
+  "layout": "Solitaire",
+  "wrap": "glass",
+  "palette": "Pearl & Ink",
+  "color_mode": "vertical ombre",
+  "focal": "rose",
+  "flowers": [
+   "rose"
+  ],
+  "foliage": [
+   "wheat",
+   "fern",
+   "leaf"
+  ],
+  "background": "dots",
+  "seed": 2192,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 15,
+  "file": "svg/bouquet-015.svg",
+  "name": "Opal Wildflower Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Wildflower Meadow",
+  "color_mode": "mixed",
+  "focal": "lily",
+  "flowers": [
+   "cherry blossom",
+   "cornflower",
+   "lavender",
+   "lily"
+  ],
+  "foliage": [
+   "wheat",
+   "grass"
+  ],
+  "background": "sun",
+  "seed": 2199,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 16,
+  "file": "svg/bouquet-016.svg",
+  "name": "Dreamy Cherry Dome",
+  "layout": "Classic Dome",
+  "wrap": "sleeve",
+  "palette": "Cherry Blossom",
+  "color_mode": "monochrome",
+  "focal": "sunflower",
+  "flowers": [
+   "cherry blossom",
+   "lavender",
+   "sunflower"
+  ],
+  "foliage": [
+   "wheat",
+   "fern",
+   "berries"
+  ],
+  "background": "rays",
+  "seed": 2202,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 17,
+  "file": "svg/bouquet-017.svg",
+  "name": "Electric Pearl Tower",
+  "layout": "Grand Tower",
+  "wrap": "double",
+  "palette": "Pearl & Ink",
+  "color_mode": "mixed",
+  "focal": "lily",
+  "flowers": [
+   "cosmos",
+   "daisy",
+   "lavender",
+   "lily"
+  ],
+  "foliage": [
+   "wheat",
+   "leaf",
+   "grass"
+  ],
+  "background": "arch",
+  "seed": 2208,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 18,
+  "file": "svg/bouquet-018.svg",
+  "name": "Midnight Citrus Heart",
+  "layout": "Sweetheart",
+  "wrap": "kraft",
+  "palette": "Citrus Grove",
+  "color_mode": "vertical ombre",
+  "focal": "carnation",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "hydrangea"
+  ],
+  "foliage": [
+   "fern",
+   "eucalyptus"
+  ],
+  "background": "dots",
+  "seed": 2217,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 19,
+  "file": "svg/bouquet-019.svg",
+  "name": "Gilded Citrus Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "kraft",
+  "palette": "Citrus Grove",
+  "color_mode": "vertical ombre",
+  "focal": "carnation",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "cornflower",
+   "daisy"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "dots",
+  "seed": 2222,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 20,
+  "file": "svg/bouquet-020.svg",
+  "name": "Morning Citrus Pyramid",
+  "layout": "Pyramid",
+  "wrap": "vase",
+  "palette": "Citrus Grove",
+  "color_mode": "mixed",
+  "focal": "hydrangea",
+  "flowers": [
+   "anemone",
+   "hydrangea",
+   "lavender",
+   "rose"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 2228,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 21,
+  "file": "svg/bouquet-021.svg",
+  "name": "Radiant Electric Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "vase",
+  "palette": "Electric Neon",
+  "color_mode": "vertical ombre",
+  "focal": "ranunculus",
+  "flowers": [
+   "baby's breath",
+   "ranunculus",
+   "tulip"
+  ],
+  "foliage": [
+   "berries",
+   "wheat"
+  ],
+  "background": "rays",
+  "seed": 2249,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 22,
+  "file": "svg/bouquet-022.svg",
+  "name": "Lush Peacock Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "sleeve",
+  "palette": "Peacock",
+  "color_mode": "mixed",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "chrysanthemum",
+   "hydrangea"
+  ],
+  "foliage": [
+   "leaf",
+   "eucalyptus",
+   "fern"
+  ],
+  "background": "confetti",
+  "seed": 2271,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 23,
+  "file": "svg/bouquet-023.svg",
+  "name": "Starlit Emerald Fan",
+  "layout": "Peacock Fan",
+  "wrap": "newspaper",
+  "palette": "Emerald & Gold",
+  "color_mode": "rainbow sweep",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cornflower",
+   "craspedia",
+   "ranunculus"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "sun",
+  "seed": 2279,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 24,
+  "file": "svg/bouquet-024.svg",
+  "name": "Painted Ivory Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "double",
+  "palette": "Ivory Monochrome",
+  "color_mode": "rainbow sweep",
+  "focal": "rose",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "rose"
+  ],
+  "foliage": [
+   "wheat",
+   "eucalyptus"
+  ],
+  "background": "frame",
+  "seed": 2304,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 25,
+  "file": "svg/bouquet-025.svg",
+  "name": "Gilded Sunset Posy",
+  "layout": "Petite Posy",
+  "wrap": "glass",
+  "palette": "Sunset Dunes",
+  "color_mode": "mixed",
+  "focal": "hydrangea",
+  "flowers": [
+   "hydrangea",
+   "lavender",
+   "ranunculus"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 2329,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 26,
+  "file": "svg/bouquet-026.svg",
+  "name": "Enchanted Vintage Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Vintage Rose",
+  "color_mode": "monochrome",
+  "focal": "lily",
+  "flowers": [
+   "baby's breath",
+   "lily",
+   "tulip"
+  ],
+  "foliage": [
+   "grass",
+   "fern"
+  ],
+  "background": "none",
+  "seed": 2345,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 27,
+  "file": "svg/bouquet-027.svg",
+  "name": "Velvet Emerald Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Emerald & Gold",
+  "color_mode": "radial ombre",
+  "focal": "tulip",
+  "flowers": [
+   "anemone",
+   "craspedia",
+   "tulip"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "wheat"
+  ],
+  "background": "frame",
+  "seed": 2358,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 28,
+  "file": "svg/bouquet-028.svg",
+  "name": "Velvet Citrus Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Citrus Grove",
+  "color_mode": "rainbow sweep",
+  "focal": "rose",
+  "flowers": [
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "rays",
+  "seed": 2361,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 29,
+  "file": "svg/bouquet-029.svg",
+  "name": "Sugared Coral Solitaire",
+  "layout": "Solitaire",
+  "wrap": "glass",
+  "palette": "Coral Reef",
+  "color_mode": "rainbow sweep",
+  "focal": "peony",
+  "flowers": [
+   "peony"
+  ],
+  "foliage": [
+   "olive",
+   "eucalyptus",
+   "berries"
+  ],
+  "background": "stripes",
+  "seed": 2378,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 30,
+  "file": "svg/bouquet-030.svg",
+  "name": "Secret Blush Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Blush & Sage",
+  "color_mode": "vertical ombre",
+  "focal": "lily",
+  "flowers": [
+   "cornflower",
+   "lavender",
+   "lily"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "confetti",
+  "seed": 2387,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 31,
+  "file": "svg/bouquet-031.svg",
+  "name": "Rustic Sunset Dome",
+  "layout": "Classic Dome",
+  "wrap": "glass",
+  "palette": "Sunset Dunes",
+  "color_mode": "radial ombre",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cornflower",
+   "craspedia",
+   "daisy"
+  ],
+  "foliage": [
+   "grass",
+   "leaf",
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 2393,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 32,
+  "file": "svg/bouquet-032.svg",
+  "name": "Royal Electric Tower",
+  "layout": "Grand Tower",
+  "wrap": "glass",
+  "palette": "Electric Neon",
+  "color_mode": "monochrome",
+  "focal": "carnation",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "rose"
+  ],
+  "foliage": [
+   "leaf",
+   "berries",
+   "eucalyptus"
+  ],
+  "background": "arch",
+  "seed": 2397,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 33,
+  "file": "svg/bouquet-033.svg",
+  "name": "Rustic Desert Heart",
+  "layout": "Sweetheart",
+  "wrap": "double",
+  "palette": "Desert Saffron",
+  "color_mode": "rainbow sweep",
+  "focal": "hydrangea",
+  "flowers": [
+   "calla lily",
+   "hydrangea",
+   "rose"
+  ],
+  "foliage": [
+   "fern",
+   "berries"
+  ],
+  "background": "confetti",
+  "seed": 2462,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 34,
+  "file": "svg/bouquet-034.svg",
+  "name": "Gilded Midnight Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "kraft",
+  "palette": "Midnight Garden",
+  "color_mode": "rainbow sweep",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "cosmos",
+   "hydrangea"
+  ],
+  "foliage": [
+   "grass",
+   "leaf",
+   "berries"
+  ],
+  "background": "rays",
+  "seed": 2467,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 35,
+  "file": "svg/bouquet-035.svg",
+  "name": "Starlit Cherry Pyramid",
+  "layout": "Pyramid",
+  "wrap": "sleeve",
+  "palette": "Cherry Blossom",
+  "color_mode": "radial ombre",
+  "focal": "tulip",
+  "flowers": [
+   "cosmos",
+   "lavender",
+   "tulip"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "arch",
+  "seed": 2468,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 36,
+  "file": "svg/bouquet-036.svg",
+  "name": "Radiant Nordic Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "ribbon",
+  "palette": "Nordic Frost",
+  "color_mode": "mixed",
+  "focal": "peony",
+  "flowers": [
+   "calla lily",
+   "lavender",
+   "peony",
+   "tulip"
+  ],
+  "foliage": [
+   "grass",
+   "wheat",
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 2473,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 37,
+  "file": "svg/bouquet-037.svg",
+  "name": "Wild Nordic Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "double",
+  "palette": "Nordic Frost",
+  "color_mode": "mixed",
+  "focal": "peony",
+  "flowers": [
+   "carnation",
+   "cherry blossom",
+   "hydrangea",
+   "peony"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "dots",
+  "seed": 2479,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 38,
+  "file": "svg/bouquet-038.svg",
+  "name": "Garden Lavender Fan",
+  "layout": "Peacock Fan",
+  "wrap": "vase",
+  "palette": "Lavender Fields",
+  "color_mode": "rainbow sweep",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily",
+   "cornflower",
+   "craspedia"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "stripes",
+  "seed": 2497,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 39,
+  "file": "svg/bouquet-039.svg",
+  "name": "Moonlit Berry Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "double",
+  "palette": "Berry Jam",
+  "color_mode": "vertical ombre",
+  "focal": "peony",
+  "flowers": [
+   "craspedia",
+   "peony",
+   "ranunculus"
+  ],
+  "foliage": [
+   "olive",
+   "leaf",
+   "fern"
+  ],
+  "background": "dots",
+  "seed": 2510,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 40,
+  "file": "svg/bouquet-040.svg",
+  "name": "Gilded Emerald Posy",
+  "layout": "Petite Posy",
+  "wrap": "vase",
+  "palette": "Emerald & Gold",
+  "color_mode": "mixed",
+  "focal": "orchid",
+  "flowers": [
+   "carnation",
+   "cosmos",
+   "hydrangea",
+   "orchid"
+  ],
+  "foliage": [
+   "wheat",
+   "fern"
+  ],
+  "background": "frame",
+  "seed": 2515,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 41,
+  "file": "svg/bouquet-041.svg",
+  "name": "Wild Wildflower Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Wildflower Meadow",
+  "color_mode": "mixed",
+  "focal": "sunflower",
+  "flowers": [
+   "lavender",
+   "ranunculus",
+   "sunflower"
+  ],
+  "foliage": [
+   "leaf",
+   "wheat"
+  ],
+  "background": "frame",
+  "seed": 2524,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 42,
+  "file": "svg/bouquet-042.svg",
+  "name": "Crystal Tropical Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Tropical Punch",
+  "color_mode": "monochrome",
+  "focal": "carnation",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "carnation",
+   "cornflower"
+  ],
+  "foliage": [
+   "wheat",
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 2531,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 43,
+  "file": "svg/bouquet-043.svg",
+  "name": "Enchanted Cherry Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Cherry Blossom",
+  "color_mode": "mixed",
+  "focal": "orchid",
+  "flowers": [
+   "daisy",
+   "orchid",
+   "tulip"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "confetti",
+  "seed": 2548,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 44,
+  "file": "svg/bouquet-044.svg",
+  "name": "Moonlit Arabian Solitaire",
+  "layout": "Solitaire",
+  "wrap": "vase",
+  "palette": "Arabian Nights",
+  "color_mode": "monochrome",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum"
+  ],
+  "foliage": [
+   "berries",
+   "grass"
+  ],
+  "background": "sun",
+  "seed": 2550,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 45,
+  "file": "svg/bouquet-045.svg",
+  "name": "Secret Lavender Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Lavender Fields",
+  "color_mode": "rainbow sweep",
+  "focal": "hydrangea",
+  "flowers": [
+   "carnation",
+   "cornflower",
+   "craspedia",
+   "hydrangea"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "frame",
+  "seed": 2561,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 46,
+  "file": "svg/bouquet-046.svg",
+  "name": "Morning Cotton Dome",
+  "layout": "Classic Dome",
+  "wrap": "newspaper",
+  "palette": "Cotton Candy",
+  "color_mode": "vertical ombre",
+  "focal": "sunflower",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "sunflower",
+   "tulip"
+  ],
+  "foliage": [
+   "fern",
+   "grass"
+  ],
+  "background": "arch",
+  "seed": 2572,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 47,
+  "file": "svg/bouquet-047.svg",
+  "name": "Wild Sunset Tower",
+  "layout": "Grand Tower",
+  "wrap": "vase",
+  "palette": "Sunset Dunes",
+  "color_mode": "mixed",
+  "focal": "rose",
+  "flowers": [
+   "carnation",
+   "cherry blossom",
+   "craspedia",
+   "rose"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "dots",
+  "seed": 2580,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 48,
+  "file": "svg/bouquet-048.svg",
+  "name": "Dreamy Peacock Heart",
+  "layout": "Sweetheart",
+  "wrap": "sleeve",
+  "palette": "Peacock",
+  "color_mode": "rainbow sweep",
+  "focal": "lily",
+  "flowers": [
+   "calla lily",
+   "cosmos",
+   "craspedia",
+   "lily"
+  ],
+  "foliage": [
+   "wheat",
+   "berries",
+   "olive"
+  ],
+  "background": "arch",
+  "seed": 2581,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 49,
+  "file": "svg/bouquet-049.svg",
+  "name": "Dusky Terracotta Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "ribbon",
+  "palette": "Terracotta",
+  "color_mode": "mixed",
+  "focal": "lily",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "carnation",
+   "lily"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "fern"
+  ],
+  "background": "sun",
+  "seed": 2607,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 50,
+  "file": "svg/bouquet-050.svg",
+  "name": "Ocean Autumn Pyramid",
+  "layout": "Pyramid",
+  "wrap": "double",
+  "palette": "Autumn Ember",
+  "color_mode": "radial ombre",
+  "focal": "rose",
+  "flowers": [
+   "craspedia",
+   "poppy",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "sun",
+  "seed": 2613,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 51,
+  "file": "svg/bouquet-051.svg",
+  "name": "Starlit Electric Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "newspaper",
+  "palette": "Electric Neon",
+  "color_mode": "mixed",
+  "focal": "lily",
+  "flowers": [
+   "baby's breath",
+   "lily",
+   "poppy"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "rays",
+  "seed": 2647,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 52,
+  "file": "svg/bouquet-052.svg",
+  "name": "Starlit Coral Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "basket",
+  "palette": "Coral Reef",
+  "color_mode": "mixed",
+  "focal": "poppy",
+  "flowers": [
+   "cosmos",
+   "craspedia",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "frame",
+  "seed": 2654,
+  "wrap_label": "Woven basket"
+ },
+ {
+  "id": 53,
+  "file": "svg/bouquet-053.svg",
+  "name": "Lush Peacock Fan",
+  "layout": "Peacock Fan",
+  "wrap": "vase",
+  "palette": "Peacock",
+  "color_mode": "monochrome",
+  "focal": "protea",
+  "flowers": [
+   "cherry blossom",
+   "cosmos",
+   "craspedia",
+   "protea"
+  ],
+  "foliage": [
+   "grass",
+   "wheat",
+   "eucalyptus"
+  ],
+  "background": "sun",
+  "seed": 2687,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 54,
+  "file": "svg/bouquet-054.svg",
+  "name": "Enchanted Cotton Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "vase",
+  "palette": "Cotton Candy",
+  "color_mode": "monochrome",
+  "focal": "rose",
+  "flowers": [
+   "hydrangea",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "leaf",
+   "grass"
+  ],
+  "background": "arch",
+  "seed": 2699,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 55,
+  "file": "svg/bouquet-055.svg",
+  "name": "Radiant Golden Posy",
+  "layout": "Petite Posy",
+  "wrap": "teacup",
+  "palette": "Golden Hour",
+  "color_mode": "radial ombre",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "cherry blossom",
+   "hydrangea",
+   "ranunculus"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "none",
+  "seed": 2704,
+  "wrap_label": "Teacup"
+ },
+ {
+  "id": 56,
+  "file": "svg/bouquet-056.svg",
+  "name": "Silken Wildflower Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Wildflower Meadow",
+  "color_mode": "radial ombre",
+  "focal": "peony",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "peony"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 2706,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 57,
+  "file": "svg/bouquet-057.svg",
+  "name": "Ocean Cotton Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Cotton Candy",
+  "color_mode": "mixed",
+  "focal": "tulip",
+  "flowers": [
+   "daisy",
+   "hydrangea",
+   "tulip"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "frame",
+  "seed": 2715,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 58,
+  "file": "svg/bouquet-058.svg",
+  "name": "Dreamy Mint Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Mint Sorbet",
+  "color_mode": "mixed",
+  "focal": "dahlia",
+  "flowers": [
+   "cosmos",
+   "dahlia",
+   "tulip"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "stripes",
+  "seed": 2719,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 59,
+  "file": "svg/bouquet-059.svg",
+  "name": "Velvet Terracotta Solitaire",
+  "layout": "Solitaire",
+  "wrap": "bottle",
+  "palette": "Terracotta",
+  "color_mode": "radial ombre",
+  "focal": "dahlia",
+  "flowers": [
+   "dahlia"
+  ],
+  "foliage": [
+   "wheat",
+   "eucalyptus",
+   "olive"
+  ],
+  "background": "rays",
+  "seed": 2723,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 60,
+  "file": "svg/bouquet-060.svg",
+  "name": "Desert Tropical Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Tropical Punch",
+  "color_mode": "mixed",
+  "focal": "rose",
+  "flowers": [
+   "anemone",
+   "craspedia",
+   "rose"
+  ],
+  "foliage": [
+   "olive",
+   "eucalyptus",
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 2741,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 61,
+  "file": "svg/bouquet-061.svg",
+  "name": "Secret Emerald Dome",
+  "layout": "Classic Dome",
+  "wrap": "kraft",
+  "palette": "Emerald & Gold",
+  "color_mode": "rainbow sweep",
+  "focal": "rose",
+  "flowers": [
+   "cosmos",
+   "hydrangea",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "berries",
+   "leaf",
+   "fern"
+  ],
+  "background": "rays",
+  "seed": 2793,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 62,
+  "file": "svg/bouquet-062.svg",
+  "name": "Electric Coral Tower",
+  "layout": "Grand Tower",
+  "wrap": "newspaper",
+  "palette": "Coral Reef",
+  "color_mode": "rainbow sweep",
+  "focal": "rose",
+  "flowers": [
+   "daisy",
+   "lavender",
+   "rose"
+  ],
+  "foliage": [
+   "leaf",
+   "berries"
+  ],
+  "background": "stripes",
+  "seed": 2818,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 63,
+  "file": "svg/bouquet-063.svg",
+  "name": "Enchanted Lavender Heart",
+  "layout": "Sweetheart",
+  "wrap": "double",
+  "palette": "Lavender Fields",
+  "color_mode": "radial ombre",
+  "focal": "sunflower",
+  "flowers": [
+   "lavender",
+   "poppy",
+   "rose",
+   "sunflower"
+  ],
+  "foliage": [
+   "fern",
+   "berries"
+  ],
+  "background": "none",
+  "seed": 2825,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 64,
+  "file": "svg/bouquet-064.svg",
+  "name": "Dreamy Citrus Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "kraft",
+  "palette": "Citrus Grove",
+  "color_mode": "rainbow sweep",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "carnation",
+   "tulip"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "frame",
+  "seed": 2835,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 65,
+  "file": "svg/bouquet-065.svg",
+  "name": "Crystal Coral Pyramid",
+  "layout": "Pyramid",
+  "wrap": "vase",
+  "palette": "Coral Reef",
+  "color_mode": "radial ombre",
+  "focal": "ranunculus",
+  "flowers": [
+   "cosmos",
+   "lavender",
+   "ranunculus",
+   "rose"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "stripes",
+  "seed": 2837,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 66,
+  "file": "svg/bouquet-066.svg",
+  "name": "Velvet Electric Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "vase",
+  "palette": "Electric Neon",
+  "color_mode": "radial ombre",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "lavender",
+   "rose"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "arch",
+  "seed": 2841,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 67,
+  "file": "svg/bouquet-067.svg",
+  "name": "Velvet Terracotta Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "basket",
+  "palette": "Terracotta",
+  "color_mode": "vertical ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "anemone",
+   "chrysanthemum",
+   "cornflower",
+   "lavender"
+  ],
+  "foliage": [
+   "grass",
+   "wheat",
+   "eucalyptus"
+  ],
+  "background": "frame",
+  "seed": 2870,
+  "wrap_label": "Woven basket"
+ },
+ {
+  "id": 68,
+  "file": "svg/bouquet-068.svg",
+  "name": "Wild Pearl Fan",
+  "layout": "Peacock Fan",
+  "wrap": "double",
+  "palette": "Pearl & Ink",
+  "color_mode": "rainbow sweep",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "calla lily",
+   "daisy",
+   "lavender"
+  ],
+  "foliage": [
+   "fern",
+   "grass",
+   "olive"
+  ],
+  "background": "arch",
+  "seed": 2880,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 69,
+  "file": "svg/bouquet-069.svg",
+  "name": "Hidden Plum Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "ribbon",
+  "palette": "Plum Velvet",
+  "color_mode": "monochrome",
+  "focal": "peony",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "calla lily",
+   "peony"
+  ],
+  "foliage": [
+   "wheat",
+   "eucalyptus",
+   "olive"
+  ],
+  "background": "confetti",
+  "seed": 2889,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 70,
+  "file": "svg/bouquet-070.svg",
+  "name": "Opal Arabian Posy",
+  "layout": "Petite Posy",
+  "wrap": "glass",
+  "palette": "Arabian Nights",
+  "color_mode": "rainbow sweep",
+  "focal": "tulip",
+  "flowers": [
+   "anemone",
+   "hydrangea",
+   "tulip"
+  ],
+  "foliage": [
+   "olive",
+   "wheat",
+   "eucalyptus"
+  ],
+  "background": "sun",
+  "seed": 2894,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 71,
+  "file": "svg/bouquet-071.svg",
+  "name": "Amber Arabian Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Arabian Nights",
+  "color_mode": "vertical ombre",
+  "focal": "orchid",
+  "flowers": [
+   "cosmos",
+   "hydrangea",
+   "orchid",
+   "ranunculus"
+  ],
+  "foliage": [
+   "fern",
+   "wheat",
+   "berries"
+  ],
+  "background": "stripes",
+  "seed": 2905,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 72,
+  "file": "svg/bouquet-072.svg",
+  "name": "Morning Autumn Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Autumn Ember",
+  "color_mode": "mixed",
+  "focal": "poppy",
+  "flowers": [
+   "lavender",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "stripes",
+  "seed": 2908,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 73,
+  "file": "svg/bouquet-073.svg",
+  "name": "Midnight Mint Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Mint Sorbet",
+  "color_mode": "rainbow sweep",
+  "focal": "orchid",
+  "flowers": [
+   "calla lily",
+   "orchid",
+   "poppy"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 2923,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 74,
+  "file": "svg/bouquet-074.svg",
+  "name": "Dusky Midnight Solitaire",
+  "layout": "Solitaire",
+  "wrap": "vase",
+  "palette": "Midnight Garden",
+  "color_mode": "monochrome",
+  "focal": "anemone",
+  "flowers": [
+   "anemone"
+  ],
+  "foliage": [
+   "leaf",
+   "eucalyptus",
+   "fern"
+  ],
+  "background": "arch",
+  "seed": 2972,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 75,
+  "file": "svg/bouquet-075.svg",
+  "name": "Starlit Golden Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Golden Hour",
+  "color_mode": "vertical ombre",
+  "focal": "lily",
+  "flowers": [
+   "lavender",
+   "lily",
+   "poppy"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 2989,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 76,
+  "file": "svg/bouquet-076.svg",
+  "name": "Dreamy Nordic Dome",
+  "layout": "Classic Dome",
+  "wrap": "kraft",
+  "palette": "Nordic Frost",
+  "color_mode": "radial ombre",
+  "focal": "poppy",
+  "flowers": [
+   "lavender",
+   "poppy",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "wheat",
+   "leaf"
+  ],
+  "background": "sun",
+  "seed": 2997,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 77,
+  "file": "svg/bouquet-077.svg",
+  "name": "Velvet Terracotta Tower",
+  "layout": "Grand Tower",
+  "wrap": "ribbon",
+  "palette": "Terracotta",
+  "color_mode": "vertical ombre",
+  "focal": "carnation",
+  "flowers": [
+   "anemone",
+   "carnation",
+   "hydrangea"
+  ],
+  "foliage": [
+   "leaf",
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 3014,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 78,
+  "file": "svg/bouquet-078.svg",
+  "name": "Painted Mint Heart",
+  "layout": "Sweetheart",
+  "wrap": "kraft",
+  "palette": "Mint Sorbet",
+  "color_mode": "radial ombre",
+  "focal": "ranunculus",
+  "flowers": [
+   "hydrangea",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "olive",
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "stripes",
+  "seed": 3024,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 79,
+  "file": "svg/bouquet-079.svg",
+  "name": "Garden Berry Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "ribbon",
+  "palette": "Berry Jam",
+  "color_mode": "mixed",
+  "focal": "rose",
+  "flowers": [
+   "anemone",
+   "carnation",
+   "hydrangea",
+   "rose"
+  ],
+  "foliage": [
+   "fern",
+   "grass"
+  ],
+  "background": "dots",
+  "seed": 3030,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 80,
+  "file": "svg/bouquet-080.svg",
+  "name": "Crystal Wildflower Pyramid",
+  "layout": "Pyramid",
+  "wrap": "double",
+  "palette": "Wildflower Meadow",
+  "color_mode": "monochrome",
+  "focal": "hydrangea",
+  "flowers": [
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "fern",
+   "grass",
+   "eucalyptus"
+  ],
+  "background": "dots",
+  "seed": 3045,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 81,
+  "file": "svg/bouquet-081.svg",
+  "name": "Velvet Cherry Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "vase",
+  "palette": "Cherry Blossom",
+  "color_mode": "monochrome",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "baby's breath",
+   "chrysanthemum",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "frame",
+  "seed": 3047,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 82,
+  "file": "svg/bouquet-082.svg",
+  "name": "Desert Lavender Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "vase",
+  "palette": "Lavender Fields",
+  "color_mode": "monochrome",
+  "focal": "poppy",
+  "flowers": [
+   "baby's breath",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "confetti",
+  "seed": 3090,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 83,
+  "file": "svg/bouquet-083.svg",
+  "name": "Enchanted Terracotta Fan",
+  "layout": "Peacock Fan",
+  "wrap": "double",
+  "palette": "Terracotta",
+  "color_mode": "vertical ombre",
+  "focal": "hydrangea",
+  "flowers": [
+   "cosmos",
+   "craspedia",
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "leaf",
+   "berries",
+   "wheat"
+  ],
+  "background": "frame",
+  "seed": 3100,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 84,
+  "file": "svg/bouquet-084.svg",
+  "name": "Fiery Autumn Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "kraft",
+  "palette": "Autumn Ember",
+  "color_mode": "rainbow sweep",
+  "focal": "rose",
+  "flowers": [
+   "cherry blossom",
+   "hydrangea",
+   "ranunculus",
+   "rose"
+  ],
+  "foliage": [
+   "olive",
+   "leaf",
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 3111,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 85,
+  "file": "svg/bouquet-085.svg",
+  "name": "Dusky Blush Posy",
+  "layout": "Petite Posy",
+  "wrap": "glass",
+  "palette": "Blush & Sage",
+  "color_mode": "vertical ombre",
+  "focal": "rose",
+  "flowers": [
+   "cherry blossom",
+   "lavender",
+   "rose"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "berries",
+   "leaf"
+  ],
+  "background": "sun",
+  "seed": 3131,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 86,
+  "file": "svg/bouquet-086.svg",
+  "name": "Serene Peacock Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Peacock",
+  "color_mode": "rainbow sweep",
+  "focal": "hydrangea",
+  "flowers": [
+   "baby's breath",
+   "daisy",
+   "hydrangea"
+  ],
+  "foliage": [
+   "olive",
+   "wheat",
+   "eucalyptus"
+  ],
+  "background": "arch",
+  "seed": 3142,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 87,
+  "file": "svg/bouquet-087.svg",
+  "name": "Morning Mint Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Mint Sorbet",
+  "color_mode": "rainbow sweep",
+  "focal": "peony",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "cosmos",
+   "peony"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "frame",
+  "seed": 3150,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 88,
+  "file": "svg/bouquet-088.svg",
+  "name": "Dreamy Arabian Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Arabian Nights",
+  "color_mode": "mixed",
+  "focal": "orchid",
+  "flowers": [
+   "daisy",
+   "orchid"
+  ],
+  "foliage": [
+   "leaf",
+   "eucalyptus",
+   "berries"
+  ],
+  "background": "sun",
+  "seed": 3173,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 89,
+  "file": "svg/bouquet-089.svg",
+  "name": "Dreamy Citrus Solitaire",
+  "layout": "Solitaire",
+  "wrap": "bottle",
+  "palette": "Citrus Grove",
+  "color_mode": "monochrome",
+  "focal": "hydrangea",
+  "flowers": [
+   "hydrangea"
+  ],
+  "foliage": [
+   "olive",
+   "wheat"
+  ],
+  "background": "stripes",
+  "seed": 3182,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 90,
+  "file": "svg/bouquet-090.svg",
+  "name": "Crystal Emerald Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Emerald & Gold",
+  "color_mode": "monochrome",
+  "focal": "peony",
+  "flowers": [
+   "lavender",
+   "peony",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "wheat",
+   "olive",
+   "fern"
+  ],
+  "background": "dots",
+  "seed": 3189,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 91,
+  "file": "svg/bouquet-091.svg",
+  "name": "Midnight Blush Dome",
+  "layout": "Classic Dome",
+  "wrap": "sleeve",
+  "palette": "Blush & Sage",
+  "color_mode": "vertical ombre",
+  "focal": "poppy",
+  "flowers": [
+   "cornflower",
+   "craspedia",
+   "poppy"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "sun",
+  "seed": 3211,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 92,
+  "file": "svg/bouquet-092.svg",
+  "name": "Tender Desert Tower",
+  "layout": "Grand Tower",
+  "wrap": "kraft",
+  "palette": "Desert Saffron",
+  "color_mode": "monochrome",
+  "focal": "carnation",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "cosmos",
+   "craspedia"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "leaf",
+   "fern"
+  ],
+  "background": "dots",
+  "seed": 3232,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 93,
+  "file": "svg/bouquet-093.svg",
+  "name": "Gilded Nordic Heart",
+  "layout": "Sweetheart",
+  "wrap": "sleeve",
+  "palette": "Nordic Frost",
+  "color_mode": "monochrome",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cosmos",
+   "craspedia"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 3244,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 94,
+  "file": "svg/bouquet-094.svg",
+  "name": "Crystal Lavender Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "vase",
+  "palette": "Lavender Fields",
+  "color_mode": "mixed",
+  "focal": "dahlia",
+  "flowers": [
+   "anemone",
+   "dahlia",
+   "lavender",
+   "ranunculus"
+  ],
+  "foliage": [
+   "berries",
+   "eucalyptus"
+  ],
+  "background": "none",
+  "seed": 3278,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 95,
+  "file": "svg/bouquet-095.svg",
+  "name": "Gilded Wildflower Pyramid",
+  "layout": "Pyramid",
+  "wrap": "kraft",
+  "palette": "Wildflower Meadow",
+  "color_mode": "monochrome",
+  "focal": "peony",
+  "flowers": [
+   "anemone",
+   "craspedia",
+   "peony"
+  ],
+  "foliage": [
+   "leaf",
+   "wheat"
+  ],
+  "background": "frame",
+  "seed": 3296,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 96,
+  "file": "svg/bouquet-096.svg",
+  "name": "Gilded Lavender Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "glass",
+  "palette": "Lavender Fields",
+  "color_mode": "radial ombre",
+  "focal": "rose",
+  "flowers": [
+   "calla lily",
+   "craspedia",
+   "rose"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "stripes",
+  "seed": 3310,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 97,
+  "file": "svg/bouquet-097.svg",
+  "name": "Wild Lavender Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "sleeve",
+  "palette": "Lavender Fields",
+  "color_mode": "radial ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum",
+   "hydrangea",
+   "ranunculus"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "wheat"
+  ],
+  "background": "rays",
+  "seed": 3385,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 98,
+  "file": "svg/bouquet-098.svg",
+  "name": "Garden Nordic Fan",
+  "layout": "Peacock Fan",
+  "wrap": "kraft",
+  "palette": "Nordic Frost",
+  "color_mode": "radial ombre",
+  "focal": "orchid",
+  "flowers": [
+   "cosmos",
+   "hydrangea",
+   "orchid",
+   "rose"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "frame",
+  "seed": 3412,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 99,
+  "file": "svg/bouquet-099.svg",
+  "name": "Midnight Lavender Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "vase",
+  "palette": "Lavender Fields",
+  "color_mode": "mixed",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "calla lily",
+   "hydrangea"
+  ],
+  "foliage": [
+   "berries",
+   "fern",
+   "wheat"
+  ],
+  "background": "stripes",
+  "seed": 3490,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 100,
+  "file": "svg/bouquet-100.svg",
+  "name": "Moonlit Arabian Posy",
+  "layout": "Petite Posy",
+  "wrap": "glass",
+  "palette": "Arabian Nights",
+  "color_mode": "vertical ombre",
+  "focal": "carnation",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "wheat",
+   "berries"
+  ],
+  "background": "confetti",
+  "seed": 3496,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 101,
+  "file": "svg/bouquet-101.svg",
+  "name": "Electric Cotton Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Cotton Candy",
+  "color_mode": "vertical ombre",
+  "focal": "dahlia",
+  "flowers": [
+   "anemone",
+   "carnation",
+   "dahlia",
+   "hydrangea"
+  ],
+  "foliage": [
+   "berries",
+   "olive",
+   "grass"
+  ],
+  "background": "none",
+  "seed": 3497,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 102,
+  "file": "svg/bouquet-102.svg",
+  "name": "Sugared Berry Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Berry Jam",
+  "color_mode": "mixed",
+  "focal": "orchid",
+  "flowers": [
+   "carnation",
+   "cornflower",
+   "lavender",
+   "orchid"
+  ],
+  "foliage": [
+   "leaf",
+   "olive",
+   "grass"
+  ],
+  "background": "rays",
+  "seed": 3540,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 103,
+  "file": "svg/bouquet-103.svg",
+  "name": "Midnight Berry Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Berry Jam",
+  "color_mode": "mixed",
+  "focal": "ranunculus",
+  "flowers": [
+   "ranunculus",
+   "tulip"
+  ],
+  "foliage": [
+   "fern",
+   "berries",
+   "leaf"
+  ],
+  "background": "sun",
+  "seed": 3551,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 104,
+  "file": "svg/bouquet-104.svg",
+  "name": "Opal Nordic Solitaire",
+  "layout": "Solitaire",
+  "wrap": "vase",
+  "palette": "Nordic Frost",
+  "color_mode": "radial ombre",
+  "focal": "rose",
+  "flowers": [
+   "rose"
+  ],
+  "foliage": [
+   "fern",
+   "berries",
+   "grass"
+  ],
+  "background": "none",
+  "seed": 3555,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 105,
+  "file": "svg/bouquet-105.svg",
+  "name": "Whispering Nordic Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Nordic Frost",
+  "color_mode": "mixed",
+  "focal": "peony",
+  "flowers": [
+   "hydrangea",
+   "peony",
+   "ranunculus",
+   "tulip"
+  ],
+  "foliage": [
+   "olive",
+   "berries"
+  ],
+  "background": "arch",
+  "seed": 3557,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 106,
+  "file": "svg/bouquet-106.svg",
+  "name": "Royal Ivory Dome",
+  "layout": "Classic Dome",
+  "wrap": "glass",
+  "palette": "Ivory Monochrome",
+  "color_mode": "mixed",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum",
+   "cosmos",
+   "lavender",
+   "ranunculus"
+  ],
+  "foliage": [
+   "olive",
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 3570,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 107,
+  "file": "svg/bouquet-107.svg",
+  "name": "Radiant Nordic Tower",
+  "layout": "Grand Tower",
+  "wrap": "glass",
+  "palette": "Nordic Frost",
+  "color_mode": "monochrome",
+  "focal": "poppy",
+  "flowers": [
+   "baby's breath",
+   "cosmos",
+   "poppy"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "none",
+  "seed": 3578,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 108,
+  "file": "svg/bouquet-108.svg",
+  "name": "Enchanted Plum Heart",
+  "layout": "Sweetheart",
+  "wrap": "sleeve",
+  "palette": "Plum Velvet",
+  "color_mode": "vertical ombre",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "lavender",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "grass",
+   "fern",
+   "eucalyptus"
+  ],
+  "background": "arch",
+  "seed": 3588,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 109,
+  "file": "svg/bouquet-109.svg",
+  "name": "Ocean Golden Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "ribbon",
+  "palette": "Golden Hour",
+  "color_mode": "vertical ombre",
+  "focal": "hydrangea",
+  "flowers": [
+   "craspedia",
+   "daisy",
+   "hydrangea"
+  ],
+  "foliage": [
+   "grass",
+   "leaf",
+   "eucalyptus"
+  ],
+  "background": "sun",
+  "seed": 3600,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 110,
+  "file": "svg/bouquet-110.svg",
+  "name": "Serene Midnight Pyramid",
+  "layout": "Pyramid",
+  "wrap": "sleeve",
+  "palette": "Midnight Garden",
+  "color_mode": "vertical ombre",
+  "focal": "orchid",
+  "flowers": [
+   "daisy",
+   "lavender",
+   "orchid"
+  ],
+  "foliage": [
+   "leaf",
+   "eucalyptus"
+  ],
+  "background": "frame",
+  "seed": 3614,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 111,
+  "file": "svg/bouquet-111.svg",
+  "name": "Crystal Coral Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "vase",
+  "palette": "Coral Reef",
+  "color_mode": "radial ombre",
+  "focal": "hydrangea",
+  "flowers": [
+   "craspedia",
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "grass",
+   "wheat"
+  ],
+  "background": "frame",
+  "seed": 3621,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 112,
+  "file": "svg/bouquet-112.svg",
+  "name": "Dusky Electric Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "double",
+  "palette": "Electric Neon",
+  "color_mode": "vertical ombre",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily",
+   "daisy",
+   "hydrangea"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "confetti",
+  "seed": 3640,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 113,
+  "file": "svg/bouquet-113.svg",
+  "name": "Lush Wildflower Fan",
+  "layout": "Peacock Fan",
+  "wrap": "ribbon",
+  "palette": "Wildflower Meadow",
+  "color_mode": "radial ombre",
+  "focal": "poppy",
+  "flowers": [
+   "baby's breath",
+   "cherry blossom",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "confetti",
+  "seed": 3647,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 114,
+  "file": "svg/bouquet-114.svg",
+  "name": "Opal Vintage Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "double",
+  "palette": "Vintage Rose",
+  "color_mode": "radial ombre",
+  "focal": "protea",
+  "flowers": [
+   "craspedia",
+   "protea",
+   "ranunculus"
+  ],
+  "foliage": [
+   "fern",
+   "leaf"
+  ],
+  "background": "dots",
+  "seed": 3657,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 115,
+  "file": "svg/bouquet-115.svg",
+  "name": "Fiery Citrus Posy",
+  "layout": "Petite Posy",
+  "wrap": "teacup",
+  "palette": "Citrus Grove",
+  "color_mode": "radial ombre",
+  "focal": "ranunculus",
+  "flowers": [
+   "cornflower",
+   "daisy",
+   "hydrangea",
+   "ranunculus"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "dots",
+  "seed": 3678,
+  "wrap_label": "Teacup"
+ },
+ {
+  "id": 116,
+  "file": "svg/bouquet-116.svg",
+  "name": "Silken Blush Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Blush & Sage",
+  "color_mode": "mixed",
+  "focal": "peony",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "peony",
+   "ranunculus"
+  ],
+  "foliage": [
+   "berries",
+   "wheat",
+   "grass"
+  ],
+  "background": "dots",
+  "seed": 3684,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 117,
+  "file": "svg/bouquet-117.svg",
+  "name": "Secret Cherry Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Cherry Blossom",
+  "color_mode": "radial ombre",
+  "focal": "poppy",
+  "flowers": [
+   "craspedia",
+   "poppy",
+   "ranunculus",
+   "rose"
+  ],
+  "foliage": [
+   "berries",
+   "eucalyptus"
+  ],
+  "background": "rays",
+  "seed": 3693,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 118,
+  "file": "svg/bouquet-118.svg",
+  "name": "Midnight Blush Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Blush & Sage",
+  "color_mode": "monochrome",
+  "focal": "ranunculus",
+  "flowers": [
+   "carnation",
+   "ranunculus"
+  ],
+  "foliage": [
+   "leaf",
+   "berries"
+  ],
+  "background": "none",
+  "seed": 3700,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 119,
+  "file": "svg/bouquet-119.svg",
+  "name": "Fiery Berry Solitaire",
+  "layout": "Solitaire",
+  "wrap": "bottle",
+  "palette": "Berry Jam",
+  "color_mode": "rainbow sweep",
+  "focal": "hydrangea",
+  "flowers": [
+   "hydrangea"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "berries"
+  ],
+  "background": "stripes",
+  "seed": 3721,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 120,
+  "file": "svg/bouquet-120.svg",
+  "name": "Ocean Vintage Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Vintage Rose",
+  "color_mode": "radial ombre",
+  "focal": "carnation",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "ranunculus"
+  ],
+  "foliage": [
+   "berries",
+   "olive"
+  ],
+  "background": "sun",
+  "seed": 3746,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 121,
+  "file": "svg/bouquet-121.svg",
+  "name": "Gilded Peacock Dome",
+  "layout": "Classic Dome",
+  "wrap": "newspaper",
+  "palette": "Peacock",
+  "color_mode": "radial ombre",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "carnation"
+  ],
+  "foliage": [
+   "leaf",
+   "berries"
+  ],
+  "background": "arch",
+  "seed": 3775,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 122,
+  "file": "svg/bouquet-122.svg",
+  "name": "Serene Cotton Tower",
+  "layout": "Grand Tower",
+  "wrap": "vase",
+  "palette": "Cotton Candy",
+  "color_mode": "monochrome",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cherry blossom",
+   "cosmos",
+   "hydrangea"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "confetti",
+  "seed": 3790,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 123,
+  "file": "svg/bouquet-123.svg",
+  "name": "Serene Coral Heart",
+  "layout": "Sweetheart",
+  "wrap": "sleeve",
+  "palette": "Coral Reef",
+  "color_mode": "radial ombre",
+  "focal": "sunflower",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "daisy",
+   "sunflower"
+  ],
+  "foliage": [
+   "berries",
+   "grass"
+  ],
+  "background": "confetti",
+  "seed": 3831,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 124,
+  "file": "svg/bouquet-124.svg",
+  "name": "Wild Terracotta Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "ribbon",
+  "palette": "Terracotta",
+  "color_mode": "radial ombre",
+  "focal": "rose",
+  "flowers": [
+   "anemone",
+   "hydrangea",
+   "ranunculus",
+   "rose"
+  ],
+  "foliage": [
+   "leaf",
+   "eucalyptus",
+   "grass"
+  ],
+  "background": "arch",
+  "seed": 3836,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 125,
+  "file": "svg/bouquet-125.svg",
+  "name": "Crystal Coral Pyramid II",
+  "layout": "Pyramid",
+  "wrap": "vase",
+  "palette": "Coral Reef",
+  "color_mode": "monochrome",
+  "focal": "sunflower",
+  "flowers": [
+   "carnation",
+   "hydrangea",
+   "ranunculus",
+   "sunflower"
+  ],
+  "foliage": [
+   "fern",
+   "olive"
+  ],
+  "background": "arch",
+  "seed": 3853,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 126,
+  "file": "svg/bouquet-126.svg",
+  "name": "Hidden Blush Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "kraft",
+  "palette": "Blush & Sage",
+  "color_mode": "radial ombre",
+  "focal": "orchid",
+  "flowers": [
+   "baby's breath",
+   "daisy",
+   "orchid",
+   "ranunculus"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "rays",
+  "seed": 3859,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 127,
+  "file": "svg/bouquet-127.svg",
+  "name": "Serene Vintage Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "vase",
+  "palette": "Vintage Rose",
+  "color_mode": "mixed",
+  "focal": "sunflower",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "rose",
+   "sunflower"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 3867,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 128,
+  "file": "svg/bouquet-128.svg",
+  "name": "Silken Moonlit Fan",
+  "layout": "Peacock Fan",
+  "wrap": "newspaper",
+  "palette": "Moonlit Blues",
+  "color_mode": "radial ombre",
+  "focal": "protea",
+  "flowers": [
+   "carnation",
+   "craspedia",
+   "protea"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "sun",
+  "seed": 3881,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 129,
+  "file": "svg/bouquet-129.svg",
+  "name": "Midnight Plum Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "vase",
+  "palette": "Plum Velvet",
+  "color_mode": "monochrome",
+  "focal": "tulip",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "daisy",
+   "tulip"
+  ],
+  "foliage": [
+   "berries",
+   "wheat",
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 3898,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 130,
+  "file": "svg/bouquet-130.svg",
+  "name": "Ocean Blush Posy",
+  "layout": "Petite Posy",
+  "wrap": "ribbon",
+  "palette": "Blush & Sage",
+  "color_mode": "mixed",
+  "focal": "dahlia",
+  "flowers": [
+   "craspedia",
+   "dahlia",
+   "ranunculus"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "confetti",
+  "seed": 3927,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 131,
+  "file": "svg/bouquet-131.svg",
+  "name": "Crystal Electric Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Electric Neon",
+  "color_mode": "rainbow sweep",
+  "focal": "orchid",
+  "flowers": [
+   "hydrangea",
+   "orchid",
+   "tulip"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 3933,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 132,
+  "file": "svg/bouquet-132.svg",
+  "name": "Secret Wildflower Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Wildflower Meadow",
+  "color_mode": "mixed",
+  "focal": "sunflower",
+  "flowers": [
+   "cosmos",
+   "craspedia",
+   "sunflower"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "confetti",
+  "seed": 3942,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 133,
+  "file": "svg/bouquet-133.svg",
+  "name": "Ocean Nordic Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Nordic Frost",
+  "color_mode": "rainbow sweep",
+  "focal": "rose",
+  "flowers": [
+   "anemone",
+   "rose"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "dots",
+  "seed": 3948,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 134,
+  "file": "svg/bouquet-134.svg",
+  "name": "Crystal Wildflower Solitaire",
+  "layout": "Solitaire",
+  "wrap": "vase",
+  "palette": "Wildflower Meadow",
+  "color_mode": "radial ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "stripes",
+  "seed": 3956,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 135,
+  "file": "svg/bouquet-135.svg",
+  "name": "Garden Lavender Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Lavender Fields",
+  "color_mode": "monochrome",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "daisy",
+   "lavender"
+  ],
+  "foliage": [
+   "olive",
+   "berries"
+  ],
+  "background": "none",
+  "seed": 3981,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 136,
+  "file": "svg/bouquet-136.svg",
+  "name": "Ocean Autumn Dome",
+  "layout": "Classic Dome",
+  "wrap": "newspaper",
+  "palette": "Autumn Ember",
+  "color_mode": "vertical ombre",
+  "focal": "hydrangea",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "cornflower",
+   "hydrangea"
+  ],
+  "foliage": [
+   "grass",
+   "eucalyptus"
+  ],
+  "background": "sun",
+  "seed": 4011,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 137,
+  "file": "svg/bouquet-137.svg",
+  "name": "Hidden Ivory Tower",
+  "layout": "Grand Tower",
+  "wrap": "newspaper",
+  "palette": "Ivory Monochrome",
+  "color_mode": "monochrome",
+  "focal": "poppy",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "frame",
+  "seed": 4040,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 138,
+  "file": "svg/bouquet-138.svg",
+  "name": "Dreamy Emerald Heart",
+  "layout": "Sweetheart",
+  "wrap": "sleeve",
+  "palette": "Emerald & Gold",
+  "color_mode": "monochrome",
+  "focal": "orchid",
+  "flowers": [
+   "cherry blossom",
+   "lavender",
+   "orchid",
+   "ranunculus"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "rays",
+  "seed": 4076,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 139,
+  "file": "svg/bouquet-139.svg",
+  "name": "Midnight Nordic Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "newspaper",
+  "palette": "Nordic Frost",
+  "color_mode": "vertical ombre",
+  "focal": "hydrangea",
+  "flowers": [
+   "cornflower",
+   "craspedia",
+   "hydrangea",
+   "rose"
+  ],
+  "foliage": [
+   "berries",
+   "eucalyptus"
+  ],
+  "background": "stripes",
+  "seed": 4079,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 140,
+  "file": "svg/bouquet-140.svg",
+  "name": "Radiant Ivory Pyramid",
+  "layout": "Pyramid",
+  "wrap": "kraft",
+  "palette": "Ivory Monochrome",
+  "color_mode": "radial ombre",
+  "focal": "orchid",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "orchid"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "confetti",
+  "seed": 4081,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 141,
+  "file": "svg/bouquet-141.svg",
+  "name": "Electric Wildflower Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "glass",
+  "palette": "Wildflower Meadow",
+  "color_mode": "mixed",
+  "focal": "tulip",
+  "flowers": [
+   "anemone",
+   "craspedia",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "sun",
+  "seed": 4106,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 142,
+  "file": "svg/bouquet-142.svg",
+  "name": "Electric Tropical Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "double",
+  "palette": "Tropical Punch",
+  "color_mode": "vertical ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum",
+   "craspedia",
+   "rose"
+  ],
+  "foliage": [
+   "berries",
+   "wheat"
+  ],
+  "background": "none",
+  "seed": 4110,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 143,
+  "file": "svg/bouquet-143.svg",
+  "name": "Radiant Berry Fan",
+  "layout": "Peacock Fan",
+  "wrap": "ribbon",
+  "palette": "Berry Jam",
+  "color_mode": "rainbow sweep",
+  "focal": "dahlia",
+  "flowers": [
+   "cherry blossom",
+   "dahlia",
+   "hydrangea"
+  ],
+  "foliage": [
+   "wheat",
+   "olive"
+  ],
+  "background": "none",
+  "seed": 4159,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 144,
+  "file": "svg/bouquet-144.svg",
+  "name": "Enchanted Electric Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "vase",
+  "palette": "Electric Neon",
+  "color_mode": "rainbow sweep",
+  "focal": "protea",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "protea",
+   "ranunculus"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "none",
+  "seed": 4163,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 145,
+  "file": "svg/bouquet-145.svg",
+  "name": "Tender Ivory Posy",
+  "layout": "Petite Posy",
+  "wrap": "ribbon",
+  "palette": "Ivory Monochrome",
+  "color_mode": "mixed",
+  "focal": "poppy",
+  "flowers": [
+   "lavender",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "fern",
+   "grass",
+   "wheat"
+  ],
+  "background": "frame",
+  "seed": 4185,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 146,
+  "file": "svg/bouquet-146.svg",
+  "name": "Midnight Moonlit Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Moonlit Blues",
+  "color_mode": "vertical ombre",
+  "focal": "rose",
+  "flowers": [
+   "craspedia",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "dots",
+  "seed": 4188,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 147,
+  "file": "svg/bouquet-147.svg",
+  "name": "Desert Electric Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Electric Neon",
+  "color_mode": "mixed",
+  "focal": "rose",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "arch",
+  "seed": 4214,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 148,
+  "file": "svg/bouquet-148.svg",
+  "name": "Tender Berry Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Berry Jam",
+  "color_mode": "vertical ombre",
+  "focal": "hydrangea",
+  "flowers": [
+   "anemone",
+   "hydrangea"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 4264,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 149,
+  "file": "svg/bouquet-149.svg",
+  "name": "Garden Nordic Solitaire",
+  "layout": "Solitaire",
+  "wrap": "glass",
+  "palette": "Nordic Frost",
+  "color_mode": "rainbow sweep",
+  "focal": "peony",
+  "flowers": [
+   "peony"
+  ],
+  "foliage": [
+   "fern",
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 4292,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 150,
+  "file": "svg/bouquet-150.svg",
+  "name": "Dusky Cotton Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Cotton Candy",
+  "color_mode": "monochrome",
+  "focal": "orchid",
+  "flowers": [
+   "hydrangea",
+   "orchid",
+   "tulip"
+  ],
+  "foliage": [
+   "berries",
+   "olive",
+   "leaf"
+  ],
+  "background": "rays",
+  "seed": 4297,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 151,
+  "file": "svg/bouquet-151.svg",
+  "name": "Fiery Emerald Dome",
+  "layout": "Classic Dome",
+  "wrap": "newspaper",
+  "palette": "Emerald & Gold",
+  "color_mode": "mixed",
+  "focal": "poppy",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "poppy"
+  ],
+  "foliage": [
+   "berries",
+   "olive"
+  ],
+  "background": "none",
+  "seed": 4326,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 152,
+  "file": "svg/bouquet-152.svg",
+  "name": "Crystal Midnight Tower",
+  "layout": "Grand Tower",
+  "wrap": "newspaper",
+  "palette": "Midnight Garden",
+  "color_mode": "vertical ombre",
+  "focal": "ranunculus",
+  "flowers": [
+   "cherry blossom",
+   "cornflower",
+   "hydrangea",
+   "ranunculus"
+  ],
+  "foliage": [
+   "berries",
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 4337,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 153,
+  "file": "svg/bouquet-153.svg",
+  "name": "Amber Pearl Heart",
+  "layout": "Sweetheart",
+  "wrap": "vase",
+  "palette": "Pearl & Ink",
+  "color_mode": "rainbow sweep",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cosmos",
+   "hydrangea"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "rays",
+  "seed": 4342,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 154,
+  "file": "svg/bouquet-154.svg",
+  "name": "Royal Nordic Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "glass",
+  "palette": "Nordic Frost",
+  "color_mode": "rainbow sweep",
+  "focal": "carnation",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "lavender"
+  ],
+  "foliage": [
+   "olive",
+   "wheat",
+   "berries"
+  ],
+  "background": "arch",
+  "seed": 4353,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 155,
+  "file": "svg/bouquet-155.svg",
+  "name": "Secret Coral Pyramid",
+  "layout": "Pyramid",
+  "wrap": "sleeve",
+  "palette": "Coral Reef",
+  "color_mode": "mixed",
+  "focal": "protea",
+  "flowers": [
+   "hydrangea",
+   "protea",
+   "rose"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "none",
+  "seed": 4365,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 156,
+  "file": "svg/bouquet-156.svg",
+  "name": "Enchanted Coral Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "ribbon",
+  "palette": "Coral Reef",
+  "color_mode": "rainbow sweep",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "cornflower",
+   "craspedia"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "dots",
+  "seed": 4396,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 157,
+  "file": "svg/bouquet-157.svg",
+  "name": "Dusky Plum Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "kraft",
+  "palette": "Plum Velvet",
+  "color_mode": "mixed",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "cosmos",
+   "lavender"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 4415,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 158,
+  "file": "svg/bouquet-158.svg",
+  "name": "Dreamy Lavender Fan",
+  "layout": "Peacock Fan",
+  "wrap": "ribbon",
+  "palette": "Lavender Fields",
+  "color_mode": "rainbow sweep",
+  "focal": "protea",
+  "flowers": [
+   "anemone",
+   "hydrangea",
+   "protea"
+  ],
+  "foliage": [
+   "leaf",
+   "grass",
+   "eucalyptus"
+  ],
+  "background": "arch",
+  "seed": 4416,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 159,
+  "file": "svg/bouquet-159.svg",
+  "name": "Dreamy Berry Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "double",
+  "palette": "Berry Jam",
+  "color_mode": "monochrome",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cornflower",
+   "lavender"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 4419,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 160,
+  "file": "svg/bouquet-160.svg",
+  "name": "Hidden Blush Posy",
+  "layout": "Petite Posy",
+  "wrap": "ribbon",
+  "palette": "Blush & Sage",
+  "color_mode": "vertical ombre",
+  "focal": "orchid",
+  "flowers": [
+   "cosmos",
+   "daisy",
+   "hydrangea",
+   "orchid"
+  ],
+  "foliage": [
+   "fern",
+   "eucalyptus",
+   "wheat"
+  ],
+  "background": "dots",
+  "seed": 4437,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 161,
+  "file": "svg/bouquet-161.svg",
+  "name": "Lush Moonlit Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Moonlit Blues",
+  "color_mode": "vertical ombre",
+  "focal": "calla lily",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "carnation"
+  ],
+  "foliage": [
+   "berries",
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "dots",
+  "seed": 4469,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 162,
+  "file": "svg/bouquet-162.svg",
+  "name": "Tender Ivory Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Ivory Monochrome",
+  "color_mode": "rainbow sweep",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily",
+   "cornflower",
+   "lavender"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 4484,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 163,
+  "file": "svg/bouquet-163.svg",
+  "name": "Whispering Berry Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Berry Jam",
+  "color_mode": "radial ombre",
+  "focal": "sunflower",
+  "flowers": [
+   "cosmos",
+   "sunflower"
+  ],
+  "foliage": [
+   "leaf",
+   "fern",
+   "berries"
+  ],
+  "background": "rays",
+  "seed": 4512,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 164,
+  "file": "svg/bouquet-164.svg",
+  "name": "Opal Cherry Solitaire",
+  "layout": "Solitaire",
+  "wrap": "bottle",
+  "palette": "Cherry Blossom",
+  "color_mode": "mixed",
+  "focal": "ranunculus",
+  "flowers": [
+   "ranunculus"
+  ],
+  "foliage": [
+   "wheat",
+   "grass",
+   "olive"
+  ],
+  "background": "none",
+  "seed": 4516,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 165,
+  "file": "svg/bouquet-165.svg",
+  "name": "Moonlit Cotton Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Cotton Candy",
+  "color_mode": "mixed",
+  "focal": "hydrangea",
+  "flowers": [
+   "baby's breath",
+   "cosmos",
+   "hydrangea",
+   "tulip"
+  ],
+  "foliage": [
+   "leaf",
+   "eucalyptus",
+   "fern"
+  ],
+  "background": "arch",
+  "seed": 4518,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 166,
+  "file": "svg/bouquet-166.svg",
+  "name": "Morning Electric Dome",
+  "layout": "Classic Dome",
+  "wrap": "double",
+  "palette": "Electric Neon",
+  "color_mode": "vertical ombre",
+  "focal": "ranunculus",
+  "flowers": [
+   "daisy",
+   "lavender",
+   "ranunculus"
+  ],
+  "foliage": [
+   "leaf",
+   "grass"
+  ],
+  "background": "sun",
+  "seed": 4520,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 167,
+  "file": "svg/bouquet-167.svg",
+  "name": "Ocean Pearl Tower",
+  "layout": "Grand Tower",
+  "wrap": "ribbon",
+  "palette": "Pearl & Ink",
+  "color_mode": "monochrome",
+  "focal": "protea",
+  "flowers": [
+   "baby's breath",
+   "cornflower",
+   "poppy",
+   "protea"
+  ],
+  "foliage": [
+   "fern",
+   "leaf"
+  ],
+  "background": "frame",
+  "seed": 4523,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 168,
+  "file": "svg/bouquet-168.svg",
+  "name": "Dusky Lavender Heart",
+  "layout": "Sweetheart",
+  "wrap": "kraft",
+  "palette": "Lavender Fields",
+  "color_mode": "monochrome",
+  "focal": "hydrangea",
+  "flowers": [
+   "anemone",
+   "craspedia",
+   "hydrangea"
+  ],
+  "foliage": [
+   "grass",
+   "fern",
+   "olive"
+  ],
+  "background": "sun",
+  "seed": 4553,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 169,
+  "file": "svg/bouquet-169.svg",
+  "name": "Tender Terracotta Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "glass",
+  "palette": "Terracotta",
+  "color_mode": "radial ombre",
+  "focal": "sunflower",
+  "flowers": [
+   "baby's breath",
+   "cosmos",
+   "sunflower"
+  ],
+  "foliage": [
+   "olive",
+   "leaf"
+  ],
+  "background": "frame",
+  "seed": 4563,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 170,
+  "file": "svg/bouquet-170.svg",
+  "name": "Dreamy Ivory Pyramid",
+  "layout": "Pyramid",
+  "wrap": "vase",
+  "palette": "Ivory Monochrome",
+  "color_mode": "radial ombre",
+  "focal": "lily",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "cherry blossom",
+   "lily"
+  ],
+  "foliage": [
+   "leaf",
+   "fern"
+  ],
+  "background": "dots",
+  "seed": 4577,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 171,
+  "file": "svg/bouquet-171.svg",
+  "name": "Enchanted Coral Meadow II",
+  "layout": "Wild Meadow",
+  "wrap": "newspaper",
+  "palette": "Coral Reef",
+  "color_mode": "monochrome",
+  "focal": "orchid",
+  "flowers": [
+   "baby's breath",
+   "orchid",
+   "tulip"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "dots",
+  "seed": 4612,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 172,
+  "file": "svg/bouquet-172.svg",
+  "name": "Desert Moonlit Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "basket",
+  "palette": "Moonlit Blues",
+  "color_mode": "rainbow sweep",
+  "focal": "sunflower",
+  "flowers": [
+   "carnation",
+   "lavender",
+   "sunflower"
+  ],
+  "foliage": [
+   "wheat",
+   "leaf",
+   "fern"
+  ],
+  "background": "none",
+  "seed": 4617,
+  "wrap_label": "Woven basket"
+ },
+ {
+  "id": 173,
+  "file": "svg/bouquet-173.svg",
+  "name": "Midnight Nordic Fan",
+  "layout": "Peacock Fan",
+  "wrap": "double",
+  "palette": "Nordic Frost",
+  "color_mode": "radial ombre",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "cherry blossom",
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "wheat",
+   "berries"
+  ],
+  "background": "arch",
+  "seed": 4686,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 174,
+  "file": "svg/bouquet-174.svg",
+  "name": "Tender Peacock Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "double",
+  "palette": "Peacock",
+  "color_mode": "monochrome",
+  "focal": "orchid",
+  "flowers": [
+   "anemone",
+   "hydrangea",
+   "orchid",
+   "rose"
+  ],
+  "foliage": [
+   "fern",
+   "olive"
+  ],
+  "background": "rays",
+  "seed": 4708,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 175,
+  "file": "svg/bouquet-175.svg",
+  "name": "Gilded Lavender Posy",
+  "layout": "Petite Posy",
+  "wrap": "vase",
+  "palette": "Lavender Fields",
+  "color_mode": "radial ombre",
+  "focal": "dahlia",
+  "flowers": [
+   "carnation",
+   "dahlia",
+   "lavender",
+   "ranunculus"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "none",
+  "seed": 4750,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 176,
+  "file": "svg/bouquet-176.svg",
+  "name": "Midnight Desert Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Desert Saffron",
+  "color_mode": "monochrome",
+  "focal": "hydrangea",
+  "flowers": [
+   "daisy",
+   "hydrangea",
+   "lavender"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "fern"
+  ],
+  "background": "sun",
+  "seed": 4774,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 177,
+  "file": "svg/bouquet-177.svg",
+  "name": "Opal Pearl Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Pearl & Ink",
+  "color_mode": "monochrome",
+  "focal": "sunflower",
+  "flowers": [
+   "carnation",
+   "lavender",
+   "sunflower"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "sun",
+  "seed": 4823,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 178,
+  "file": "svg/bouquet-178.svg",
+  "name": "Wild Arabian Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Arabian Nights",
+  "color_mode": "mixed",
+  "focal": "poppy",
+  "flowers": [
+   "cosmos",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "berries",
+   "olive"
+  ],
+  "background": "frame",
+  "seed": 4837,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 179,
+  "file": "svg/bouquet-179.svg",
+  "name": "Gilded Berry Solitaire",
+  "layout": "Solitaire",
+  "wrap": "glass",
+  "palette": "Berry Jam",
+  "color_mode": "vertical ombre",
+  "focal": "anemone",
+  "flowers": [
+   "anemone"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "arch",
+  "seed": 4856,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 180,
+  "file": "svg/bouquet-180.svg",
+  "name": "Radiant Moonlit Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Moonlit Blues",
+  "color_mode": "monochrome",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "carnation",
+   "chrysanthemum",
+   "hydrangea"
+  ],
+  "foliage": [
+   "wheat",
+   "eucalyptus"
+  ],
+  "background": "confetti",
+  "seed": 4861,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 181,
+  "file": "svg/bouquet-181.svg",
+  "name": "Opal Wildflower Dome",
+  "layout": "Classic Dome",
+  "wrap": "kraft",
+  "palette": "Wildflower Meadow",
+  "color_mode": "mixed",
+  "focal": "poppy",
+  "flowers": [
+   "anemone",
+   "craspedia",
+   "daisy",
+   "poppy"
+  ],
+  "foliage": [
+   "olive",
+   "fern"
+  ],
+  "background": "sun",
+  "seed": 4862,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 182,
+  "file": "svg/bouquet-182.svg",
+  "name": "Midnight Ivory Tower",
+  "layout": "Grand Tower",
+  "wrap": "ribbon",
+  "palette": "Ivory Monochrome",
+  "color_mode": "vertical ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum",
+   "cosmos",
+   "craspedia"
+  ],
+  "foliage": [
+   "olive",
+   "eucalyptus"
+  ],
+  "background": "rays",
+  "seed": 4869,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 183,
+  "file": "svg/bouquet-183.svg",
+  "name": "Hidden Pearl Heart",
+  "layout": "Sweetheart",
+  "wrap": "double",
+  "palette": "Pearl & Ink",
+  "color_mode": "mixed",
+  "focal": "orchid",
+  "flowers": [
+   "lavender",
+   "orchid",
+   "ranunculus"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "sun",
+  "seed": 4906,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 184,
+  "file": "svg/bouquet-184.svg",
+  "name": "Secret Pearl Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "newspaper",
+  "palette": "Pearl & Ink",
+  "color_mode": "monochrome",
+  "focal": "orchid",
+  "flowers": [
+   "craspedia",
+   "orchid",
+   "rose"
+  ],
+  "foliage": [
+   "berries",
+   "fern",
+   "olive"
+  ],
+  "background": "frame",
+  "seed": 4923,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 185,
+  "file": "svg/bouquet-185.svg",
+  "name": "Fiery Arabian Pyramid",
+  "layout": "Pyramid",
+  "wrap": "sleeve",
+  "palette": "Arabian Nights",
+  "color_mode": "monochrome",
+  "focal": "sunflower",
+  "flowers": [
+   "carnation",
+   "cosmos",
+   "lavender",
+   "sunflower"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "stripes",
+  "seed": 4938,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 186,
+  "file": "svg/bouquet-186.svg",
+  "name": "Amber Sunset Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "newspaper",
+  "palette": "Sunset Dunes",
+  "color_mode": "rainbow sweep",
+  "focal": "rose",
+  "flowers": [
+   "baby's breath",
+   "cherry blossom",
+   "rose"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 4959,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 187,
+  "file": "svg/bouquet-187.svg",
+  "name": "Secret Terracotta Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "double",
+  "palette": "Terracotta",
+  "color_mode": "monochrome",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "carnation",
+   "lavender"
+  ],
+  "foliage": [
+   "berries",
+   "fern",
+   "leaf"
+  ],
+  "background": "dots",
+  "seed": 4962,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 188,
+  "file": "svg/bouquet-188.svg",
+  "name": "Radiant Plum Fan",
+  "layout": "Peacock Fan",
+  "wrap": "kraft",
+  "palette": "Plum Velvet",
+  "color_mode": "radial ombre",
+  "focal": "orchid",
+  "flowers": [
+   "hydrangea",
+   "orchid",
+   "ranunculus"
+  ],
+  "foliage": [
+   "wheat",
+   "leaf"
+  ],
+  "background": "arch",
+  "seed": 4971,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 189,
+  "file": "svg/bouquet-189.svg",
+  "name": "Secret Coral Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "double",
+  "palette": "Coral Reef",
+  "color_mode": "vertical ombre",
+  "focal": "lily",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "cosmos",
+   "lily"
+  ],
+  "foliage": [
+   "leaf",
+   "berries"
+  ],
+  "background": "confetti",
+  "seed": 4973,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 190,
+  "file": "svg/bouquet-190.svg",
+  "name": "Serene Wildflower Posy",
+  "layout": "Petite Posy",
+  "wrap": "glass",
+  "palette": "Wildflower Meadow",
+  "color_mode": "rainbow sweep",
+  "focal": "tulip",
+  "flowers": [
+   "lavender",
+   "poppy",
+   "tulip"
+  ],
+  "foliage": [
+   "olive",
+   "wheat"
+  ],
+  "background": "dots",
+  "seed": 4993,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 191,
+  "file": "svg/bouquet-191.svg",
+  "name": "Fiery Nordic Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Nordic Frost",
+  "color_mode": "radial ombre",
+  "focal": "carnation",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "cherry blossom",
+   "craspedia"
+  ],
+  "foliage": [
+   "fern",
+   "berries",
+   "leaf"
+  ],
+  "background": "frame",
+  "seed": 4995,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 192,
+  "file": "svg/bouquet-192.svg",
+  "name": "Tender Pearl Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Pearl & Ink",
+  "color_mode": "radial ombre",
+  "focal": "tulip",
+  "flowers": [
+   "anemone",
+   "hydrangea",
+   "ranunculus",
+   "tulip"
+  ],
+  "foliage": [
+   "wheat",
+   "fern",
+   "olive"
+  ],
+  "background": "rays",
+  "seed": 5023,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 193,
+  "file": "svg/bouquet-193.svg",
+  "name": "Amber Electric Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Electric Neon",
+  "color_mode": "rainbow sweep",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "dots",
+  "seed": 5038,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 194,
+  "file": "svg/bouquet-194.svg",
+  "name": "Midnight Plum Solitaire",
+  "layout": "Solitaire",
+  "wrap": "bottle",
+  "palette": "Plum Velvet",
+  "color_mode": "monochrome",
+  "focal": "ranunculus",
+  "flowers": [
+   "ranunculus"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 5067,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 195,
+  "file": "svg/bouquet-195.svg",
+  "name": "Royal Emerald Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Emerald & Gold",
+  "color_mode": "monochrome",
+  "focal": "rose",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "rose"
+  ],
+  "foliage": [
+   "berries",
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 5077,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 196,
+  "file": "svg/bouquet-196.svg",
+  "name": "Amber Arabian Dome",
+  "layout": "Classic Dome",
+  "wrap": "ribbon",
+  "palette": "Arabian Nights",
+  "color_mode": "mixed",
+  "focal": "tulip",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "tulip"
+  ],
+  "foliage": [
+   "leaf",
+   "olive"
+  ],
+  "background": "confetti",
+  "seed": 5079,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 197,
+  "file": "svg/bouquet-197.svg",
+  "name": "Dreamy Autumn Tower",
+  "layout": "Grand Tower",
+  "wrap": "ribbon",
+  "palette": "Autumn Ember",
+  "color_mode": "mixed",
+  "focal": "hydrangea",
+  "flowers": [
+   "anemone",
+   "craspedia",
+   "hydrangea",
+   "rose"
+  ],
+  "foliage": [
+   "grass",
+   "berries",
+   "olive"
+  ],
+  "background": "confetti",
+  "seed": 5080,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 198,
+  "file": "svg/bouquet-198.svg",
+  "name": "Desert Blush Heart",
+  "layout": "Sweetheart",
+  "wrap": "kraft",
+  "palette": "Blush & Sage",
+  "color_mode": "radial ombre",
+  "focal": "sunflower",
+  "flowers": [
+   "anemone",
+   "cornflower",
+   "craspedia",
+   "sunflower"
+  ],
+  "foliage": [
+   "olive",
+   "leaf",
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 5111,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 199,
+  "file": "svg/bouquet-199.svg",
+  "name": "Painted Vintage Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "basket",
+  "palette": "Vintage Rose",
+  "color_mode": "vertical ombre",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "lavender",
+   "tulip"
+  ],
+  "foliage": [
+   "berries",
+   "eucalyptus",
+   "fern"
+  ],
+  "background": "rays",
+  "seed": 5114,
+  "wrap_label": "Woven basket"
+ },
+ {
+  "id": 200,
+  "file": "svg/bouquet-200.svg",
+  "name": "Painted Wildflower Pyramid",
+  "layout": "Pyramid",
+  "wrap": "vase",
+  "palette": "Wildflower Meadow",
+  "color_mode": "monochrome",
+  "focal": "hydrangea",
+  "flowers": [
+   "carnation",
+   "hydrangea",
+   "lavender"
+  ],
+  "foliage": [
+   "olive",
+   "berries",
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 5118,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 201,
+  "file": "svg/bouquet-201.svg",
+  "name": "Whispering Arabian Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "ribbon",
+  "palette": "Arabian Nights",
+  "color_mode": "radial ombre",
+  "focal": "poppy",
+  "flowers": [
+   "baby's breath",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "fern",
+   "grass",
+   "leaf"
+  ],
+  "background": "arch",
+  "seed": 5120,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 202,
+  "file": "svg/bouquet-202.svg",
+  "name": "Amber Mint Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "basket",
+  "palette": "Mint Sorbet",
+  "color_mode": "vertical ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum",
+   "cosmos",
+   "daisy",
+   "lavender"
+  ],
+  "foliage": [
+   "leaf",
+   "wheat"
+  ],
+  "background": "stripes",
+  "seed": 5132,
+  "wrap_label": "Woven basket"
+ },
+ {
+  "id": 203,
+  "file": "svg/bouquet-203.svg",
+  "name": "Moonlit Pearl Fan",
+  "layout": "Peacock Fan",
+  "wrap": "newspaper",
+  "palette": "Pearl & Ink",
+  "color_mode": "radial ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "calla lily",
+   "chrysanthemum",
+   "lavender"
+  ],
+  "foliage": [
+   "grass",
+   "eucalyptus",
+   "berries"
+  ],
+  "background": "dots",
+  "seed": 5153,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 204,
+  "file": "svg/bouquet-204.svg",
+  "name": "Whispering Sunset Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "vase",
+  "palette": "Sunset Dunes",
+  "color_mode": "radial ombre",
+  "focal": "ranunculus",
+  "flowers": [
+   "calla lily",
+   "cosmos",
+   "craspedia",
+   "ranunculus"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "berries"
+  ],
+  "background": "dots",
+  "seed": 5167,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 205,
+  "file": "svg/bouquet-205.svg",
+  "name": "Ocean Lavender Posy",
+  "layout": "Petite Posy",
+  "wrap": "glass",
+  "palette": "Lavender Fields",
+  "color_mode": "mixed",
+  "focal": "protea",
+  "flowers": [
+   "anemone",
+   "hydrangea",
+   "protea"
+  ],
+  "foliage": [
+   "fern",
+   "wheat"
+  ],
+  "background": "stripes",
+  "seed": 5173,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 206,
+  "file": "svg/bouquet-206.svg",
+  "name": "Sugared Desert Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Desert Saffron",
+  "color_mode": "vertical ombre",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "wheat",
+   "berries",
+   "grass"
+  ],
+  "background": "none",
+  "seed": 5180,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 207,
+  "file": "svg/bouquet-207.svg",
+  "name": "Starlit Coral Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Coral Reef",
+  "color_mode": "vertical ombre",
+  "focal": "sunflower",
+  "flowers": [
+   "lavender",
+   "rose",
+   "sunflower",
+   "tulip"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "confetti",
+  "seed": 5183,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 208,
+  "file": "svg/bouquet-208.svg",
+  "name": "Hidden Golden Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Golden Hour",
+  "color_mode": "rainbow sweep",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "cosmos",
+   "ranunculus"
+  ],
+  "foliage": [
+   "berries",
+   "fern"
+  ],
+  "background": "none",
+  "seed": 5192,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 209,
+  "file": "svg/bouquet-209.svg",
+  "name": "Moonlit Citrus Solitaire",
+  "layout": "Solitaire",
+  "wrap": "glass",
+  "palette": "Citrus Grove",
+  "color_mode": "monochrome",
+  "focal": "tulip",
+  "flowers": [
+   "tulip"
+  ],
+  "foliage": [
+   "leaf",
+   "olive",
+   "wheat"
+  ],
+  "background": "stripes",
+  "seed": 5231,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 210,
+  "file": "svg/bouquet-210.svg",
+  "name": "Fiery Cotton Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Cotton Candy",
+  "color_mode": "vertical ombre",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily",
+   "daisy",
+   "lavender",
+   "tulip"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "rays",
+  "seed": 5252,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 211,
+  "file": "svg/bouquet-211.svg",
+  "name": "Amber Tropical Dome",
+  "layout": "Classic Dome",
+  "wrap": "glass",
+  "palette": "Tropical Punch",
+  "color_mode": "monochrome",
+  "focal": "ranunculus",
+  "flowers": [
+   "craspedia",
+   "ranunculus",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "fern",
+   "berries"
+  ],
+  "background": "stripes",
+  "seed": 5274,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 212,
+  "file": "svg/bouquet-212.svg",
+  "name": "Royal Plum Tower",
+  "layout": "Grand Tower",
+  "wrap": "double",
+  "palette": "Plum Velvet",
+  "color_mode": "rainbow sweep",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "lavender",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "grass",
+   "fern",
+   "wheat"
+  ],
+  "background": "rays",
+  "seed": 5282,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 213,
+  "file": "svg/bouquet-213.svg",
+  "name": "Crystal Nordic Heart",
+  "layout": "Sweetheart",
+  "wrap": "kraft",
+  "palette": "Nordic Frost",
+  "color_mode": "radial ombre",
+  "focal": "peony",
+  "flowers": [
+   "anemone",
+   "lavender",
+   "peony"
+  ],
+  "foliage": [
+   "fern",
+   "grass"
+  ],
+  "background": "confetti",
+  "seed": 5312,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 214,
+  "file": "svg/bouquet-214.svg",
+  "name": "Starlit Cherry Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "basket",
+  "palette": "Cherry Blossom",
+  "color_mode": "vertical ombre",
+  "focal": "protea",
+  "flowers": [
+   "calla lily",
+   "lavender",
+   "poppy",
+   "protea"
+  ],
+  "foliage": [
+   "grass",
+   "leaf"
+  ],
+  "background": "rays",
+  "seed": 5332,
+  "wrap_label": "Woven basket"
+ },
+ {
+  "id": 215,
+  "file": "svg/bouquet-215.svg",
+  "name": "Tender Peacock Pyramid",
+  "layout": "Pyramid",
+  "wrap": "glass",
+  "palette": "Peacock",
+  "color_mode": "mixed",
+  "focal": "ranunculus",
+  "flowers": [
+   "cornflower",
+   "craspedia",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "grass",
+   "berries",
+   "eucalyptus"
+  ],
+  "background": "frame",
+  "seed": 5336,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 216,
+  "file": "svg/bouquet-216.svg",
+  "name": "Silken Electric Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "newspaper",
+  "palette": "Electric Neon",
+  "color_mode": "radial ombre",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "lavender",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "confetti",
+  "seed": 5338,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 217,
+  "file": "svg/bouquet-217.svg",
+  "name": "Velvet Ivory Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "sleeve",
+  "palette": "Ivory Monochrome",
+  "color_mode": "monochrome",
+  "focal": "protea",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "cosmos",
+   "protea"
+  ],
+  "foliage": [
+   "leaf",
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 5349,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 218,
+  "file": "svg/bouquet-218.svg",
+  "name": "Desert Nordic Fan",
+  "layout": "Peacock Fan",
+  "wrap": "kraft",
+  "palette": "Nordic Frost",
+  "color_mode": "vertical ombre",
+  "focal": "rose",
+  "flowers": [
+   "hydrangea",
+   "ranunculus",
+   "rose"
+  ],
+  "foliage": [
+   "wheat",
+   "olive",
+   "fern"
+  ],
+  "background": "arch",
+  "seed": 5367,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 219,
+  "file": "svg/bouquet-219.svg",
+  "name": "Radiant Blush Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "double",
+  "palette": "Blush & Sage",
+  "color_mode": "vertical ombre",
+  "focal": "tulip",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "carnation",
+   "tulip"
+  ],
+  "foliage": [
+   "olive",
+   "leaf",
+   "eucalyptus"
+  ],
+  "background": "sun",
+  "seed": 5380,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 220,
+  "file": "svg/bouquet-220.svg",
+  "name": "Electric Terracotta Posy",
+  "layout": "Petite Posy",
+  "wrap": "teacup",
+  "palette": "Terracotta",
+  "color_mode": "monochrome",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "calla lily",
+   "carnation"
+  ],
+  "foliage": [
+   "wheat",
+   "grass"
+  ],
+  "background": "none",
+  "seed": 5383,
+  "wrap_label": "Teacup"
+ },
+ {
+  "id": 221,
+  "file": "svg/bouquet-221.svg",
+  "name": "Painted Electric Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Electric Neon",
+  "color_mode": "rainbow sweep",
+  "focal": "calla lily",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "cornflower",
+   "ranunculus"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "arch",
+  "seed": 5384,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 222,
+  "file": "svg/bouquet-222.svg",
+  "name": "Moonlit Moonlit Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Moonlit Blues",
+  "color_mode": "radial ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "calla lily",
+   "chrysanthemum",
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 5403,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 223,
+  "file": "svg/bouquet-223.svg",
+  "name": "Rustic Nordic Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Nordic Frost",
+  "color_mode": "mixed",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "tulip"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "olive"
+  ],
+  "background": "dots",
+  "seed": 5427,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 224,
+  "file": "svg/bouquet-224.svg",
+  "name": "Opal Citrus Solitaire",
+  "layout": "Solitaire",
+  "wrap": "glass",
+  "palette": "Citrus Grove",
+  "color_mode": "rainbow sweep",
+  "focal": "protea",
+  "flowers": [
+   "protea"
+  ],
+  "foliage": [
+   "grass",
+   "fern",
+   "eucalyptus"
+  ],
+  "background": "confetti",
+  "seed": 5429,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 225,
+  "file": "svg/bouquet-225.svg",
+  "name": "Hidden Tropical Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Tropical Punch",
+  "color_mode": "rainbow sweep",
+  "focal": "protea",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "lavender",
+   "protea"
+  ],
+  "foliage": [
+   "fern",
+   "olive"
+  ],
+  "background": "confetti",
+  "seed": 5431,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 226,
+  "file": "svg/bouquet-226.svg",
+  "name": "Silken Emerald Dome",
+  "layout": "Classic Dome",
+  "wrap": "double",
+  "palette": "Emerald & Gold",
+  "color_mode": "radial ombre",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cherry blossom",
+   "cornflower",
+   "hydrangea"
+  ],
+  "foliage": [
+   "fern",
+   "olive"
+  ],
+  "background": "rays",
+  "seed": 5443,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 227,
+  "file": "svg/bouquet-227.svg",
+  "name": "Lush Emerald Tower",
+  "layout": "Grand Tower",
+  "wrap": "newspaper",
+  "palette": "Emerald & Gold",
+  "color_mode": "monochrome",
+  "focal": "rose",
+  "flowers": [
+   "baby's breath",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "stripes",
+  "seed": 5463,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 228,
+  "file": "svg/bouquet-228.svg",
+  "name": "Hidden Desert Heart",
+  "layout": "Sweetheart",
+  "wrap": "sleeve",
+  "palette": "Desert Saffron",
+  "color_mode": "vertical ombre",
+  "focal": "tulip",
+  "flowers": [
+   "hydrangea",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "berries"
+  ],
+  "background": "sun",
+  "seed": 5478,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 229,
+  "file": "svg/bouquet-229.svg",
+  "name": "Sugared Emerald Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "vase",
+  "palette": "Emerald & Gold",
+  "color_mode": "mixed",
+  "focal": "protea",
+  "flowers": [
+   "cosmos",
+   "hydrangea",
+   "protea",
+   "ranunculus"
+  ],
+  "foliage": [
+   "grass",
+   "olive",
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 5500,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 230,
+  "file": "svg/bouquet-230.svg",
+  "name": "Fiery Autumn Pyramid",
+  "layout": "Pyramid",
+  "wrap": "sleeve",
+  "palette": "Autumn Ember",
+  "color_mode": "mixed",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "anemone",
+   "chrysanthemum",
+   "lavender"
+  ],
+  "foliage": [
+   "fern",
+   "berries",
+   "wheat"
+  ],
+  "background": "rays",
+  "seed": 5510,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 231,
+  "file": "svg/bouquet-231.svg",
+  "name": "Hidden Tropical Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "glass",
+  "palette": "Tropical Punch",
+  "color_mode": "rainbow sweep",
+  "focal": "poppy",
+  "flowers": [
+   "anemone",
+   "lavender",
+   "poppy"
+  ],
+  "foliage": [
+   "fern",
+   "wheat"
+  ],
+  "background": "confetti",
+  "seed": 5513,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 232,
+  "file": "svg/bouquet-232.svg",
+  "name": "Crystal Pearl Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "vase",
+  "palette": "Pearl & Ink",
+  "color_mode": "radial ombre",
+  "focal": "rose",
+  "flowers": [
+   "cornflower",
+   "cosmos",
+   "craspedia",
+   "rose"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "dots",
+  "seed": 5514,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 233,
+  "file": "svg/bouquet-233.svg",
+  "name": "Enchanted Autumn Fan",
+  "layout": "Peacock Fan",
+  "wrap": "kraft",
+  "palette": "Autumn Ember",
+  "color_mode": "monochrome",
+  "focal": "poppy",
+  "flowers": [
+   "anemone",
+   "cosmos",
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "fern",
+   "olive"
+  ],
+  "background": "frame",
+  "seed": 5517,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 234,
+  "file": "svg/bouquet-234.svg",
+  "name": "Hidden Coral Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "double",
+  "palette": "Coral Reef",
+  "color_mode": "radial ombre",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "anemone",
+   "chrysanthemum",
+   "craspedia",
+   "poppy"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "frame",
+  "seed": 5531,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 235,
+  "file": "svg/bouquet-235.svg",
+  "name": "Midnight Blush Posy",
+  "layout": "Petite Posy",
+  "wrap": "ribbon",
+  "palette": "Blush & Sage",
+  "color_mode": "rainbow sweep",
+  "focal": "orchid",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "orchid"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "grass"
+  ],
+  "background": "frame",
+  "seed": 5575,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 236,
+  "file": "svg/bouquet-236.svg",
+  "name": "Rustic Tropical Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Tropical Punch",
+  "color_mode": "mixed",
+  "focal": "lily",
+  "flowers": [
+   "cornflower",
+   "lavender",
+   "lily"
+  ],
+  "foliage": [
+   "fern",
+   "berries",
+   "wheat"
+  ],
+  "background": "none",
+  "seed": 5595,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 237,
+  "file": "svg/bouquet-237.svg",
+  "name": "Lush Tropical Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Tropical Punch",
+  "color_mode": "rainbow sweep",
+  "focal": "ranunculus",
+  "flowers": [
+   "baby's breath",
+   "cosmos",
+   "ranunculus"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "sun",
+  "seed": 5603,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 238,
+  "file": "svg/bouquet-238.svg",
+  "name": "Opal Cotton Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Cotton Candy",
+  "color_mode": "rainbow sweep",
+  "focal": "ranunculus",
+  "flowers": [
+   "cherry blossom",
+   "daisy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "grass",
+   "leaf"
+  ],
+  "background": "stripes",
+  "seed": 5608,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 239,
+  "file": "svg/bouquet-239.svg",
+  "name": "Lush Terracotta Solitaire",
+  "layout": "Solitaire",
+  "wrap": "glass",
+  "palette": "Terracotta",
+  "color_mode": "vertical ombre",
+  "focal": "poppy",
+  "flowers": [
+   "poppy"
+  ],
+  "foliage": [
+   "grass",
+   "fern"
+  ],
+  "background": "confetti",
+  "seed": 5647,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 240,
+  "file": "svg/bouquet-240.svg",
+  "name": "Garden Peacock Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Peacock",
+  "color_mode": "mixed",
+  "focal": "poppy",
+  "flowers": [
+   "calla lily",
+   "lavender",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "frame",
+  "seed": 5656,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 241,
+  "file": "svg/bouquet-241.svg",
+  "name": "Fiery Desert Dome",
+  "layout": "Classic Dome",
+  "wrap": "kraft",
+  "palette": "Desert Saffron",
+  "color_mode": "vertical ombre",
+  "focal": "rose",
+  "flowers": [
+   "carnation",
+   "hydrangea",
+   "rose"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "sun",
+  "seed": 5664,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 242,
+  "file": "svg/bouquet-242.svg",
+  "name": "Secret Emerald Tower",
+  "layout": "Grand Tower",
+  "wrap": "double",
+  "palette": "Emerald & Gold",
+  "color_mode": "radial ombre",
+  "focal": "orchid",
+  "flowers": [
+   "baby's breath",
+   "cornflower",
+   "orchid",
+   "poppy"
+  ],
+  "foliage": [
+   "wheat",
+   "berries",
+   "olive"
+  ],
+  "background": "none",
+  "seed": 5673,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 243,
+  "file": "svg/bouquet-243.svg",
+  "name": "Painted Mint Heart II",
+  "layout": "Sweetheart",
+  "wrap": "vase",
+  "palette": "Mint Sorbet",
+  "color_mode": "rainbow sweep",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily",
+   "cherry blossom",
+   "cornflower",
+   "lavender"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 5675,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 244,
+  "file": "svg/bouquet-244.svg",
+  "name": "Dusky Sunset Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "kraft",
+  "palette": "Sunset Dunes",
+  "color_mode": "radial ombre",
+  "focal": "peony",
+  "flowers": [
+   "lavender",
+   "peony",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "berries",
+   "eucalyptus",
+   "olive"
+  ],
+  "background": "sun",
+  "seed": 5709,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 245,
+  "file": "svg/bouquet-245.svg",
+  "name": "Dreamy Cherry Pyramid",
+  "layout": "Pyramid",
+  "wrap": "kraft",
+  "palette": "Cherry Blossom",
+  "color_mode": "rainbow sweep",
+  "focal": "carnation",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "carnation"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "dots",
+  "seed": 5716,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 246,
+  "file": "svg/bouquet-246.svg",
+  "name": "Silken Citrus Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "basket",
+  "palette": "Citrus Grove",
+  "color_mode": "monochrome",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cosmos",
+   "craspedia",
+   "ranunculus"
+  ],
+  "foliage": [
+   "fern",
+   "grass"
+  ],
+  "background": "frame",
+  "seed": 5747,
+  "wrap_label": "Woven basket"
+ },
+ {
+  "id": 247,
+  "file": "svg/bouquet-247.svg",
+  "name": "Tender Autumn Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "kraft",
+  "palette": "Autumn Ember",
+  "color_mode": "vertical ombre",
+  "focal": "poppy",
+  "flowers": [
+   "craspedia",
+   "daisy",
+   "poppy"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "rays",
+  "seed": 5751,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 248,
+  "file": "svg/bouquet-248.svg",
+  "name": "Silken Mint Fan",
+  "layout": "Peacock Fan",
+  "wrap": "vase",
+  "palette": "Mint Sorbet",
+  "color_mode": "mixed",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "baby's breath",
+   "chrysanthemum",
+   "cosmos"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "fern"
+  ],
+  "background": "rays",
+  "seed": 5753,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 249,
+  "file": "svg/bouquet-249.svg",
+  "name": "Garden Lavender Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "double",
+  "palette": "Lavender Fields",
+  "color_mode": "radial ombre",
+  "focal": "peony",
+  "flowers": [
+   "calla lily",
+   "lavender",
+   "peony"
+  ],
+  "foliage": [
+   "fern",
+   "eucalyptus",
+   "olive"
+  ],
+  "background": "sun",
+  "seed": 5762,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 250,
+  "file": "svg/bouquet-250.svg",
+  "name": "Amber Terracotta Posy",
+  "layout": "Petite Posy",
+  "wrap": "vase",
+  "palette": "Terracotta",
+  "color_mode": "monochrome",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "baby's breath",
+   "chrysanthemum",
+   "rose"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "confetti",
+  "seed": 5769,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 251,
+  "file": "svg/bouquet-251.svg",
+  "name": "Whispering Nordic Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Nordic Frost",
+  "color_mode": "rainbow sweep",
+  "focal": "peony",
+  "flowers": [
+   "cherry blossom",
+   "lavender",
+   "peony"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "frame",
+  "seed": 5803,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 252,
+  "file": "svg/bouquet-252.svg",
+  "name": "Tender Wildflower Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Wildflower Meadow",
+  "color_mode": "monochrome",
+  "focal": "chrysanthemum",
+  "flowers": [
+   "chrysanthemum",
+   "lavender",
+   "ranunculus"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "grass",
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 5822,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 253,
+  "file": "svg/bouquet-253.svg",
+  "name": "Lush Nordic Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Nordic Frost",
+  "color_mode": "vertical ombre",
+  "focal": "protea",
+  "flowers": [
+   "daisy",
+   "protea"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "frame",
+  "seed": 5842,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 254,
+  "file": "svg/bouquet-254.svg",
+  "name": "Ocean Peacock Solitaire",
+  "layout": "Solitaire",
+  "wrap": "glass",
+  "palette": "Peacock",
+  "color_mode": "mixed",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily"
+  ],
+  "foliage": [
+   "wheat",
+   "berries",
+   "leaf"
+  ],
+  "background": "frame",
+  "seed": 5848,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 255,
+  "file": "svg/bouquet-255.svg",
+  "name": "Lush Vintage Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Vintage Rose",
+  "color_mode": "rainbow sweep",
+  "focal": "lily",
+  "flowers": [
+   "cornflower",
+   "craspedia",
+   "daisy",
+   "lily"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "arch",
+  "seed": 5851,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 256,
+  "file": "svg/bouquet-256.svg",
+  "name": "Electric Sunset Dome",
+  "layout": "Classic Dome",
+  "wrap": "kraft",
+  "palette": "Sunset Dunes",
+  "color_mode": "vertical ombre",
+  "focal": "hydrangea",
+  "flowers": [
+   "craspedia",
+   "hydrangea",
+   "rose"
+  ],
+  "foliage": [
+   "grass",
+   "leaf"
+  ],
+  "background": "sun",
+  "seed": 5896,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 257,
+  "file": "svg/bouquet-257.svg",
+  "name": "Moonlit Midnight Tower",
+  "layout": "Grand Tower",
+  "wrap": "newspaper",
+  "palette": "Midnight Garden",
+  "color_mode": "mixed",
+  "focal": "carnation",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "tulip"
+  ],
+  "foliage": [
+   "leaf"
+  ],
+  "background": "none",
+  "seed": 5903,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 258,
+  "file": "svg/bouquet-258.svg",
+  "name": "Royal Berry Heart",
+  "layout": "Sweetheart",
+  "wrap": "kraft",
+  "palette": "Berry Jam",
+  "color_mode": "mixed",
+  "focal": "protea",
+  "flowers": [
+   "cosmos",
+   "hydrangea",
+   "protea",
+   "tulip"
+  ],
+  "foliage": [
+   "leaf",
+   "grass",
+   "fern"
+  ],
+  "background": "frame",
+  "seed": 5907,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 259,
+  "file": "svg/bouquet-259.svg",
+  "name": "Morning Sunset Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "newspaper",
+  "palette": "Sunset Dunes",
+  "color_mode": "vertical ombre",
+  "focal": "orchid",
+  "flowers": [
+   "carnation",
+   "hydrangea",
+   "orchid"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "none",
+  "seed": 5918,
+  "wrap_label": "Newspaper wrap"
+ },
+ {
+  "id": 260,
+  "file": "svg/bouquet-260.svg",
+  "name": "Moonlit Desert Pyramid",
+  "layout": "Pyramid",
+  "wrap": "vase",
+  "palette": "Desert Saffron",
+  "color_mode": "radial ombre",
+  "focal": "orchid",
+  "flowers": [
+   "baby's breath",
+   "calla lily",
+   "orchid"
+  ],
+  "foliage": [
+   "leaf",
+   "olive",
+   "grass"
+  ],
+  "background": "none",
+  "seed": 5929,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 261,
+  "file": "svg/bouquet-261.svg",
+  "name": "Rustic Golden Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "basket",
+  "palette": "Golden Hour",
+  "color_mode": "vertical ombre",
+  "focal": "tulip",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "tulip"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "arch",
+  "seed": 5954,
+  "wrap_label": "Woven basket"
+ },
+ {
+  "id": 262,
+  "file": "svg/bouquet-262.svg",
+  "name": "Serene Plum Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "kraft",
+  "palette": "Plum Velvet",
+  "color_mode": "rainbow sweep",
+  "focal": "tulip",
+  "flowers": [
+   "craspedia",
+   "rose",
+   "tulip"
+  ],
+  "foliage": [
+   "berries",
+   "fern"
+  ],
+  "background": "arch",
+  "seed": 5973,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 263,
+  "file": "svg/bouquet-263.svg",
+  "name": "Wild Electric Fan",
+  "layout": "Peacock Fan",
+  "wrap": "kraft",
+  "palette": "Electric Neon",
+  "color_mode": "monochrome",
+  "focal": "calla lily",
+  "flowers": [
+   "anemone",
+   "calla lily",
+   "hydrangea"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "rays",
+  "seed": 5975,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 264,
+  "file": "svg/bouquet-264.svg",
+  "name": "Midnight Berry Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "ribbon",
+  "palette": "Berry Jam",
+  "color_mode": "radial ombre",
+  "focal": "tulip",
+  "flowers": [
+   "cherry blossom",
+   "daisy",
+   "hydrangea",
+   "tulip"
+  ],
+  "foliage": [
+   "olive",
+   "eucalyptus",
+   "wheat"
+  ],
+  "background": "none",
+  "seed": 5980,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 265,
+  "file": "svg/bouquet-265.svg",
+  "name": "Sugared Golden Posy",
+  "layout": "Petite Posy",
+  "wrap": "vase",
+  "palette": "Golden Hour",
+  "color_mode": "radial ombre",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cosmos",
+   "hydrangea"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "leaf"
+  ],
+  "background": "dots",
+  "seed": 6009,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 266,
+  "file": "svg/bouquet-266.svg",
+  "name": "Ocean Emerald Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Emerald & Gold",
+  "color_mode": "monochrome",
+  "focal": "dahlia",
+  "flowers": [
+   "carnation",
+   "craspedia",
+   "dahlia",
+   "tulip"
+  ],
+  "foliage": [
+   "wheat",
+   "fern"
+  ],
+  "background": "arch",
+  "seed": 6013,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 267,
+  "file": "svg/bouquet-267.svg",
+  "name": "Gilded Tropical Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Tropical Punch",
+  "color_mode": "vertical ombre",
+  "focal": "tulip",
+  "flowers": [
+   "baby's breath",
+   "carnation",
+   "cosmos",
+   "tulip"
+  ],
+  "foliage": [
+   "wheat",
+   "leaf"
+  ],
+  "background": "stripes",
+  "seed": 6045,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 268,
+  "file": "svg/bouquet-268.svg",
+  "name": "Moonlit Electric Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Electric Neon",
+  "color_mode": "mixed",
+  "focal": "sunflower",
+  "flowers": [
+   "sunflower"
+  ],
+  "foliage": [
+   "olive",
+   "grass"
+  ],
+  "background": "dots",
+  "seed": 6051,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 269,
+  "file": "svg/bouquet-269.svg",
+  "name": "Gilded Electric Solitaire",
+  "layout": "Solitaire",
+  "wrap": "vase",
+  "palette": "Electric Neon",
+  "color_mode": "monochrome",
+  "focal": "anemone",
+  "flowers": [
+   "anemone"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "frame",
+  "seed": 6052,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 270,
+  "file": "svg/bouquet-270.svg",
+  "name": "Starlit Sunset Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Sunset Dunes",
+  "color_mode": "monochrome",
+  "focal": "tulip",
+  "flowers": [
+   "baby's breath",
+   "cherry blossom",
+   "poppy",
+   "tulip"
+  ],
+  "foliage": [
+   "leaf",
+   "fern"
+  ],
+  "background": "dots",
+  "seed": 6053,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 271,
+  "file": "svg/bouquet-271.svg",
+  "name": "Fiery Wildflower Dome",
+  "layout": "Classic Dome",
+  "wrap": "vase",
+  "palette": "Wildflower Meadow",
+  "color_mode": "rainbow sweep",
+  "focal": "lily",
+  "flowers": [
+   "craspedia",
+   "lily",
+   "poppy"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 6065,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 272,
+  "file": "svg/bouquet-272.svg",
+  "name": "Fiery Cotton Tower",
+  "layout": "Grand Tower",
+  "wrap": "ribbon",
+  "palette": "Cotton Candy",
+  "color_mode": "monochrome",
+  "focal": "protea",
+  "flowers": [
+   "baby's breath",
+   "protea",
+   "rose"
+  ],
+  "foliage": [
+   "berries",
+   "grass"
+  ],
+  "background": "frame",
+  "seed": 6068,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 273,
+  "file": "svg/bouquet-273.svg",
+  "name": "Electric Peacock Heart",
+  "layout": "Sweetheart",
+  "wrap": "kraft",
+  "palette": "Peacock",
+  "color_mode": "vertical ombre",
+  "focal": "dahlia",
+  "flowers": [
+   "dahlia",
+   "hydrangea",
+   "poppy"
+  ],
+  "foliage": [
+   "wheat",
+   "leaf",
+   "fern"
+  ],
+  "background": "confetti",
+  "seed": 6091,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 274,
+  "file": "svg/bouquet-274.svg",
+  "name": "Enchanted Terracotta Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "basket",
+  "palette": "Terracotta",
+  "color_mode": "mixed",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "carnation",
+   "cornflower",
+   "craspedia"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "dots",
+  "seed": 6099,
+  "wrap_label": "Woven basket"
+ },
+ {
+  "id": 275,
+  "file": "svg/bouquet-275.svg",
+  "name": "Opal Peacock Pyramid",
+  "layout": "Pyramid",
+  "wrap": "double",
+  "palette": "Peacock",
+  "color_mode": "mixed",
+  "focal": "rose",
+  "flowers": [
+   "calla lily",
+   "craspedia",
+   "rose"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "stripes",
+  "seed": 6138,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 276,
+  "file": "svg/bouquet-276.svg",
+  "name": "Ocean Arabian Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "kraft",
+  "palette": "Arabian Nights",
+  "color_mode": "mixed",
+  "focal": "poppy",
+  "flowers": [
+   "lavender",
+   "poppy",
+   "rose"
+  ],
+  "foliage": [
+   "grass",
+   "eucalyptus",
+   "olive"
+  ],
+  "background": "frame",
+  "seed": 6146,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 277,
+  "file": "svg/bouquet-277.svg",
+  "name": "Crystal Cotton Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "vase",
+  "palette": "Cotton Candy",
+  "color_mode": "radial ombre",
+  "focal": "dahlia",
+  "flowers": [
+   "carnation",
+   "craspedia",
+   "dahlia"
+  ],
+  "foliage": [
+   "fern",
+   "wheat",
+   "grass"
+  ],
+  "background": "sun",
+  "seed": 6155,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 278,
+  "file": "svg/bouquet-278.svg",
+  "name": "Serene Lavender Fan",
+  "layout": "Peacock Fan",
+  "wrap": "kraft",
+  "palette": "Lavender Fields",
+  "color_mode": "rainbow sweep",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "hydrangea",
+   "tulip"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "wheat"
+  ],
+  "background": "confetti",
+  "seed": 6183,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 279,
+  "file": "svg/bouquet-279.svg",
+  "name": "Gilded Cherry Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "vase",
+  "palette": "Cherry Blossom",
+  "color_mode": "monochrome",
+  "focal": "lily",
+  "flowers": [
+   "cosmos",
+   "lavender",
+   "lily",
+   "tulip"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "confetti",
+  "seed": 6191,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 280,
+  "file": "svg/bouquet-280.svg",
+  "name": "Sugared Cherry Posy",
+  "layout": "Petite Posy",
+  "wrap": "vase",
+  "palette": "Cherry Blossom",
+  "color_mode": "monochrome",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cosmos",
+   "lavender",
+   "rose"
+  ],
+  "foliage": [
+   "grass",
+   "berries",
+   "wheat"
+  ],
+  "background": "dots",
+  "seed": 6196,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 281,
+  "file": "svg/bouquet-281.svg",
+  "name": "Tender Moonlit Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Moonlit Blues",
+  "color_mode": "mixed",
+  "focal": "carnation",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "craspedia",
+   "ranunculus"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "berries",
+   "leaf"
+  ],
+  "background": "dots",
+  "seed": 6208,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 282,
+  "file": "svg/bouquet-282.svg",
+  "name": "Enchanted Cotton Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Cotton Candy",
+  "color_mode": "rainbow sweep",
+  "focal": "protea",
+  "flowers": [
+   "anemone",
+   "daisy",
+   "hydrangea",
+   "protea"
+  ],
+  "foliage": [
+   "wheat",
+   "olive"
+  ],
+  "background": "none",
+  "seed": 6216,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 283,
+  "file": "svg/bouquet-283.svg",
+  "name": "Tender Terracotta Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bowl",
+  "palette": "Terracotta",
+  "color_mode": "mixed",
+  "focal": "lily",
+  "flowers": [
+   "lily",
+   "ranunculus",
+   "rose"
+  ],
+  "foliage": [
+   "fern",
+   "olive",
+   "eucalyptus"
+  ],
+  "background": "confetti",
+  "seed": 6235,
+  "wrap_label": "Ikebana bowl"
+ },
+ {
+  "id": 284,
+  "file": "svg/bouquet-284.svg",
+  "name": "Moonlit Moonlit Solitaire",
+  "layout": "Solitaire",
+  "wrap": "vase",
+  "palette": "Moonlit Blues",
+  "color_mode": "monochrome",
+  "focal": "peony",
+  "flowers": [
+   "peony"
+  ],
+  "foliage": [
+   "olive",
+   "fern",
+   "grass"
+  ],
+  "background": "dots",
+  "seed": 6236,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 285,
+  "file": "svg/bouquet-285.svg",
+  "name": "Wild Desert Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Desert Saffron",
+  "color_mode": "vertical ombre",
+  "focal": "orchid",
+  "flowers": [
+   "baby's breath",
+   "orchid",
+   "tulip"
+  ],
+  "foliage": [
+   "berries",
+   "wheat",
+   "fern"
+  ],
+  "background": "stripes",
+  "seed": 6262,
+  "wrap_label": "Wreath ring"
+ },
+ {
+  "id": 286,
+  "file": "svg/bouquet-286.svg",
+  "name": "Garden Autumn Dome",
+  "layout": "Classic Dome",
+  "wrap": "vase",
+  "palette": "Autumn Ember",
+  "color_mode": "vertical ombre",
+  "focal": "orchid",
+  "flowers": [
+   "carnation",
+   "hydrangea",
+   "orchid"
+  ],
+  "foliage": [
+   "leaf",
+   "berries"
+  ],
+  "background": "sun",
+  "seed": 6266,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 287,
+  "file": "svg/bouquet-287.svg",
+  "name": "Crystal Autumn Tower",
+  "layout": "Grand Tower",
+  "wrap": "vase",
+  "palette": "Autumn Ember",
+  "color_mode": "radial ombre",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "craspedia",
+   "rose"
+  ],
+  "foliage": [
+   "grass",
+   "leaf",
+   "fern"
+  ],
+  "background": "frame",
+  "seed": 6277,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 288,
+  "file": "svg/bouquet-288.svg",
+  "name": "Silken Terracotta Heart",
+  "layout": "Sweetheart",
+  "wrap": "sleeve",
+  "palette": "Terracotta",
+  "color_mode": "vertical ombre",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "daisy",
+   "hydrangea"
+  ],
+  "foliage": [
+   "fern",
+   "wheat"
+  ],
+  "background": "sun",
+  "seed": 6302,
+  "wrap_label": "Polka-dot sleeve"
+ },
+ {
+  "id": 289,
+  "file": "svg/bouquet-289.svg",
+  "name": "Silken Electric Spiral",
+  "layout": "Golden Spiral",
+  "wrap": "kraft",
+  "palette": "Electric Neon",
+  "color_mode": "monochrome",
+  "focal": "rose",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "rose"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "berries"
+  ],
+  "background": "dots",
+  "seed": 6312,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 290,
+  "file": "svg/bouquet-290.svg",
+  "name": "Velvet Arabian Pyramid",
+  "layout": "Pyramid",
+  "wrap": "double",
+  "palette": "Arabian Nights",
+  "color_mode": "monochrome",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "baby's breath",
+   "poppy",
+   "ranunculus"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "sun",
+  "seed": 6323,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 291,
+  "file": "svg/bouquet-291.svg",
+  "name": "Rustic Emerald Meadow",
+  "layout": "Wild Meadow",
+  "wrap": "ribbon",
+  "palette": "Emerald & Gold",
+  "color_mode": "monochrome",
+  "focal": "hydrangea",
+  "flowers": [
+   "cherry blossom",
+   "hydrangea"
+  ],
+  "foliage": [
+   "wheat"
+  ],
+  "background": "stripes",
+  "seed": 6328,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 292,
+  "file": "svg/bouquet-292.svg",
+  "name": "Midnight Cherry Cloud",
+  "layout": "Cloud Nine",
+  "wrap": "vase",
+  "palette": "Cherry Blossom",
+  "color_mode": "rainbow sweep",
+  "focal": "carnation",
+  "flowers": [
+   "carnation",
+   "cherry blossom",
+   "craspedia"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 6350,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 293,
+  "file": "svg/bouquet-293.svg",
+  "name": "Wild Lavender Fan",
+  "layout": "Peacock Fan",
+  "wrap": "double",
+  "palette": "Lavender Fields",
+  "color_mode": "monochrome",
+  "focal": "calla lily",
+  "flowers": [
+   "calla lily",
+   "carnation",
+   "cherry blossom",
+   "craspedia"
+  ],
+  "foliage": [
+   "eucalyptus",
+   "berries"
+  ],
+  "background": "arch",
+  "seed": 6352,
+  "wrap_label": "Double-layer paper"
+ },
+ {
+  "id": 294,
+  "file": "svg/bouquet-294.svg",
+  "name": "Desert Citrus Arch",
+  "layout": "Rainbow Arch",
+  "wrap": "kraft",
+  "palette": "Citrus Grove",
+  "color_mode": "rainbow sweep",
+  "focal": "anemone",
+  "flowers": [
+   "anemone",
+   "daisy",
+   "hydrangea"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "arch",
+  "seed": 6373,
+  "wrap_label": "Kraft paper cone"
+ },
+ {
+  "id": 295,
+  "file": "svg/bouquet-295.svg",
+  "name": "Silken Terracotta Posy",
+  "layout": "Petite Posy",
+  "wrap": "vase",
+  "palette": "Terracotta",
+  "color_mode": "mixed",
+  "focal": "dahlia",
+  "flowers": [
+   "cosmos",
+   "craspedia",
+   "dahlia"
+  ],
+  "foliage": [
+   "fern"
+  ],
+  "background": "dots",
+  "seed": 6381,
+  "wrap_label": "Ceramic vase"
+ },
+ {
+  "id": 296,
+  "file": "svg/bouquet-296.svg",
+  "name": "Serene Cherry Crescent",
+  "layout": "Crescent Moon",
+  "wrap": "ribbon",
+  "palette": "Cherry Blossom",
+  "color_mode": "radial ombre",
+  "focal": "tulip",
+  "flowers": [
+   "cosmos",
+   "hydrangea",
+   "tulip"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 6398,
+  "wrap_label": "Ribbon tie"
+ },
+ {
+  "id": 297,
+  "file": "svg/bouquet-297.svg",
+  "name": "Midnight Plum Cascade",
+  "layout": "Bridal Cascade",
+  "wrap": "handle",
+  "palette": "Plum Velvet",
+  "color_mode": "mixed",
+  "focal": "dahlia",
+  "flowers": [
+   "cornflower",
+   "dahlia",
+   "lavender",
+   "poppy"
+  ],
+  "foliage": [
+   "grass"
+  ],
+  "background": "stripes",
+  "seed": 6404,
+  "wrap_label": "Bridal handle"
+ },
+ {
+  "id": 298,
+  "file": "svg/bouquet-298.svg",
+  "name": "Whispering Wildflower Ikebana",
+  "layout": "Ikebana Line",
+  "wrap": "bottle",
+  "palette": "Wildflower Meadow",
+  "color_mode": "monochrome",
+  "focal": "tulip",
+  "flowers": [
+   "cherry blossom",
+   "tulip"
+  ],
+  "foliage": [
+   "eucalyptus"
+  ],
+  "background": "sun",
+  "seed": 6426,
+  "wrap_label": "Bud bottle"
+ },
+ {
+  "id": 299,
+  "file": "svg/bouquet-299.svg",
+  "name": "Serene Golden Solitaire",
+  "layout": "Solitaire",
+  "wrap": "glass",
+  "palette": "Golden Hour",
+  "color_mode": "rainbow sweep",
+  "focal": "hydrangea",
+  "flowers": [
+   "hydrangea"
+  ],
+  "foliage": [
+   "olive"
+  ],
+  "background": "rays",
+  "seed": 6431,
+  "wrap_label": "Glass vase"
+ },
+ {
+  "id": 300,
+  "file": "svg/bouquet-300.svg",
+  "name": "Ocean Terracotta Wreath",
+  "layout": "Garden Wreath",
+  "wrap": "wreath",
+  "palette": "Terracotta",
+  "color_mode": "monochrome",
+  "focal": "poppy",
+  "flowers": [
+   "calla lily",
+   "cherry blossom",
+   "craspedia",
+   "poppy"
+  ],
+  "foliage": [
+   "berries",
+   "grass",
+   "eucalyptus"
+  ],
+  "background": "none",
+  "seed": 6451,
+  "wrap_label": "Wreath ring"
+ }
+]

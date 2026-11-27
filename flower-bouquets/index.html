@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bouquet Atelier</title>
+<style>
+  :root {
+    --bg: #faf7f2; --card: #ffffff; --ink: #2b2622; --muted: #7a716a; --line: #e8e0d6; --accent: #b5476b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #17141a; --card: #221e26; --ink: #f1ebe6; --muted: #a59ca6; --line: #362f3b; --accent: #f08aa8; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 28px 16px 8px; max-width: 1280px; margin: 0 auto; }
+  h1 { margin: 0; font: 600 30px/1.1 Georgia, "Times New Roman", serif; letter-spacing: .3px; }
+  header p { margin: 6px 0 0; color: var(--muted); }
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line);
+    padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px; max-width: 1280px; margin: 0 auto; }
+  .controls input, .controls select { font: inherit; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line);
+    background: var(--card); color: var(--ink); min-width: 0; }
+  .controls input { flex: 1 1 180px; }
+  .controls select { flex: 0 1 170px; }
+  .count { align-self: center; color: var(--muted); font-size: 13px; margin-left: auto; }
+  main { max-width: 1280px; margin: 0 auto; padding: 16px; display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; cursor: zoom-in;
+    transition: transform .15s ease, box-shadow .15s ease; }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+  .card img { display: block; width: 100%; aspect-ratio: 4 / 5; }
+  .card .meta { padding: 8px 10px 10px; }
+  .card .no { font-size: 11px; color: var(--muted); letter-spacing: .5px; }
+  .card .nm { font-weight: 600; font-size: 14px; }
+  .card .tg { font-size: 12px; color: var(--muted); }
+  dialog { border: 0; border-radius: 14px; padding: 0; max-width: min(94vw, 860px); background: var(--card); color: var(--ink); }
+  dialog::backdrop { background: rgba(10, 8, 12, .7); }
+  .lb { display: grid; grid-template-columns: minmax(0, 1fr) 260px; }
+  .lb img { width: 100%; display: block; }
+  .lb aside { padding: 18px; border-left: 1px solid var(--line); }
+  .lb h2 { margin: 2px 0 10px; font: 600 22px/1.2 Georgia, serif; }
+  .lb dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; font-size: 13px; }
+  .lb dt { color: var(--muted); }
+  .lb .btns { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+  .lb a, .lb button { font: inherit; font-size: 13px; padding: 7px 12px; border-radius: 8px; border: 1px solid var(--line);
+    background: transparent; color: var(--ink); text-decoration: none; cursor: pointer; }
+  .lb a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  @media (max-width: 640px) {
+    .lb { grid-template-columns: 1fr; }
+    .lb aside { border-left: 0; border-top: 1px solid var(--line); }
+    main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .controls select { flex: 1 1 45%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bouquet Atelier</h1>
+  <p id="sub">Generated flower bouquet designs. Tap one to see its details and download the SVG.</p>
+</header>
+<div class="controls">
+  <input id="q" type="search" placeholder="Search names, flowers, palettes…">
+  <select id="layout"><option value="">All shapes</option></select>
+  <select id="flower"><option value="">All flowers</option></select>
+  <select id="wrap"><option value="">All wraps</option></select>
+  <select id="palette"><option value="">All palettes</option></select>
+  <span class="count" id="count"></span>
+</div>
+<main id="grid"></main>
+
+<dialog id="dlg">
+  <div class="lb">
+    <img id="dImg" alt="">
+    <aside>
+      <div class="no" id="dNo"></div>
+      <h2 id="dName"></h2>
+      <dl id="dMeta"></dl>
+      <div class="btns">
+        <a id="dDl" class="primary" download>Download SVG</a>
+        <button id="dPrev">‹ Prev</button>
+        <button id="dNext">Next ›</button>
+        <button id="dClose">Close</button>
+      </div>
+    </aside>
+  </div>
+</dialog>
+
+<script src="manifest.js"></script>
+<script>
+(function () {
+  const all = window.BOUQUETS || [];
+  const $ = (id) => document.getElementById(id);
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  const pad = (n) => String(n).padStart(3, "0");
+
+  function fill(sel, values) {
+    [...new Set(values)].sort().forEach((v) => {
+      const o = document.createElement("option");
+      o.value = v; o.textContent = cap(v); sel.appendChild(o);
+    });
+  }
+  fill($("layout"), all.map((b) => b.layout));
+  fill($("flower"), all.flatMap((b) => b.flowers));
+  fill($("wrap"), all.map((b) => b.wrap_label));
+  fill($("palette"), all.map((b) => b.palette));
+  $("sub").textContent = all.length + " generated flower bouquet designs. Tap one to see its details and download the SVG.";
+
+  let shown = [];
+  function render() {
+    const q = $("q").value.trim().toLowerCase();
+    const L = $("layout").value, F = $("flower").value, Wr = $("wrap").value, P = $("palette").value;
+    shown = all.filter((b) =>
+      (!L || b.layout === L) && (!F || b.flowers.includes(F)) && (!Wr || b.wrap_label === Wr) && (!P || b.palette === P) &&
+      (!q || [b.name, b.layout, b.palette, b.wrap_label, b.color_mode, ...b.flowers, ...b.foliage].join(" ").toLowerCase().includes(q)));
+    $("count").textContent = shown.length + " of " + all.length;
+    const grid = $("grid");
+    grid.innerHTML = "";
+    const frag = document.createDocumentFragment();
+    shown.forEach((b, i) => {
+      const c = document.createElement("div");
+      c.className = "card";
+      c.innerHTML = '<img loading="lazy" alt=""><div class="meta"><div class="no"></div><div class="nm"></div><div class="tg"></div></div>';
+      c.querySelector("img").src = b.file;
+      c.querySelector("img").alt = b.name;
+      c.querySelector(".no").textContent = "No. " + pad(b.id);
+      c.querySelector(".nm").textContent = b.name;
+      c.querySelector(".tg").textContent = b.layout + " · " + b.palette;
+      c.onclick = () => open(i);
+      frag.appendChild(c);
+    });
+    grid.appendChild(frag);
+  }
+
+  let cur = 0;
+  function open(i) {
+    if (!shown.length) return;
+    cur = (i + shown.length) % shown.length;
+    const b = shown[cur];
+    $("dImg").src = b.file; $("dImg").alt = b.name;
+    $("dNo").textContent = "No. " + pad(b.id) + " · seed " + b.seed;
+    $("dName").textContent = b.name;
+    const rows = [["Shape", b.layout], ["Wrapping", b.wrap_label], ["Palette", b.palette], ["Colour mode", cap(b.color_mode)],
+      ["Focal flower", cap(b.focal)], ["Flowers", b.flowers.map(cap).join(", ")], ["Greenery", b.foliage.map(cap).join(", ")],
+      ["Backdrop", cap(b.background)]];
+    const dl = $("dMeta"); dl.innerHTML = "";
+    rows.forEach(([k, v]) => {
+      const dt = document.createElement("dt"); dt.textContent = k;
+      const dd = document.createElement("dd"); dd.textContent = v; dd.style.margin = "0";
+      dl.append(dt, dd);
+    });
+    $("dDl").href = b.file;
+    $("dDl").setAttribute("download", "bouquet-" + pad(b.id) + ".svg");
+    if (!$("dlg").open) $("dlg").showModal();
+  }
+  $("dPrev").onclick = () => open(cur - 1);
+  $("dNext").onclick = () => open(cur + 1);
+  $("dClose").onclick = () => $("dlg").close();
+  $("dlg").addEventListener("click", (e) => { if (e.target === $("dlg")) $("dlg").close(); });
+  document.addEventListener("keydown", (e) => {
+    if (!$("dlg").open) return;
+    if (e.key === "ArrowLeft") open(cur - 1);
+    if (e.key === "ArrowRight") open(cur + 1);
+  });
+  ["q", "layout", "flower", "wrap", "palette"].forEach((id) => $(id).addEventListener("input", render));
+  render();
+})();
+</script>
+</body>
+</html>
