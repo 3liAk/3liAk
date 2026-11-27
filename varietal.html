@@ -412,6 +412,8 @@ dialog.review::backdrop{background:rgba(8,26,18,.72)}
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
     <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M16 4h4v4M4 20 20 4M20 16v4h-4M15 15l5 5M4 4l5 5"/></symbol>
   </defs>
 </svg>
@@ -437,6 +439,7 @@ dialog.review::backdrop{background:rgba(8,26,18,.72)}
       <button class="bt" id="undo" title="Undo (Ctrl+Z)" aria-label="Undo"><svg class="icon"><use href="#i-undo"/></svg></button>
       <button class="bt" id="redo" title="Redo (Ctrl+Shift+Z)" aria-label="Redo"><svg class="icon"><use href="#i-redo"/></svg></button>
       <button class="bt" id="spiral" title="Hand-tie spiral: re-arrange into the chosen shape" aria-label="Re-arrange as a hand-tied spiral"><svg class="icon"><use href="#i-spiral"/></svg></button>
+      <button class="bt" id="photoToggle" title="Show drawings instead of photos" aria-label="Show drawings instead of photos" aria-pressed="true"><svg class="icon"><use href="#i-photo"/></svg></button>
       <button class="bt" id="share" title="Copy a link to this design" aria-label="Copy share link"><svg class="icon"><use href="#i-link"/></svg></button>
       <button class="bt" id="saveimg" title="Save as image" aria-label="Save bouquet as image"><svg class="icon"><use href="#i-down"/></svg></button>
       <button class="bt" id="clear" title="Clear the bench" aria-label="Clear the bench"><svg class="icon"><use href="#i-trash"/></svg></button>
@@ -851,6 +854,9 @@ function defs(){
  <linearGradient id="gGlass" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".18" stop-color="#fff" stop-opacity=".06"/><stop offset=".8" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient>
  <pattern id="pWeave" width="16" height="12" patternUnits="userSpaceOnUse"><path d="M0 3 Q4 0 8 3 T16 3" stroke="#000" stroke-opacity=".22" stroke-width="2" fill="none"/><path d="M0 9 Q4 12 8 9 T16 9" stroke="#fff" stroke-opacity=".2" stroke-width="2" fill="none"/><path d="M8 0V12" stroke="#000" stroke-opacity=".12"/></pattern>
  <linearGradient id="gOmbre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF8F3"/><stop offset=".55" stop-color="${shade(ombreColor(),.35)}"/><stop offset="1" stop-color="${ombreColor()}"/></linearGradient>
+ <radialGradient id="gFeather" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff"/><stop offset=".74" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+ <mask id="mRound" maskUnits="userSpaceOnUse" x="-60" y="-60" width="120" height="120"><circle r="47" fill="url(#gFeather)"/></mask>
+ <mask id="mSpike" maskUnits="userSpaceOnUse" x="-40" y="-130" width="80" height="170"><ellipse cy="-46" rx="26" ry="70" fill="url(#gFeather)"/></mask>
  <radialGradient id="gFloor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
  </defs>`;
 }
@@ -921,13 +927,20 @@ function headTransform(it,p){
 }
 const drawCache=new Map();
 function drawOf(v,c){const key=v+c;if(!drawCache.has(key))drawCache.set(key,DRAW[v](V[v].colors[c][1]));return drawCache.get(key)}
+let photoMode=true;
+function headArt(it){
+ const ph=photoMode&&PHOTO[it.v];if(!ph)return drawOf(it.v,it.c);
+ const src=esc(ph.src);
+ if(SPIKE.has(it.v))return `<image href="${src}" x="-34" y="-124" width="68" height="156" preserveAspectRatio="xMidYMid slice" mask="url(#mSpike)"/>`;
+ return `<image href="${src}" x="-58" y="-58" width="116" height="116" preserveAspectRatio="xMidYMid slice" mask="url(#mRound)"/>`;
+}
 function zsort(){return S.items.map((it,i)=>[it,i]).sort((a,b)=>(a[0].z-b[0].z)||(a[1]-b[1]))}
 function render(){
  const ord=zsort();let stems='',heads='';
  for(const[it,i]of ord){const p=pos(it,i);const g=V[it.v].kind==='green';
   stems+=`<path id="s${it.id}" d="${stemPath(p)}" stroke="${g?'#5E7A4A':'#3F6B3A'}" stroke-width="${g?2.2:3}" fill="none" stroke-linecap="round"/>`;
   const v=V[it.v];
-  heads+=`<g class="head" id="h${it.id}" data-id="${it.id}" tabindex="0" role="button" aria-label="${esc(v.name)}, ${esc(v.colors[it.c][0])}${sel===it.id?', selected':''}" transform="${headTransform(it,p)}">${drawOf(it.v,it.c)}${hitShape(it.v)}</g>`}
+  heads+=`<g class="head" id="h${it.id}" data-id="${it.id}" tabindex="0" role="button" aria-label="${esc(v.name)}, ${esc(v.colors[it.c][0])}${sel===it.id?', selected':''}" transform="${headTransform(it,p)}">${headArt(it)}${hitShape(it.v)}</g>`}
  const s=S.items.find(i=>i.id===sel);let ring='';
  if(s){const i=S.items.indexOf(s),p=pos(s,i),sp=SPIKE.has(s.v);ring=sp?`<g transform="${headTransform(s,p)}"><ellipse class="selring" cy="-46" rx="30" ry="66"/></g>`:`<circle class="selring" cx="${p.x}" cy="${p.y}" r="${(50*s.s*STAGES[S.stage].k).toFixed(1)}"/>`}
  const ves=WRAPMAP[S.wrap.t].vessel;
@@ -1087,6 +1100,7 @@ async function loadPhotos(){
  }));
  if(!got)return;
  for(const v of ALL){const inf=INFO[WIKI[v.id]];if(inf&&inf.src)PHOTO[v.id]={src:inf.src,file:inf.file,page:inf.page}}
+ render();
  if(!document.querySelector('.chips')?.contains(document.activeElement))renderChips();
  renderIndex();
  if(!document.querySelector('#dirGrid')?.contains(document.activeElement))renderDir();
@@ -1265,6 +1279,7 @@ document.addEventListener('click',e=>{
  if(t.dataset.act){act(t.dataset.act);return}
  if(t.dataset.prompt!=null){S.card.msg=PROMPTS[+t.dataset.prompt][1];commit();render();renderCardPane();$('#msg').focus();return}
 });
+$('#photoToggle').onclick=e=>{photoMode=!photoMode;const b=e.currentTarget;b.setAttribute('aria-pressed',photoMode);const t=photoMode?'Show drawings instead of photos':'Show real photos';b.title=t;b.setAttribute('aria-label',t);b.querySelector('use').setAttribute('href',photoMode?'#i-photo':'#i-pen');render();toast(photoMode?'Real flower photos on the bench.':'Drawings on the bench. Drawings show the exact colour you picked.')};
 $('#undo').onclick=undo;$('#redo').onclick=redo;
 $('#spiral').onclick=()=>{if(S.items.length)tie()};$('#spiral2').onclick=()=>{if(S.items.length)tie();else toast('Add a few stems first.')};
 $('#clear').onclick=()=>{if(!S.items.length)return;S.items=[];sel=null;S.named=false;commit();renderAll();toast('Bench cleared. Undo brings it back.')};
@@ -1303,7 +1318,7 @@ function decode(h){try{const o=JSON.parse(decodeURIComponent(escape(atob(h))));c
 $('#share').onclick=async()=>{const url=location.href.split('#')[0]+'#b='+encode();try{history.replaceState(null,'','#b='+encode())}catch(e){}
  try{await navigator.clipboard.writeText(url);toast('Link copied. Whoever opens it gets this exact bouquet on their bench.')}catch(e){prompt('Copy this link to share your design:',url)}};
 function exportSVG(){
- const keep=sel;sel=null;render();const inner=stage.innerHTML;sel=keep;render();
+ const keep=sel,pm=photoMode;sel=null;photoMode=false;render();const inner=stage.innerHTML;sel=keep;photoMode=pm;render();
  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 780" width="1200" height="1560"><rect width="600" height="780" fill="#123D2B"/>${inner}<text x="24" y="44" font-family="Archivo,Arial Narrow,sans-serif" font-weight="800" font-size="26" fill="#fff">${esc(S.name)}</text><text x="24" y="66" font-family="Archivo,sans-serif" font-size="13" fill="#A9C2B1">VARIETAL · ${S.items.length} stems</text></svg>`;
 }
 $('#saveimg').onclick=()=>{if(!S.items.length){toast('Nothing on the bench yet.');return}
