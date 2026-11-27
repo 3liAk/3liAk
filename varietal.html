@@ -136,6 +136,42 @@ a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
 .chip .sw-top img.ph.on{opacity:1}
 .chip .sw-top .band.lab{height:24px;font-size:11.5px;font-weight:650;display:flex;align-items:center;padding:0 8px;text-align:left}
 .cred{font-size:11px;color:var(--ink-3)}
+/* directory */
+.dirtools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:-8px 0 22px}
+.dirtools .inp{max-width:360px;flex:1 1 220px}
+.dirtools .pr[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dircount{font-size:13px;color:var(--ink-3)}
+.dgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.dcard{position:relative;border:1px solid var(--ink);border-radius:2px;background:#fff;overflow:hidden;min-height:250px}
+.dcard[hidden]{display:none}
+.dface{display:block;width:100%;border:0;padding:0;background:transparent;text-align:left;cursor:pointer}
+.dph{display:block;position:relative;aspect-ratio:4/3;background:var(--bench);overflow:hidden}
+.dph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s var(--ease),transform .6s var(--ease)}
+.dph img.on{opacity:1}
+.dph svg{position:absolute;inset:12%;width:76%;height:76%}
+.dname{display:block;padding:9px 12px 11px}
+.dname b{display:block;font-stretch:var(--narrow);font-weight:800;font-size:22px;line-height:1.05}
+.dname i{display:block;font-size:12.5px;color:var(--ink-3)}
+.dbadge{position:absolute;left:8px;top:8px;background:var(--paper);color:var(--ink);font-size:11px;font-weight:700;padding:2px 6px;border-radius:2px;z-index:1}
+.dinfo{position:absolute;inset:0;background:var(--bench);color:var(--bench-ink);padding:14px 14px 12px;display:flex;flex-direction:column;gap:6px;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .35s var(--ease),visibility 0s .35s;z-index:2}
+.dcard.open .dinfo{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .35s var(--ease)}
+@media (hover:hover){.dcard:hover .dinfo{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .35s var(--ease)}.dcard:hover .dph img{transform:scale(1.04)}}
+.dinfo .dt{font-stretch:var(--narrow);font-weight:800;font-size:22px;line-height:1;color:#fff;margin:0}
+.dinfo .ds{font-size:12px;color:var(--bench-ink-2);margin:0}
+.dinfo .dm{margin:4px 0 0;font-size:13px;color:var(--bench-ink-2)}
+.dinfo .dm b{display:block;font-stretch:var(--narrow);font-size:24px;line-height:1.05;color:#fff;font-weight:800}
+.dinfo .dx{margin:2px 0 0;font-size:13px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.dinfo .da{margin-top:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dinfo .da a{font-size:11.5px;color:var(--bench-ink-2)}
+.dinfo .da a:hover{color:#fff}
+.dinfo .add{background:var(--paper);color:var(--ink);border-color:var(--paper);margin-left:auto}
+.dinfo .dclose{position:absolute;right:6px;top:6px;width:32px;height:32px;border:0;background:rgba(11,44,31,.85);color:var(--bench-ink);display:none;align-items:center;justify-content:center;border-radius:2px}
+.dcard.open .dclose{display:inline-flex}
+/* hover info on builder chips */
+.chip .hov{position:absolute;inset:0;bottom:24px;background:rgba(11,44,31,.92);color:#fff;padding:34px 10px 8px;font-size:12px;line-height:1.35;text-align:left;opacity:0;transition:opacity .2s;pointer-events:none;display:flex;flex-direction:column;gap:3px;overflow:hidden}
+.chip .hov b{font-stretch:var(--narrow);font-size:18px;line-height:1.05;font-weight:800}
+.chip .hov span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:var(--bench-ink-2)}
+@media (hover:hover){.chip .sw-top:hover .hov,.chip .sw-top:focus-visible .hov{opacity:1}}
 .chip .specline .cred{flex-basis:100%}
 .cred:hover{color:var(--ink)}
 table.idx td.thumb{width:64px;padding:6px 8px}
@@ -328,6 +364,13 @@ dialog.review::backdrop{background:rgba(8,26,18,.72)}
 @media (min-width:981px){ .cc .mini{display:none} }
 @media (min-width:981px) and (max-width:1199px){ .hook p{display:none} }
 @media (max-width:640px){
+  .dgrid{grid-template-columns:1fr 1fr;gap:10px}
+  .dcard{min-height:0}
+  .dname b{font-size:19px}
+  .dcard.open{grid-column:1/-1}
+  .dcard.open .dinfo{position:static;transform:none}
+  .dcard.open .dph{aspect-ratio:16/9}
+  .dinfo .dx{-webkit-line-clamp:6}
   .top{padding:0 16px;gap:12px}
   .mark span{display:none}
   .pane{padding:16px 16px 24px}
@@ -378,6 +421,7 @@ dialog.review::backdrop{background:rgba(8,26,18,.72)}
   <nav aria-label="Sections">
     <a href="#builder">Bench</a>
     <a href="#palettes">Palettes</a>
+    <a href="#directory">Directory</a>
     <a href="#index">Variety index</a>
   </nav>
 </header>
@@ -503,6 +547,19 @@ dialog.review::backdrop{background:rgba(8,26,18,.72)}
   <h2 id="palH">Start from a design</h2>
   <p class="sub">Ten designs, from a hand-tied heart to a crescent in an acrylic box. Load one onto the bench, then make it yours: swap colours, move heads, change the shape, add or take away stems.</p>
   <div class="preset-row" id="presetRow"></div>
+</section>
+
+<section class="sec dir" id="directory" aria-labelledby="dirH">
+  <h2 id="dirH">Sixty flowers, and what they say</h2>
+  <p class="sub">Hover over a flower, or tap it on a phone, to read what it is and what it has traditionally meant. Flowers marked “On the bench” can go straight into your bouquet.</p>
+  <div class="dirtools">
+    <label class="vh" for="dirQ">Search flowers</label>
+    <input class="inp" id="dirQ" type="search" placeholder="Search by name, meaning or family" autocomplete="off">
+    <button class="pr" id="dirBench" aria-pressed="false">On the bench only</button>
+    <span class="dircount" id="dirCount" aria-live="polite"></span>
+  </div>
+  <ul class="dgrid" id="dirGrid"></ul>
+  <p class="idx-note">Photos and descriptions load from Wikipedia when the page opens; each photo links to its credit and licence. Meanings are the traditional associations from the Victorian language of flowers and common gifting custom.</p>
 </section>
 
 <section class="sec" id="index" aria-labelledby="idxH">
@@ -922,17 +979,117 @@ function renderCard(){
 /* ================= photos (Wikipedia lead images, fetched in the visitor's browser) ================= */
 const PHOTO={};
 const credUrl=ph=>ph.file?'https://en.wikipedia.org/wiki/File:'+encodeURIComponent(ph.file):'https://en.wikipedia.org/wiki/'+encodeURIComponent(ph.page.replace(/ /g,'_'));
+const INFO={};
+const DIR=[
+ ['Rose','Rosa','Rosaceae','Rose','love and passion','rose'],
+ ['Tulip','Tulipa','Liliaceae','Tulip','perfect love','tulip'],
+ ['Sunflower','Helianthus annuus','Asteraceae','Common sunflower','adoration and loyalty','sunflower'],
+ ['Orchid','Orchidaceae','Orchidaceae','Orchidaceae','luxury and strength','orchid'],
+ ['Lily','Lilium','Liliaceae','Lilium','purity and renewal','lily'],
+ ['Daisy','Bellis perennis','Asteraceae','Bellis perennis','innocence','daisy'],
+ ['Lavender','Lavandula','Lamiaceae','Lavandula','devotion and calm','lavender'],
+ ['Jasmine','Jasminum','Oleaceae','Jasminum','grace and sweetness',null],
+ ['Arabian Jasmine','Jasminum sambac','Oleaceae','Jasminum sambac','warmth and affection','jasmine'],
+ ['Carnation','Dianthus caryophyllus','Caryophyllaceae','Dianthus caryophyllus','fascination and gratitude','carnation'],
+ ['Peony','Paeonia','Paeoniaceae','Peony','prosperity and honour','peony'],
+ ['Hibiscus','Hibiscus','Malvaceae','Hibiscus','delicate beauty',null],
+ ['Lotus','Nelumbo nucifera','Nelumbonaceae','Nelumbo nucifera','purity and rebirth',null],
+ ['Water Lily','Nymphaea','Nymphaeaceae','Nymphaea','peace and calm',null],
+ ['Marigold','Tagetes','Asteraceae','Tagetes','warmth and remembrance',null],
+ ['Daffodil','Narcissus','Amaryllidaceae','Narcissus (plant)','new beginnings',null],
+ ['Hydrangea','Hydrangea','Hydrangeaceae','Hydrangea','heartfelt thanks','hydrangea'],
+ ['Chrysanthemum','Chrysanthemum','Asteraceae','Chrysanthemum','joy and long life',null],
+ ['Dahlia','Dahlia','Asteraceae','Dahlia','elegance and commitment','dahlia'],
+ ['Magnolia','Magnolia','Magnoliaceae','Magnolia','dignity',null],
+ ['Camellia','Camellia japonica','Theaceae','Camellia japonica','admiration',null],
+ ['Gardenia','Gardenia jasminoides','Rubiaceae','Gardenia jasminoides','secret love',null],
+ ['Bougainvillea','Bougainvillea','Nyctaginaceae','Bougainvillea','passion',null],
+ ['Frangipani','Plumeria','Apocynaceae','Plumeria','grace and new beginnings',null],
+ ['Desert Rose','Adenium obesum','Apocynaceae','Adenium obesum','love that endures',null],
+ ['Oleander','Nerium oleander','Apocynaceae','Nerium','caution: beautiful but poisonous',null],
+ ['Iris','Iris','Iridaceae','Iris (plant)','hope and wisdom',null],
+ ['Poppy','Papaver rhoeas','Papaveraceae','Papaver rhoeas','remembrance',null],
+ ['Violet','Viola','Violaceae','Viola (plant)','modesty and faithfulness',null],
+ ['Lilac','Syringa vulgaris','Oleaceae','Syringa vulgaris','first love',null],
+ ['Zinnia','Zinnia','Asteraceae','Zinnia','lasting friendship',null],
+ ['Petunia','Petunia','Solanaceae','Petunia','soothing company',null],
+ ['Begonia','Begonia','Begoniaceae','Begonia','a gentle warning',null],
+ ['Geranium','Pelargonium','Geraniaceae','Pelargonium','comfort and friendship',null],
+ ['Gerbera','Gerbera','Asteraceae','Gerbera','cheerfulness','gerbera'],
+ ['Freesia','Freesia','Iridaceae','Freesia','trust and friendship',null],
+ ['Gladiolus','Gladiolus','Iridaceae','Gladiolus','strength of character',null],
+ ['Anemone','Anemone coronaria','Ranunculaceae','Anemone coronaria','anticipation','anemone'],
+ ['Ranunculus','Ranunculus asiaticus','Ranunculaceae','Ranunculus asiaticus','charm','ranunculus'],
+ ['Snapdragon','Antirrhinum majus','Plantaginaceae','Antirrhinum majus','grace under pressure',null],
+ ['Cosmos','Cosmos bipinnatus','Asteraceae','Cosmos bipinnatus','harmony',null],
+ ['Azalea','Rhododendron','Ericaceae','Azalea','take care of yourself',null],
+ ['Morning Glory','Ipomoea purpurea','Convolvulaceae','Ipomoea purpurea','affection',null],
+ ['Cherry Blossom','Prunus serrulata','Rosaceae','Cherry blossom','beauty that passes',null],
+ ['Calla Lily','Zantedeschia aethiopica','Araceae','Zantedeschia aethiopica','magnificence','calla'],
+ ['Bird of Paradise','Strelitzia reginae','Strelitziaceae','Strelitzia reginae','joy and freedom','strelitzia'],
+ ['King Protea','Protea cynaroides','Proteaceae','Protea cynaroides','courage and change','protea'],
+ ['Amaryllis','Hippeastrum','Amaryllidaceae','Hippeastrum','pride and determination',null],
+ ['Hyacinth','Hyacinthus orientalis','Asparagaceae','Hyacinthus orientalis','playfulness',null],
+ ['Bluebell','Hyacinthoides non-scripta','Asparagaceae','Hyacinthoides non-scripta','humility and constancy',null],
+ ['Crocus','Crocus','Iridaceae','Crocus','youthful cheer',null],
+ ['Foxglove','Digitalis purpurea','Plantaginaceae','Digitalis purpurea','insincerity (and it is poisonous)',null],
+ ['Sweet Pea','Lathyrus odoratus','Fabaceae','Sweet pea','thank you, and goodbye',null],
+ ['Forget-me-not','Myosotis','Boraginaceae','Myosotis','true love and remembrance',null],
+ ['Lantana','Lantana camara','Verbenaceae','Lantana camara','rigour',null],
+ ['Passion Flower','Passiflora','Passifloraceae','Passiflora','faith',null],
+ ['Edelweiss','Leontopodium nivale','Asteraceae','Leontopodium nivale','courage and devotion',null],
+ ['Periwinkle','Catharanthus roseus','Apocynaceae','Catharanthus roseus','early friendship',null],
+ ['Pansy','Viola × wittrockiana','Violaceae','Pansy','thoughts of you',null],
+ ['Aster','Aster amellus','Asteraceae','Aster amellus','patience and elegance',null],
+];
+const credFor=t=>{const i=INFO[t];return i&&i.file?'https://en.wikipedia.org/wiki/File:'+encodeURIComponent(i.file):null};
+function renderDir(){
+ $('#dirGrid').innerHTML=DIR.map(([name,sci,fam,t,mean,bid],i)=>{const inf=INFO[t]||{},cr=credFor(t);
+  const fallback=bid?`<svg viewBox="${SPIKE.has(bid)?'-60 -112 120 132':'-50 -50 100 100'}" aria-hidden="true">${DRAW[bid](V[bid].colors[0][1])}</svg>`:'';
+  return `<li class="dcard" data-i="${i}" data-s="${esc((name+' '+sci+' '+fam+' '+mean).toLowerCase())}" data-b="${bid?1:0}">
+   <button class="dface" aria-expanded="false" aria-controls="di${i}">
+    <span class="dph">${fallback}${inf.src?`<img src="${esc(inf.src)}" alt="${esc(name)}" loading="lazy" onload="this.classList.add('on')" onerror="this.remove()">`:''}</span>
+    ${bid?'<span class="dbadge">On the bench</span>':''}
+    <span class="dname"><b>${esc(name)}</b><i>${esc(sci)}</i></span>
+   </button>
+   <div class="dinfo" id="di${i}">
+    <button class="dclose" data-dclose aria-label="Close ${esc(name)} details"><svg class="icon"><use href="#i-x"/></svg></button>
+    <p class="dt">${esc(name)}</p><p class="ds"><i>${esc(sci)}</i> · ${esc(fam)}</p>
+    <p class="dm">Traditionally says<b>${esc(mean)}</b></p>
+    <p class="dx">${esc(inf.extract||'')}</p>
+    <div class="da">${cr?`<a href="${cr}" target="_blank" rel="noopener">Photo credit</a>`:''}<a href="https://en.wikipedia.org/wiki/${encodeURIComponent((inf.page||t).replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>${bid?`<button class="add" data-add="${bid}" data-jump="1"><svg class="icon"><use href="#i-plus"/></svg>Add to bench</button>`:''}</div>
+   </div></li>`}).join('');
+ filterDir();
+}
+function filterDir(){const q=$('#dirQ').value.trim().toLowerCase(),only=$('#dirBench').getAttribute('aria-pressed')==='true';let n=0;
+ document.querySelectorAll('.dcard').forEach(li=>{const show=(!q||li.dataset.s.includes(q))&&(!only||li.dataset.b==='1');li.hidden=!show;if(show)n++});
+ $('#dirCount').textContent=`${n} of ${DIR.length} flowers`}
+$('#dirQ').addEventListener('input',filterDir);
+$('#dirBench').addEventListener('click',e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');filterDir()});
+$('#dirGrid').addEventListener('click',e=>{
+ const face=e.target.closest('.dface'),close=e.target.closest('[data-dclose]');
+ if(face||close){const li=(face||close).closest('.dcard');const open=close?false:!li.classList.contains('open');
+  document.querySelectorAll('.dcard.open').forEach(x=>{x.classList.remove('open');x.querySelector('.dface').setAttribute('aria-expanded','false')});
+  if(open){li.classList.add('open');li.querySelector('.dface').setAttribute('aria-expanded','true')}else if(close)li.querySelector('.dface').focus()}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const o=document.querySelector('.dcard.open');if(o){o.classList.remove('open');const f=o.querySelector('.dface');f.setAttribute('aria-expanded','false');f.focus()}}});
 async function loadPhotos(){
- const list=ALL.filter(v=>WIKI[v.id]);
- const q=new URLSearchParams({action:'query',format:'json',formatversion:'2',origin:'*',redirects:'1',prop:'pageimages',piprop:'thumbnail|name',pithumbsize:'480',pilimit:'50',titles:list.map(v=>WIKI[v.id]).join('|')});
- try{
-  const data=await(await fetch('https://en.wikipedia.org/w/api.php?'+q)).json();
-  const resolve={};for(const m of[...(data.query.normalized||[]),...(data.query.redirects||[])])resolve[m.from]=m.to;
-  const pages={};for(const pg of data.query.pages)pages[pg.title]=pg;
-  for(const v of list){let t=WIKI[v.id],g=0;while(resolve[t]&&g++<5)t=resolve[t];const pg=pages[t];if(pg&&pg.thumbnail)PHOTO[v.id]={src:pg.thumbnail.source,file:pg.pageimage,page:pg.title}}
-  if(!document.querySelector('.chips')?.contains(document.activeElement))renderChips();
-  renderIndex();
- }catch(e){/* offline or blocked: the drawn flowers stay */}
+ const titles=[...new Set([...DIR.map(d=>d[3]),...Object.values(WIKI)])];
+ const batches=[];for(let i=0;i<titles.length;i+=20)batches.push(titles.slice(i,i+20));
+ let got=false;
+ await Promise.all(batches.map(async b=>{
+  const q=new URLSearchParams({action:'query',format:'json',formatversion:'2',origin:'*',redirects:'1',prop:'pageimages|extracts',piprop:'thumbnail|name',pithumbsize:'480',pilimit:'50',exintro:'1',explaintext:'1',exsentences:'2',exlimit:'20',titles:b.join('|')});
+  try{const data=await(await fetch('https://en.wikipedia.org/w/api.php?'+q)).json();
+   const resolve={};for(const m of[...(data.query.normalized||[]),...(data.query.redirects||[])])resolve[m.from]=m.to;
+   const pages={};for(const pg of data.query.pages)pages[pg.title]=pg;
+   for(const t of b){let k=t,g=0;while(resolve[k]&&g++<5)k=resolve[k];const pg=pages[k];if(!pg)continue;INFO[t]={src:pg.thumbnail&&pg.thumbnail.source,file:pg.pageimage,page:pg.title,extract:pg.extract};got=true}
+  }catch(e){}
+ }));
+ if(!got)return;
+ for(const v of ALL){const inf=INFO[WIKI[v.id]];if(inf&&inf.src)PHOTO[v.id]={src:inf.src,file:inf.file,page:inf.page}}
+ if(!document.querySelector('.chips')?.contains(document.activeElement))renderChips();
+ renderIndex();
+ if(!document.querySelector('#dirGrid')?.contains(document.activeElement))renderDir();
 }
 
 /* ================= panel: chips ================= */
@@ -946,6 +1103,7 @@ function chipHTML(v){
   <button class="sw-top" style="background:${bg}" data-add="${v.id}" aria-label="Add one ${esc(v.name)}, ${esc(v.colors[c][0])}">
    <svg viewBox="${spike?'-60 -112 120 132':'-58 -50 116 100'}" aria-hidden="true"><g transform="${spike?'':'scale(.95)'}">${DRAW[v.id](v.colors[c][1])}</g></svg>
    ${ph?`<img class="ph" src="${esc(ph.src)}" alt="${esc(v.name)}, species photo" loading="lazy" onload="this.classList.add('on')" onerror="this.remove()">`:''}
+   <span class="hov" aria-hidden="true"><b>Says ${esc(v.meaning)}</b><span>${esc((INFO[WIKI[v.id]]||{}).extract||'Click to add a stem to your bench.')}</span></span>
    <span class="band${ph?' lab':''}" style="background:${hex};color:${lum(hex)>.4?'#0E1A13':'#fff'}">${ph?'Your colour: '+esc(v.colors[c][0]):''}</span><span class="code">${codeOf(v.id,c)}</span><span class="cnt">${n}</span>
   </button>
   <div class="meta">
@@ -1208,7 +1366,7 @@ function say(m){$('#live').textContent=m}
 
 /* ================= boot ================= */
 const hm=location.hash.match(/^#b=(.+)$/);const fromLink=hm&&decode(hm[1]);
-renderPresets();renderIndex();loadPhotos();
+renderPresets();renderIndex();renderDir();loadPhotos();
 if(fromLink){S=fromLink;const t=S.items.map(i=>({x:i.x,y:i.y}));renderPanels();animateTo(t,S.items.map(()=>({x:B.x,y:B.y})),900);lastSnap=snap();toast('Someone shared this bouquet with you. Change anything you like.')}
 else{renderPanels();const pr=PRESETS[0];for(const[v,c,n]of pr.items)for(let k=0;k<n;k++)S.items.push({id:uid++,v,c,x:B.x,y:B.y,s:1,r:Math.round((Math.random()-.5)*30),z:V[v].kind==='green'?-1:0});S.wrap={t:pr.wrap[0],c:pr.wrap[1]};S.ribbon={t:pr.ribbon[0],c:pr.ribbon[1]};
  renderPanels();animateTo(shapePoints(S.items,S.shape),S.items.map(()=>({x:B.x,y:B.y})),1100);lastSnap=snap()}
