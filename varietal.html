@@ -131,6 +131,15 @@ a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
 .chip.has .cnt{display:inline-flex}
 .chip .sw-top:hover{filter:brightness(1.04)}
 .chip .sw-top .band{position:absolute;left:0;right:0;bottom:0;height:14px;border-top:1px solid rgba(0,0,0,.12)}
+.chip.photo .sw-top{height:138px}
+.chip .sw-top img.ph{position:absolute;left:0;top:0;width:100%;height:calc(100% - 24px);object-fit:cover;opacity:0;transition:opacity .4s var(--ease);background:var(--paper-2)}
+.chip .sw-top img.ph.on{opacity:1}
+.chip .sw-top .band.lab{height:24px;font-size:11.5px;font-weight:650;display:flex;align-items:center;padding:0 8px;text-align:left}
+.cred{font-size:11px;color:var(--ink-3)}
+.chip .specline .cred{flex-basis:100%}
+.cred:hover{color:var(--ink)}
+table.idx td.thumb{width:64px;padding:6px 8px}
+table.idx td.thumb img,table.idx td.thumb svg{width:48px;height:48px;object-fit:cover;border-radius:2px;display:block;background:var(--bench)}
 .chip .meta{padding:8px 10px 10px;border-top:1px solid var(--ink);display:flex;flex-direction:column;gap:6px;flex:1}
 .chip .vn{font-weight:700;font-size:14px;line-height:1.15}
 .chip .vc{font-size:12px;color:var(--ink-2)}
@@ -218,7 +227,7 @@ input[type=range]{width:100%;accent-color:var(--ink)}
 .preset-row{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .preset{border:1px solid var(--ink);background:#fff;border-radius:2px;padding:0;text-align:left;display:flex;flex-direction:column;overflow:hidden;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
 .preset:hover{transform:translateY(-4px);box-shadow:0 14px 28px -16px rgba(14,26,19,.5)}
-.preset .pv{height:190px;position:relative;background:var(--bench)}
+.preset .pv{height:200px;position:relative;background:var(--bench)}
 .preset .pv svg{position:absolute;inset:0;width:100%;height:100%}
 .preset .ps{display:flex;height:16px}
 .preset .ps span{flex:1}
@@ -491,8 +500,8 @@ dialog.review::backdrop{background:rgba(8,26,18,.72)}
 </section>
 
 <section class="sec" id="palettes" aria-labelledby="palH">
-  <h2 id="palH">Start from a palette</h2>
-  <p class="sub">Five colour cards our florists keep coming back to. Load one onto the bench, then make it yours: swap colours, move heads, add or take away stems.</p>
+  <h2 id="palH">Start from a design</h2>
+  <p class="sub">Ten designs, from a hand-tied heart to a crescent in an acrylic box. Load one onto the bench, then make it yours: swap colours, move heads, change the shape, add or take away stems.</p>
   <div class="preset-row" id="presetRow"></div>
 </section>
 
@@ -506,7 +515,7 @@ dialog.review::backdrop{background:rgba(8,26,18,.72)}
 
 <footer>
   <div class="in">
-    <div><b>VARIETAL</b><p>Flower studio, Dubai. This is a demonstration storefront: prices, stock and delivery are illustrative, and no order placed here is charged or sent.</p></div>
+    <div><b>VARIETAL</b><p>Flower studio, Dubai. This is a demonstration storefront: prices, stock and delivery are illustrative, and no order placed here is charged or sent.</p><p>Species photos load from Wikipedia and Wikimedia Commons; each one links to its photographer’s credit and licence. Photos show the species; the colour band under each shows the colour you picked.</p></div>
     <p>Made stem by stem on the bench above.</p>
   </div>
 </footer>
@@ -536,6 +545,14 @@ const FLOWERS=[
  {id:'delphinium',name:'Delphinium',code:'DE',cm:80,life:[6,9],price:16,kind:'spike',meaning:'big-heartedness',colors:[['Gulf Blue','#2F5FC4'],['Sky','#8DB4EA'],['White','#F1F1EE'],['Violet','#5A3E9E']]},
  {id:'orchid',name:'Phalaenopsis',code:'OR',cm:50,life:[14,21],price:28,kind:'focal',meaning:'strength',colors:[['White','#F6F3F2'],['Magenta','#C02F8E'],['Lime','#D9E28A']]},
  {id:'gypsophila',name:'Gypsophila',code:'GY',cm:60,life:[7,10],price:7,kind:'filler',meaning:'everlasting',colors:[['White','#FAFAF7'],['Blush','#F3D3DA']]},
+ {id:'dahlia',name:'Dahlia',code:'DA',cm:50,life:[4,6],price:15,kind:'focal',meaning:'elegance',colors:[['Café au Lait','#EBC8B4'],['Burgundy','#6F1730'],['Coral','#F2795B'],['Lilac','#C6A6D8']]},
+ {id:'hydrangea',name:'Hydrangea',code:'HY',cm:45,life:[5,8],price:26,kind:'focal',size:1.15,meaning:'heartfelt thanks',colors:[['Blue','#7FA3D9'],['White','#EEF0EA'],['Pink','#E7A6C1'],['Antique Green','#AFC39A']]},
+ {id:'calla',name:'Calla Lily',code:'CL',cm:60,life:[8,12],price:14,kind:'mid',meaning:'magnificence',colors:[['White','#F5F3EC'],['Mango','#F2973A'],['Black Star','#3B1430'],['Blush','#EBC0C3']]},
+ {id:'protea',name:'King Protea',code:'KP',cm:60,life:[10,14],price:38,kind:'focal',size:1.1,meaning:'courage',colors:[['King Pink','#E58FA0'],['Cream','#EADBC2']]},
+ {id:'lavender',name:'Lavender',code:'LA',cm:45,life:[7,10],price:5,kind:'spike',meaning:'devotion',colors:[['Hidcote','#6E5AA8'],['Pale','#A99BD3']]},
+ {id:'daisy',name:'Field Daisy',code:'FD',cm:45,life:[7,10],price:4,kind:'filler',size:.72,meaning:'innocence',colors:[['White','#FAF8F2']]},
+ {id:'strelitzia',name:'Bird of Paradise',code:'BP',cm:90,life:[10,14],price:22,kind:'spike',meaning:'joy',colors:[['Orange','#F28A1D']]},
+ {id:'jasmine',name:'Arabian Jasmine',code:'AJ',cm:30,life:[3,5],price:6,kind:'filler',size:.85,meaning:'warmth',colors:[['White','#FBFAF5']]},
 ];
 const FOLIAGE=[
  {id:'eucalyptus',name:'Silver Dollar Eucalyptus',code:'EU',cm:60,life:[10,14],price:6,kind:'green',meaning:'protection',colors:[['Silver','#8DAA9D'],['Baby Blue','#7E9BA0']]},
@@ -544,19 +561,27 @@ const FOLIAGE=[
  {id:'pampas',name:'Pampas Plume',code:'PA',cm:90,life:null,price:9,kind:'green',dried:true,meaning:'welcome',colors:[['Natural','#DCC9A6'],['Blush','#E6B9A9'],['Bleached','#F0EAE0']]},
 ];
 const ALL=[...FLOWERS,...FOLIAGE];
+const WIKI={rose:'Rose',peony:'Peony',ranunculus:'Ranunculus asiaticus',tulip:'Tulip',gerbera:'Gerbera',sunflower:'Common sunflower',anemone:'Anemone coronaria',lily:'Lilium',carnation:'Dianthus caryophyllus',delphinium:'Delphinium',orchid:'Phalaenopsis',gypsophila:'Gypsophila paniculata',dahlia:'Dahlia',hydrangea:'Hydrangea',calla:'Zantedeschia aethiopica',protea:'Protea cynaroides',lavender:'Lavandula',daisy:'Leucanthemum vulgare',strelitzia:'Strelitzia reginae',jasmine:'Jasminum sambac',eucalyptus:'Eucalyptus cinerea',fern:'Rumohra adiantiformis',olive:'Olive',pampas:'Cortaderia selloana'};
 const V=Object.fromEntries(ALL.map((v,i)=>[v.id,Object.assign(v,{idx:i})]));
 const WRAPS=[
  {id:'kraft',name:'Kraft paper',price:10,colors:[['Kraft','#B98C5C']]},
  {id:'tissue',name:'Tissue',price:15,colors:[['Blush','#F1C3CC'],['Sage','#B7CCB1'],['Ink','#22282A'],['Lilac','#CDBEE4'],['Sand','#E3D3B8']]},
  {id:'linen',name:'Linen',price:25,colors:[['Oat','#E2D9C6'],['Clay','#C79A80'],['Moss','#8E9B74']]},
  {id:'newsprint',name:'Newsprint',price:10,colors:[['Paper','#EDEBE4']]},
+ {id:'korean',name:'Korean layered',price:20,colors:[['Rose & white','#E8A0B4'],['Black & white','#1E2120'],['Sage & white','#A9C0A6'],['Lavender & white','#B8A9DA']]},
+ {id:'ombre',name:'Ombré tissue',price:18,colors:[['Coral','#F08A72'],['Plum','#7A2E5C'],['Gulf','#3E6FC2'],['Sun','#F2B233']]},
  {id:'bare',name:'Bare hand-tie',price:0,colors:[]},
 ];
 const VESSELS=[
  {id:'glass',name:'Glass cylinder',price:45,vessel:true,colors:[['Clear','#DDEEEA']]},
  {id:'ceramic',name:'Ceramic vase',price:65,vessel:true,colors:[['Chalk','#ECE8E0'],['Cobalt','#25428F'],['Basalt','#2A2D2B'],['Clay','#B9603F']]},
  {id:'box',name:'Hat box',price:55,vessel:true,colors:[['Noir','#161917'],['Blush','#EDC3C8'],['Ivory','#F2EDE3']]},
+ {id:'basket',name:'Woven basket',price:50,vessel:true,colors:[['Natural','#C49A62'],['Whitewash','#E4DCCB'],['Black','#2B2622']]},
+ {id:'bag',name:'Flower bag',price:30,vessel:true,colors:[['Kraft','#B98C5C'],['White','#F1EEE7'],['Black','#1C1E1D']]},
+ {id:'bowl',name:'Glass bubble bowl',price:55,vessel:true,colors:[['Clear','#DDEEEA']]},
+ {id:'acrylic',name:'Acrylic box',price:70,vessel:true,colors:[['Clear','#E6F0F3']]},
 ];
+const VG={glass:{y:524,h:92},ceramic:{y:524,h:58},box:{y:548,h:128},basket:{y:548,h:124},bag:{y:514,h:112},bowl:{y:552,h:48},acrylic:{y:524,h:104}};
 const WRAPMAP=Object.fromEntries([...WRAPS,...VESSELS].map(w=>[w.id,w]));
 const RIBBONS=[
  {id:'satin',name:'Satin bow',price:8,colors:[['Ivory','#F4EEE2'],['Blush','#EBB1BE'],['Gulf','#2F5FC4'],['Gold','#C9A24A'],['Black','#141414'],['Crimson','#A3122F']]},
@@ -566,13 +591,18 @@ const RIBBONS=[
 ];
 const RIBMAP=Object.fromEntries(RIBBONS.map(r=>[r.id,r]));
 const STAGES=[{id:0,name:'Bud',sub:'Lasts longest',k:.8,life:2},{id:1,name:'Half-open',sub:'Balanced',k:.94,life:0},{id:2,name:'Full bloom',sub:'Impact today',k:1.08,life:-2}];
-const SHAPES=[{id:'dome',name:'Dome'},{id:'cascade',name:'Cascade'},{id:'wild',name:'Garden'},{id:'tall',name:'Tall'}];
+const SHAPES=[{id:'dome',name:'Dome'},{id:'cascade',name:'Cascade'},{id:'wild',name:'Garden'},{id:'tall',name:'Tall'},{id:'posy',name:'Posy'},{id:'crescent',name:'Crescent'},{id:'heart',name:'Heart'},{id:'fan',name:'Fan'}];
 const PRESETS=[
- {id:'desert',name:'Desert Rose',note:'Blush, apricot and silver',items:[['rose',0,5],['ranunculus',0,4],['peony',0,2],['gypsophila',1,2],['pampas',0,3],['eucalyptus',0,4]],wrap:['tissue',4],ribbon:['satin',1]},
- {id:'gulf',name:'Gulf Blue',note:'Delphinium, white and sea-glass green',items:[['delphinium',0,4],['anemone',0,4],['lily',0,2],['delphinium',1,2],['eucalyptus',1,4],['fern',0,2]],wrap:['newsprint',0],ribbon:['satin',2]},
- {id:'saffron',name:'Souk Saffron',note:'Sunflower, orange and olive',items:[['sunflower',0,3],['gerbera',0,4],['ranunculus',0,3],['tulip',2,3],['olive',0,4],['fern',1,2]],wrap:['kraft',0],ribbon:['twine',0]},
- {id:'majlis',name:'Majlis Night',note:'Crimson, plum and velvet',items:[['rose',1,5],['anemone',1,3],['ranunculus',3,3],['carnation',3,3],['rose',4,2],['fern',0,4]],wrap:['tissue',2],ribbon:['velvet',1]},
- {id:'eid',name:'Eid Morning',note:'White peony, orchid and olive',items:[['peony',2,3],['rose',2,4],['orchid',0,2],['gypsophila',0,3],['olive',1,4],['eucalyptus',0,2]],wrap:['linen',0],ribbon:['satin',3]},
+ {id:'desert',name:'Desert Rose',note:'Blush, apricot and silver',items:[['rose',0,5],['ranunculus',0,4],['peony',0,2],['gypsophila',1,2],['pampas',0,3],['eucalyptus',0,4]],wrap:['tissue',4],ribbon:['satin',1],shape:'dome'},
+ {id:'gulf',name:'Gulf Blue',note:'Delphinium, white and sea-glass green',items:[['delphinium',0,4],['anemone',0,4],['lily',0,2],['delphinium',1,2],['eucalyptus',1,4],['fern',0,2]],wrap:['newsprint',0],ribbon:['satin',2],shape:'tall'},
+ {id:'saffron',name:'Souk Saffron',note:'Sunflower, orange and olive',items:[['sunflower',0,3],['gerbera',0,4],['ranunculus',0,3],['tulip',2,3],['olive',0,4],['fern',1,2]],wrap:['kraft',0],ribbon:['twine',0],shape:'wild'},
+ {id:'majlis',name:'Majlis Night',note:'Crimson, plum and velvet',items:[['rose',1,5],['anemone',1,3],['ranunculus',3,3],['carnation',3,3],['rose',4,2],['fern',0,4]],wrap:['tissue',2],ribbon:['velvet',1],shape:'dome'},
+ {id:'eid',name:'Eid Morning',note:'White peony, orchid and olive',items:[['peony',2,3],['rose',2,4],['orchid',0,2],['gypsophila',0,3],['olive',1,4],['eucalyptus',0,2]],wrap:['linen',0],ribbon:['satin',3],shape:'cascade'},
+ {id:'heart',name:'Valentine Heart',note:'Crimson roses set as a heart',items:[['rose',1,16],['gypsophila',0,3]],wrap:['korean',1],ribbon:['satin',5],shape:'heart'},
+ {id:'hatta',name:'Hatta Wildflower',note:'Daisy, lavender and dahlia, loose',items:[['daisy',0,6],['lavender',0,4],['dahlia',2,3],['anemone',2,2],['olive',0,3],['pampas',0,2]],wrap:['newsprint',0],ribbon:['twine',0],shape:'wild'},
+ {id:'sun',name:'Desert Sun',note:'Protea, bird of paradise, mango calla',items:[['protea',0,2],['strelitzia',0,2],['calla',1,3],['gerbera',0,3],['eucalyptus',0,3]],wrap:['ombre',0],ribbon:['velvet',0],shape:'fan'},
+ {id:'baby',name:'New Baby Posy',note:'Hydrangea, daisy and butter ranunculus',items:[['hydrangea',1,2],['daisy',0,5],['ranunculus',2,4],['jasmine',0,3]],wrap:['basket',1],ribbon:['satin',0],shape:'posy'},
+ {id:'crescent',name:'Ramadan Crescent',note:'White calla, orchid and jasmine',items:[['calla',0,4],['orchid',0,2],['rose',2,4],['jasmine',0,3],['olive',1,3]],wrap:['acrylic',0],ribbon:['satin',3],shape:'crescent'},
 ];
 const PROMPTS=[['Birthday','Happy birthday. Another year of you is worth celebrating.'],['Eid','Eid Mubarak to you and everyone at home.'],['New baby','Welcome to the world, little one. Congratulations to you both.'],['Thank you','Thank you, truly. This is a small way of saying it.'],['Sorry','I’m sorry. I hope these say what I didn’t.'],['Just because','No reason. I was thinking of you.']];
 const PLACES=['Jumeirah','Al Fahidi','Hatta','Deira','Al Seef','Marina','Al Qudra','Satwa','Karama','Alserkal','Kite Beach','Mushrif','Creek'];
@@ -658,8 +688,34 @@ const DRAW={
  pampas(c){const d=shade(c,-.18),l=shade(c,.15),r=rng(11);let s=`<path d="M0 14 L0 -40" stroke="#A89670" stroke-width="2"/>`;
   for(let i=0;i<46;i++){const t=i/46,y=-30-t*80,w=(1-Math.pow(2*t-1,2))*24+4;const x=(r()-.5)*w*2;s+=`<path d="M${(x*.25).toFixed(1)} ${(y+14).toFixed(1)} Q ${(x*.6).toFixed(1)} ${(y+4).toFixed(1)} ${x.toFixed(1)} ${(y-8-r()*8).toFixed(1)}" stroke="${i%3?c:i%2?l:d}" stroke-width="${(1.6+r()*1.6).toFixed(1)}" stroke-linecap="round" fill="none" opacity=".92"/>`}
   return s},
+ dahlia(c){const d=shade(c,-.25);let s='';const rings=[[16,1,0,c],[16,.8,11,shade(c,.1)],[14,.6,5,shade(c,.18)],[12,.42,15,shade(c,.26)],[10,.26,0,shade(c,.32)]];
+  for(const[n,k,o,f]of rings)s+=ring(n,a=>`<path d="M0 0 C -7 -8 -7 -30 0 -44 C 7 -30 7 -8 0 0Z" transform="rotate(${a}) scale(${k})" fill="${f}" stroke="${d}" stroke-width=".8"/>`,o);
+  return s+`<circle r="4" fill="${shade(c,-.15)}"/>`},
+ hydrangea(c){const d=shade(c,-.22),l=shade(c,.18),r=rng(5);let s=`<circle r="41" fill="${shade(c,-.12)}"/>`;
+  for(let i=0;i<30;i++){const rr=36*Math.sqrt((i+.5)/30),t=i*2.39996,x=rr*Math.cos(t),y=rr*Math.sin(t),f=r()>.5?c:l;
+   s+=`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(r()*90).toFixed(0)})">`+ring(4,a=>`<path d="M0 0 C -5 -2 -6 -8 0 -10 C 6 -8 5 -2 0 0Z" transform="rotate(${a})" fill="${f}" stroke="${d}" stroke-width=".5"/>`)+`<circle r="1.3" fill="${d}"/></g>`}
+  return s},
+ calla(c){const d=shade(c,-.25),l=shade(c,.15),sp=lum(c)<.2?'#E8C547':'#F2C230';
+  return `<g transform="translate(0 18)"><path d="M-4 10 C -18 -6 -24 -30 -10 -50 C -2 -60 14 -58 22 -48 C 10 -44 4 -30 6 -12 C 6 0 4 6 4 10Z" fill="${c}" stroke="${d}" stroke-width="1"/><path d="M-10 -50 C -2 -60 14 -58 22 -48 C 12 -46 4 -42 0 -36 C -4 -42 -8 -46 -10 -50Z" fill="${l}" stroke="${d}" stroke-width=".6"/><path d="M2 -6 C 0 -18 0 -30 3 -38" stroke="${sp}" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M-4 10 C -2 4 2 2 4 10Z" fill="${d}"/></g>`},
+ protea(c){const d=shade(c,-.25),l=shade(c,.2),dome='#F1E6D6',r=rng(9);
+  let s=ring(16,a=>`<path d="M0 -10 C -7 -20 -6 -38 0 -48 C 6 -38 7 -20 0 -10Z" transform="rotate(${a})" fill="${c}" stroke="${d}" stroke-width=".8"/>`,11)+ring(14,a=>`<path d="M0 -8 C -6 -16 -5 -30 0 -38 C 5 -30 6 -16 0 -8Z" transform="rotate(${a})" fill="${l}" stroke="${d}" stroke-width=".7"/>`);
+  s+=`<circle r="22" fill="${dome}" stroke="#CDBBA1"/>`;
+  for(let i=0;i<60;i++){const rr=20*Math.sqrt(r()),t=r()*6.283,x=rr*Math.cos(t),y=rr*Math.sin(t);s+=`<path d="M${x.toFixed(1)} ${y.toFixed(1)} l${(-x*.14).toFixed(1)} ${(-y*.14).toFixed(1)}" stroke="#BFAE95" stroke-width="1.2" stroke-linecap="round"/>`}
+  return s+`<circle r="6" fill="#E6D3BA"/>`},
+ lavender(c){const d=shade(c,-.3),l=shade(c,.2);let s=`<path d="M0 12 L0 -98" stroke="#7D9670" stroke-width="1.6"/>`;
+  for(let k=0;k<16;k++){const y=-34-k*4,sc=1-k*.03;for(const sd of[-1,1])s+=`<ellipse cx="${(sd*2.6*sc).toFixed(2)}" cy="${y}" rx="${(2.6*sc).toFixed(2)}" ry="${(3.4*sc).toFixed(2)}" fill="${k%2?c:l}" stroke="${d}" stroke-width=".4"/>`}
+  return s},
+ daisy(c){return ring(22,a=>`<ellipse cy="-24" rx="4" ry="15" transform="rotate(${a})" fill="${c}" stroke="#CFC9B8" stroke-width=".6"/>`)+`<circle r="10" fill="#F2B90F" stroke="#C98F0A"/>`+ring(12,a=>`<circle cy="-5" r="1.1" transform="rotate(${a})" fill="#C98F0A"/>`)},
+ strelitzia(c){const d=shade(c,-.25);
+  return `<path d="M0 12 C 1 -20 -1 -40 2 -58" stroke="#4E7A3E" stroke-width="3" fill="none"/><path d="M2 -58 C 18 -66 44 -68 62 -62 C 42 -55 18 -49 2 -50Z" fill="#3E6B4A" stroke="#2B4B34"/><path d="M6 -58 C 24 -63 44 -64 58 -62" stroke="#A3456E" stroke-width="2" fill="none"/>`
+  +`<path d="M14 -60 C 6 -80 6 -98 12 -112 C 18 -96 22 -78 22 -60Z" fill="${c}" stroke="${d}" stroke-width=".8"/><path d="M20 -60 C 20 -80 26 -96 36 -106 C 36 -90 32 -74 28 -58Z" fill="${shade(c,.12)}" stroke="${d}" stroke-width=".8"/><path d="M8 -60 C -4 -76 -8 -90 -6 -102 C 4 -90 10 -76 16 -60Z" fill="${shade(c,-.06)}" stroke="${d}" stroke-width=".8"/><path d="M22 -60 C 30 -72 40 -80 50 -84 C 44 -74 36 -64 28 -57Z" fill="#3D4FA8" stroke="#28337A" stroke-width=".7"/>`},
+ jasmine(c){const d='#D8D3C4',r=rng(3);let s=`<g stroke="#5E7A4A" stroke-width="1" fill="none">`;const pts=[];
+  for(let i=0;i<7;i++){const t=-Math.PI/2+(i-3)*.42,len=18+r()*16,x=Math.cos(t)*len,y=Math.sin(t)*len+6;s+=`<path d="M0 10 Q ${(x*.3).toFixed(1)} ${(y*.5).toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}"/>`;pts.push([x,y])}
+  s+='</g>';pts.forEach(([x,y],i)=>{if(i%3===2){s+=`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="2.6" ry="4.4" fill="#F4EEE4" stroke="${d}" stroke-width=".5"/>`;return}
+   s+=`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(i*23)%72})">`+ring(5,a=>`<ellipse cy="-5.5" rx="3.2" ry="5.5" transform="rotate(${a})" fill="${c}" stroke="${d}" stroke-width=".5"/>`)+`<circle r="1.6" fill="#E9D98A"/></g>`});
+  return s},
 };
-const SPIKE=new Set(['delphinium','eucalyptus','fern','olive','pampas']);
+const SPIKE=new Set(['delphinium','eucalyptus','fern','olive','pampas','lavender','strelitzia']);
 function hitShape(v){return SPIKE.has(v)?'<ellipse class="hit" cy="-46" rx="26" ry="62" fill="transparent"/>':'<circle class="hit" r="44" fill="transparent"/>'}
 
 /* ================= state ================= */
@@ -680,9 +736,12 @@ function shapePoints(items,shape){
  const n=items.length;if(!n)return[];
  const order=items.map((it,i)=>({it,i,p:PRI[V[it.v].kind]+(SPIKE.has(it.v)?.5:0)})).sort((a,b)=>a.p-b.p||a.i-b.i);
  const R=clamp(70+n*7.5,90,235),k=R/Math.sqrt(n),r=rng(n*131+shape.length*7),out=new Array(n);
+ const slots=specialSlots(n,shape,r);
+ if(slots){order.forEach((o,j)=>{out[o.i]={x:clamp(slots[j].x,50,550),y:clamp(slots[j].y,50,615)}});return out}
  order.forEach((o,j)=>{
   const rr=k*Math.sqrt(j+.5),a=j*2.39996+.4;let x,y;const kind=V[o.it.v].kind;
-  if(shape==='dome'){x=300+rr*Math.cos(a);y=300+rr*Math.sin(a)*.82;if(kind==='spike'||kind==='green'){const dx=x-300,dy=y-300,m=Math.hypot(dx,dy)||1;x+=dx/m*22;y+=dy/m*22-18}}
+  if(shape==='posy'){x=300+rr*.6*Math.cos(a);y=360+rr*.6*Math.sin(a)*.85;if(kind==='spike'||kind==='green'){const dx=x-300,dy=y-360,m=Math.hypot(dx,dy)||1;x+=dx/m*16;y+=dy/m*16}}
+  else if(shape==='dome'){x=300+rr*Math.cos(a);y=300+rr*Math.sin(a)*.82;if(kind==='spike'||kind==='green'){const dx=x-300,dy=y-300,m=Math.hypot(dx,dy)||1;x+=dx/m*22;y+=dy/m*22-18}}
   else if(shape==='tall'){x=300+rr*Math.cos(a)*.5;y=280+rr*Math.sin(a)*1.15;if(kind==='spike'||kind==='green')y-=50}
   else if(shape==='cascade'){const cut=Math.ceil(n*.62);if(j<cut){const k2=R*.82/Math.sqrt(cut),r2=k2*Math.sqrt(j+.5);x=300+r2*Math.cos(a);y=290+r2*Math.sin(a)*.8}else{const t=(j-cut+1)/(n-cut+1);x=300+Math.sin(t*Math.PI*1.6)*48*(1-t*.5)+(r()-.5)*24;y=380+t*230}}
   else{x=300+(r()-.5)*400;y=130+r()*330;if(kind==='focal'){x=300+(x-300)*.55;y=230+(y-230)*.6}if(kind==='spike'||kind==='green')y-=70}
@@ -690,10 +749,27 @@ function shapePoints(items,shape){
  });
  return out;
 }
-function freeSpot(){
- const n=S.items.length+1,R=clamp(70+n*7.5,90,235),r=Math.random;let best=null,bd=-1;
- for(let t=0;t<70;t++){const a=r()*Math.PI*2,rr=Math.sqrt(r())*R;const x=clamp(300+rr*Math.cos(a)*(S.shape==='tall'?.55:1),50,550),y=clamp((S.shape==='tall'?280:300)+rr*Math.sin(a)*(S.shape==='tall'?1.15:.82),50,560);
-  let md=1e9;for(const it of S.items)md=Math.min(md,Math.hypot(it.x-x,it.y-y));if(md>bd){bd=md;best={x,y}}}
+function specialSlots(n,shape,r){
+ if(shape==='heart'){
+  const inside=(x,y)=>{const X=(x-300)/150,Y=-(y-300)/150;return Math.pow(X*X+Y*Y-1,3)-X*X*Y*Y*Y<=0};
+  const cand=[];while(cand.length<700){const x=110+r()*380,y=110+r()*360;if(inside(x,y))cand.push({x,y})}
+  const pick=[{x:300,y:285}];while(pick.length<n){let best=null,bd=-1;for(const c of cand){let md=1e9;for(const p of pick)md=Math.min(md,Math.hypot(c.x-p.x,c.y-p.y));if(md>bd){bd=md;best=c}}pick.push(best)}
+  return pick.sort((a,b)=>Math.hypot(a.x-300,a.y-285)-Math.hypot(b.x-300,b.y-285));
+ }
+ if(shape==='crescent'){
+  const sl=[];for(let j=0;j<n;j++){const t=(j+.5)/n,th=Math.PI*(1.1+.8*t),w=Math.sin(Math.PI*t);const rad=250+(r()-.5)*95*w;sl.push({x:300+rad*Math.cos(th),y:540+rad*Math.sin(th),t})}
+  return sl.sort((a,b)=>Math.abs(a.t-.5)-Math.abs(b.t-.5));
+ }
+ if(shape==='fan'){
+  const sl=[];for(let j=0;j<n;j++){const f=n>1?j/(n-1):0,rad=150+f*185,ang=(-90+(((j*.618034)%1)-.5)*150)*Math.PI/180;sl.push({x:B.x+rad*Math.cos(ang),y:B.y+rad*Math.sin(ang)})}
+  return sl;
+ }
+ return null;
+}
+function freeSpot(vid){
+ const probe=[...S.items,{v:vid,c:0}],pts=shapePoints(probe,S.shape),r=Math.random;let best=null,bd=-1;
+ const cand=[];for(const p of pts){cand.push(p);for(let k=0;k<2;k++)cand.push({x:clamp(p.x+(r()-.5)*60,50,550),y:clamp(p.y+(r()-.5)*60,50,600)})}
+ for(const c of cand){let md=1e9;for(const it of S.items)md=Math.min(md,Math.hypot(it.x-c.x,it.y-c.y));if(md>bd){bd=md;best=c}}
  return best||{x:300,y:300};
 }
 function animateTo(targets,from,dur=720){
@@ -716,12 +792,21 @@ function defs(){
  <pattern id="pLinen" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H6M0 3H6" stroke="#000" stroke-opacity=".07" stroke-width=".8"/><path d="M0 0V6M3 0V6" stroke="#fff" stroke-opacity=".12" stroke-width=".8"/></pattern>
  <pattern id="pNews" width="90" height="40" patternUnits="userSpaceOnUse"><g stroke="#55524A" stroke-opacity=".38" stroke-width="1.2"><path d="M4 6H40M4 11H38M4 16H41M4 21H30M48 6H86M48 11H84M48 16H86M48 21H86M48 26H70M4 30H41M4 35H39"/></g></pattern>
  <linearGradient id="gGlass" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".18" stop-color="#fff" stop-opacity=".06"/><stop offset=".8" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient>
+ <pattern id="pWeave" width="16" height="12" patternUnits="userSpaceOnUse"><path d="M0 3 Q4 0 8 3 T16 3" stroke="#000" stroke-opacity=".22" stroke-width="2" fill="none"/><path d="M0 9 Q4 12 8 9 T16 9" stroke="#fff" stroke-opacity=".2" stroke-width="2" fill="none"/><path d="M8 0V12" stroke="#000" stroke-opacity=".12"/></pattern>
+ <linearGradient id="gOmbre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF8F3"/><stop offset=".55" stop-color="${shade(ombreColor(),.35)}"/><stop offset="1" stop-color="${ombreColor()}"/></linearGradient>
  <radialGradient id="gFloor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
  </defs>`;
 }
-function wrapFill(w,c){if(w==='kraft')return['#B98C5C','url(#pKraft)'];if(w==='linen')return[c,'url(#pLinen)'];if(w==='newsprint')return['#EDEBE4','url(#pNews)'];return[c,null]}
+function ombreColor(){return S.wrap.t==='ombre'?WRAPMAP.ombre.colors[S.wrap.c][1]:'#F08A72'}
+function wrapFill(w,c){if(w==='ombre')return[c,'url(#gOmbre)'];if(w==='kraft')return['#B98C5C','url(#pKraft)'];if(w==='linen')return[c,'url(#pLinen)'];if(w==='newsprint')return['#EDEBE4','url(#pNews)'];return[c,null]}
 function wrapBack(){
- const w=S.wrap.t,W=WRAPMAP[w];if(w==='bare'||W.vessel)return'';const c=W.colors[S.wrap.c]?.[1]||'#ccc';const[f,pat]=wrapFill(w,c),d=shade(f,-.2);
+ const w=S.wrap.t,W=WRAPMAP[w];const c=W.colors[S.wrap.c]?.[1]||'#ccc';
+ if(w==='basket')return `<path d="M190 548 C 186 236 414 236 410 548" stroke="${shade(c,-.3)}" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M190 548 C 186 236 414 236 410 548" stroke="${c}" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M190 548 C 186 236 414 236 410 548" stroke="url(#pWeave)" stroke-width="10" fill="none"/>`;
+ if(w==='bag')return `<path d="M246 516 C 244 430 290 430 288 516 M312 516 C 310 430 356 430 354 516" stroke="#8C6640" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+ if(w==='bare'||W.vessel)return'';
+ const[f,pat]=wrapFill(w,c),d=shade(f,-.2);
+ if(w==='korean'){const p2='M300 742 L86 318 Q 140 286 192 312 Q 246 280 300 306 Q 354 280 408 312 Q 460 286 514 318 Z';
+  return `<path d="${p2}" transform="rotate(-9 300 742)" fill="${shade(c,-.08)}" stroke="${shade(c,-.25)}"/><path d="${p2}" transform="rotate(9 300 742)" fill="#F7F5F0" stroke="#D9D4CA"/><path d="${p2}" transform="scale(.9) translate(33 82)" fill="${c}" stroke="${shade(c,-.25)}" opacity=".95"/>`}
  const path='M300 742 L86 318 Q 140 286 192 312 Q 246 280 300 306 Q 354 280 408 312 Q 460 286 514 318 Z';
  let s=`<path d="${path}" fill="${shade(f,-.1)}" stroke="${d}" stroke-width="1.2"/>`;
  if(pat)s+=`<path d="${path}" fill="${pat}"/>`;
@@ -735,6 +820,11 @@ function wrapFront(){
  if(w==='glass')return `<rect x="208" y="512" width="184" height="252" rx="6" fill="rgba(210,236,229,.16)" stroke="rgba(235,250,246,.55)" stroke-width="2"/><rect x="210" y="590" width="180" height="172" rx="5" fill="rgba(140,200,185,.2)"/><path d="M211 590 H389" stroke="rgba(235,250,246,.6)" stroke-width="1.5"/><rect x="208" y="512" width="184" height="252" rx="6" fill="url(#gGlass)"/><ellipse cx="300" cy="512" rx="92" ry="8" fill="none" stroke="rgba(235,250,246,.6)" stroke-width="2"/>`;
  if(w==='ceramic'){const d=shade(c,-.25),l=shade(c,.14);return `<path d="M244 520 C 236 548 196 580 196 650 C 196 718 238 764 300 764 C 362 764 404 718 404 650 C 404 580 364 548 356 520 Z" fill="${c}" stroke="${d}" stroke-width="1.5"/><path d="M226 600 C 214 640 216 700 244 738" stroke="${l}" stroke-width="7" fill="none" stroke-linecap="round" opacity=".55"/><ellipse cx="300" cy="520" rx="56" ry="7" fill="${d}"/><path d="M200 668 H400" stroke="${d}" stroke-width="1" opacity=".4"/>`}
  if(w==='box'){const d=shade(c,-.25),txt=lum(c)>.4?'#161917':'#F2EDE3';return `<path d="M172 548 V 744 C 172 762 236 772 300 772 C 364 772 428 762 428 744 V 548" fill="${c}" stroke="${d}" stroke-width="1.5"/><ellipse cx="300" cy="548" rx="128" ry="16" fill="${shade(c,-.12)}" stroke="${d}" stroke-width="1.5"/><text x="300" y="680" text-anchor="middle" font-family="Archivo,sans-serif" font-stretch="62%" font-weight="900" font-size="30" letter-spacing="3" fill="${txt}">VARIETAL</text><path d="M200 700 H400" stroke="${txt}" stroke-width="1" opacity=".5"/>`}
+ if(w==='basket'){const d=shade(c,-.3);return `<path d="M176 548 L206 752 Q 300 772 394 752 L424 548 Z" fill="${c}" stroke="${d}" stroke-width="1.5"/><path d="M176 548 L206 752 Q 300 772 394 752 L424 548 Z" fill="url(#pWeave)"/><rect x="168" y="538" width="264" height="18" rx="9" fill="${shade(c,.08)}" stroke="${d}"/><rect x="168" y="538" width="264" height="18" rx="9" fill="url(#pWeave)"/>`}
+ if(w==='bag'){const d=shade(c,-.25),txt=lum(c)>.4?'#1C1E1D':'#F1EEE7';return `<path d="M186 516 L196 768 H404 L414 516 L392 524 L370 516 L348 524 L326 516 L304 524 L282 516 L260 524 L238 516 L216 524 Z" fill="${c}" stroke="${d}" stroke-width="1.2"/><path d="M196 768 L226 744 V 530 M404 768 L374 744 V 530" stroke="${d}" stroke-width="1" opacity=".45" fill="none"/><rect x="246" y="610" width="108" height="44" fill="none" stroke="${txt}" stroke-opacity=".7"/><text x="300" y="640" text-anchor="middle" font-family="Archivo,sans-serif" font-stretch="62%" font-weight="900" font-size="20" letter-spacing="2" fill="${txt}">VARIETAL</text>`}
+ if(w==='bowl')return `<circle cx="300" cy="660" r="118" fill="rgba(210,236,229,.13)" stroke="rgba(235,250,246,.55)" stroke-width="2"/><path d="M193.1 610 A118 118 0 1 0 406.9 610 Z" fill="rgba(140,200,185,.22)"/><path d="M193.1 610 H406.9" stroke="rgba(235,250,246,.55)" stroke-width="1.4"/><ellipse cx="300" cy="552" rx="48" ry="6" fill="none" stroke="rgba(235,250,246,.7)" stroke-width="2"/><path d="M216 610 C 206 650 214 700 246 734" stroke="#fff" stroke-opacity=".3" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+ if(w==='acrylic')return `<rect x="196" y="524" width="208" height="238" fill="rgba(230,244,248,.12)" stroke="rgba(255,255,255,.75)" stroke-width="3"/><rect x="206" y="534" width="188" height="218" fill="none" stroke="rgba(255,255,255,.25)"/><path d="M214 740 L 264 534 M232 744 L 270 590" stroke="#fff" stroke-opacity=".28" stroke-width="5"/><path d="M196 524 L 214 512 H 418 L 404 524 M418 512 V 748 L 404 762" fill="rgba(230,244,248,.08)" stroke="rgba(255,255,255,.5)" stroke-width="2"/>`;
+ if(w==='korean'){const d=shade(c,-.25);return `<path d="M300 752 L140 452 Q 214 490 300 474 Z" fill="${c}" stroke="${d}"/><path d="M300 752 L460 452 Q 386 490 300 474 Z" fill="#F7F5F0" stroke="#D9D4CA"/><path d="M300 752 L178 488 Q 240 512 300 500 Q 360 512 422 488 Z" fill="${shade(c,.1)}" stroke="${d}" opacity=".92"/><path d="M300 752 L178 488 Q 240 512 300 500" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>`}
  const[f,pat]=wrapFill(w,c),d=shade(f,-.22);const path='M300 752 L148 468 Q 222 498 300 484 Q 378 498 452 468 Z';
  let s=`<path d="${path}" fill="${f}" stroke="${d}" stroke-width="1.2"/>`;if(pat)s+=`<path d="${path}" fill="${pat}"/>`;
  s+=`<path d="M300 752 L226 490 M300 752 L374 490" stroke="${d}" stroke-width="1" opacity=".45"/><path d="M300 752 L148 468 Q 222 498 300 484" fill="none" stroke="${shade(f,.25)}" stroke-width="1.5" opacity=".5"/>`;
@@ -742,7 +832,7 @@ function wrapFront(){
 }
 function ribbon(){
  const R=RIBMAP[S.ribbon.t];if(!R||R.id==='none')return'';const c=R.colors[S.ribbon.c]?.[1]||'#ccc',d=shade(c,-.28),l=shade(c,.2);
- const w=S.wrap.t,ves=WRAPMAP[w].vessel;const y=ves?(w==='box'?548:524):B.y;const half=w==='bare'?20:ves?(w==='box'?128:w==='glass'?92:58):102;
+ const w=S.wrap.t,ves=WRAPMAP[w].vessel;const y=ves?VG[w].y:B.y;const half=w==='bare'?20:ves?VG[w].h:102;
  if(R.id==='twine'){let s='';for(let i=0;i<4;i++)s+=`<path d="M${300-half} ${y-6+i*4} Q 300 ${y-2+i*4} ${300+half} ${y-6+i*4}" stroke="${i%2?d:c}" stroke-width="2.2" fill="none"/>`;
   return s+`<path d="M296 ${y+4} C 288 ${y+30} 296 ${y+50} 284 ${y+70} M304 ${y+4} C 312 ${y+34} 306 ${y+52} 318 ${y+76}" stroke="${c}" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="300" cy="${y+2}" r="5" fill="${d}"/>`}
  const band=`<path d="M${300-half} ${y-9} Q 300 ${y-3} ${300+half} ${y-9} L ${300+half} ${y+7} Q 300 ${y+13} ${300-half} ${y+7} Z" fill="${c}" stroke="${d}" stroke-width="1"/>`;
@@ -752,7 +842,7 @@ function ribbon(){
 function tagColor(){const p=palette();if(S.card.tag<0||!p[S.card.tag])return'#FBFBF8';return p[S.card.tag].hex}
 function cardTag(){
  const m=S.card.msg.trim();if(!m&&!S.card.from)return'';
- const w=S.wrap.t,ves=WRAPMAP[w].vessel,y=ves?(w==='box'?548:524):B.y;
+ const w=S.wrap.t,ves=WRAPMAP[w].vessel,y=ves?VG[w].y:B.y;
  const bg=tagColor(),ink=lum(bg)>.35?'#0E1A13':'#FFFFFF';
  const words=m.split(/\s+/);const lines=[];let cur='';for(const wd of words){if((cur+' '+wd).trim().length>20){lines.push(cur.trim());cur=wd}else cur+=' '+wd}if(cur.trim())lines.push(cur.trim());
  const shown=lines.slice(0,4);if(lines.length>4)shown[3]=shown[3].replace(/.{0,2}$/,'…');
@@ -770,7 +860,7 @@ function stemPath(p){
 function headTransform(it,p){
  const k=STAGES[S.stage].k*(V[it.v].kind==='green'?1:1);const ang=Math.atan2(p.y-B.y,p.x-B.x)*180/Math.PI+90;
  const a=SPIKE.has(it.v)?ang*.85+it.r:ang*.25+it.r;
- return `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${a.toFixed(1)}) scale(${(it.s*(SPIKE.has(it.v)?1:k)).toFixed(3)})`;
+ return `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${a.toFixed(1)}) scale(${(it.s*(V[it.v].size||1)*(SPIKE.has(it.v)?1:k)).toFixed(3)})`;
 }
 const drawCache=new Map();
 function drawOf(v,c){const key=v+c;if(!drawCache.has(key))drawCache.set(key,DRAW[v](V[v].colors[c][1]));return drawCache.get(key)}
@@ -829,21 +919,38 @@ function renderCard(){
  const bn=$('#bname');if(document.activeElement!==bn)bn.value=S.name==='Untitled'?'':S.name;
 }
 
+/* ================= photos (Wikipedia lead images, fetched in the visitor's browser) ================= */
+const PHOTO={};
+const credUrl=ph=>ph.file?'https://en.wikipedia.org/wiki/File:'+encodeURIComponent(ph.file):'https://en.wikipedia.org/wiki/'+encodeURIComponent(ph.page.replace(/ /g,'_'));
+async function loadPhotos(){
+ const list=ALL.filter(v=>WIKI[v.id]);
+ const q=new URLSearchParams({action:'query',format:'json',formatversion:'2',origin:'*',redirects:'1',prop:'pageimages',piprop:'thumbnail|name',pithumbsize:'480',pilimit:'50',titles:list.map(v=>WIKI[v.id]).join('|')});
+ try{
+  const data=await(await fetch('https://en.wikipedia.org/w/api.php?'+q)).json();
+  const resolve={};for(const m of[...(data.query.normalized||[]),...(data.query.redirects||[])])resolve[m.from]=m.to;
+  const pages={};for(const pg of data.query.pages)pages[pg.title]=pg;
+  for(const v of list){let t=WIKI[v.id],g=0;while(resolve[t]&&g++<5)t=resolve[t];const pg=pages[t];if(pg&&pg.thumbnail)PHOTO[v.id]={src:pg.thumbnail.source,file:pg.pageimage,page:pg.title}}
+  if(!document.querySelector('.chips')?.contains(document.activeElement))renderChips();
+  renderIndex();
+ }catch(e){/* offline or blocked: the drawn flowers stay */}
+}
+
 /* ================= panel: chips ================= */
 const chipColor={};ALL.forEach(v=>chipColor[v.id]=0);
 function chipHTML(v){
  const c=chipColor[v.id],hex=v.colors[c][1],n=S.items.filter(i=>i.v===v.id).length;
  const life=v.dried?'dried':`${v.life[0]}–${v.life[1]}d`;
  const spike=SPIKE.has(v.id);
- const bg=lum(hex)>.55?shade(hex,-.2):shade(hex,.6);
- return `<div class="chip${n?' has':''}" data-v="${v.id}">
+ const bg=lum(hex)>.55?shade(hex,-.2):shade(hex,.6),ph=PHOTO[v.id];
+ return `<div class="chip${n?' has':''}${ph?' photo':''}" data-v="${v.id}">
   <button class="sw-top" style="background:${bg}" data-add="${v.id}" aria-label="Add one ${esc(v.name)}, ${esc(v.colors[c][0])}">
    <svg viewBox="${spike?'-60 -112 120 132':'-58 -50 116 100'}" aria-hidden="true"><g transform="${spike?'':'scale(.95)'}">${DRAW[v.id](v.colors[c][1])}</g></svg>
-   <span class="band" style="background:${hex}"></span><span class="code">${codeOf(v.id,c)}</span><span class="cnt">${n}</span>
+   ${ph?`<img class="ph" src="${esc(ph.src)}" alt="${esc(v.name)}, species photo" loading="lazy" onload="this.classList.add('on')" onerror="this.remove()">`:''}
+   <span class="band${ph?' lab':''}" style="background:${hex};color:${lum(hex)>.4?'#0E1A13':'#fff'}">${ph?'Your colour: '+esc(v.colors[c][0]):''}</span><span class="code">${codeOf(v.id,c)}</span><span class="cnt">${n}</span>
   </button>
   <div class="meta">
    <div><div class="vn">${esc(v.name)}</div><div class="vc">${esc(v.colors[c][0])}</div></div>
-   <div class="specline"><span>${v.cm} cm</span><span>${life}</span><span>${esc(v.meaning)}</span></div>
+   <div class="specline"><span>${v.cm} cm</span><span>${life}</span><span>${esc(v.meaning)}</span>${ph?`<a class="cred" href="${credUrl(ph)}" target="_blank" rel="noopener">Photo credit</a>`:''}</div>
    <div class="dots" role="group" aria-label="${esc(v.name)} colours">${v.colors.map((cc,i)=>`<button class="dot" style="background:${cc[1]}" data-col="${v.id}:${i}" aria-pressed="${i===c}" aria-label="${esc(cc[0])}" title="${esc(cc[0])}"></button>`).join('')}</div>
    <div class="row"><span class="price">${aed(v.price)}</span><span style="display:flex;gap:4px"><button class="minus" data-rem="${v.id}" aria-label="Remove one ${esc(v.name)}" ${n?'':'disabled'}><svg class="icon"><use href="#i-minus"/></svg></button><button class="add" data-add="${v.id}" aria-label="Add one ${esc(v.name)}"><svg class="icon"><use href="#i-plus"/></svg>Add</button></span></div>
   </div></div>`;
@@ -855,7 +962,7 @@ function updateChip(id){const el=document.querySelector(`.chip[data-v="${id}"]`)
 
 function addStem(vid,c=chipColor[vid]){
  if(S.items.length>=MAX){toast(`That’s ${MAX} stems, the most we can tie by hand.`);return}
- const spot=freeSpot();const it={id:uid++,v:vid,c,x:spot.x,y:spot.y,s:1,r:Math.round((Math.random()-.5)*30),z:V[vid].kind==='green'?-1:0};
+ const spot=freeSpot(vid);const it={id:uid++,v:vid,c,x:spot.x,y:spot.y,s:1,r:Math.round((Math.random()-.5)*30),z:V[vid].kind==='green'?-1:0};
  S.items.push(it);const from=S.items.map((x,i)=>x===it?{x:B.x,y:B.y}:{x:x.x,y:x.y});
  animateTo(S.items.map(x=>({x:x.x,y:x.y})),from,620);
  commit();renderCard();updateChip(vid);say(`Added ${V[vid].name}, ${V[vid].colors[c][0]}. ${S.items.length} stems.`);
@@ -872,6 +979,12 @@ function previewTile(w,c){
  if(w.id==='glass')return `<svg viewBox="0 0 120 54"><rect width="120" height="54" fill="#123D2B"/><rect x="40" y="8" width="40" height="44" rx="2" fill="rgba(210,236,229,.2)" stroke="rgba(235,250,246,.7)"/><rect x="41" y="26" width="38" height="25" fill="rgba(140,200,185,.3)"/></svg>`;
  if(w.id==='ceramic')return `<svg viewBox="0 0 120 54"><rect width="120" height="54" fill="${shade(hex,lum(hex)>.5?-.12:.25)}"/><path d="M52 8 C 50 16 40 22 40 34 C 40 46 50 52 60 52 C 70 52 80 46 80 34 C 80 22 70 16 68 8Z" fill="${hex}"/></svg>`;
  if(w.id==='box')return `<svg viewBox="0 0 120 54"><rect width="120" height="54" fill="${shade(hex,lum(hex)>.5?-.12:.3)}"/><rect x="34" y="16" width="52" height="38" fill="${hex}"/><ellipse cx="60" cy="16" rx="26" ry="5" fill="${shade(hex,-.15)}"/></svg>`;
+ if(w.id==='korean')return `<svg viewBox="0 0 120 54" preserveAspectRatio="none"><rect width="120" height="54" fill="#F7F5F0"/><path d="M0 54 L0 0 L70 0 L40 54Z" fill="${hex}"/><path d="M20 54 L56 0 L64 0 L30 54Z" fill="${shade(hex,.15)}" opacity=".7"/></svg>`;
+ if(w.id==='ombre')return `<svg viewBox="0 0 120 54" preserveAspectRatio="none"><defs><linearGradient id="tp-om" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF8F3"/><stop offset="1" stop-color="${hex}"/></linearGradient></defs><rect width="120" height="54" fill="url(#tp-om)"/></svg>`;
+ if(w.id==='basket')return `<svg viewBox="0 0 120 54"><rect width="120" height="54" fill="#123D2B"/><path d="M42 26 C 42 4 78 4 78 26" stroke="${hex}" stroke-width="4" fill="none"/><path d="M36 26 L42 52 H78 L84 26Z" fill="${hex}"/><path d="M36 26 L42 52 H78 L84 26Z" fill="url(#pWeave)"/></svg>`;
+ if(w.id==='bag')return `<svg viewBox="0 0 120 54"><rect width="120" height="54" fill="#123D2B"/><path d="M50 18 C 50 6 58 6 58 18 M62 18 C 62 6 70 6 70 18" stroke="#C49A62" stroke-width="2" fill="none"/><path d="M40 18 L43 54 H77 L80 18Z" fill="${hex}"/></svg>`;
+ if(w.id==='bowl')return `<svg viewBox="0 0 120 54"><rect width="120" height="54" fill="#123D2B"/><circle cx="60" cy="34" r="20" fill="rgba(210,236,229,.2)" stroke="rgba(235,250,246,.7)"/><path d="M42 40 A20 20 0 0 0 78 40Z" fill="rgba(140,200,185,.35)"/></svg>`;
+ if(w.id==='acrylic')return `<svg viewBox="0 0 120 54"><rect width="120" height="54" fill="#123D2B"/><rect x="40" y="12" width="40" height="40" fill="rgba(230,244,248,.15)" stroke="rgba(255,255,255,.8)" stroke-width="2"/></svg>`;
  return `<svg viewBox="0 0 120 54" preserveAspectRatio="none"><rect width="120" height="54" fill="${hex}"/>${w.id==='linen'?'<rect width="120" height="54" fill="url(#pLinenT)"/><defs><pattern id="pLinenT" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5M0 2.5H5" stroke="#000" stroke-opacity=".08"/><path d="M0 0V5M2.5 0V5" stroke="#fff" stroke-opacity=".14"/></pattern></defs>':''}</svg>`;
 }
 function renderWrap(){
@@ -886,7 +999,7 @@ function renderRibbon(){
  const R=RIBMAP[S.ribbon.t];$('#ribbonSw').innerHTML=R.colors.length>1?R.colors.map((c,i)=>`<button class="dot" style="background:${c[1]}" data-rc="${i}" aria-pressed="${i===S.ribbon.c}" aria-label="${esc(R.name)} ${esc(c[0])}" title="${esc(c[0])}"></button>`).join('')+`<span class="dl">${esc(R.colors[S.ribbon.c][0])}</span>`:'';
 }
 function renderShapePane(){
- const ic={dome:'<ellipse cx="22" cy="18" rx="16" ry="12"/><path d="M22 30v12"/>',cascade:'<ellipse cx="22" cy="14" rx="13" ry="9"/><path d="M22 22c-4 6 4 10 0 20"/>',wild:'<circle cx="14" cy="16" r="6"/><circle cx="27" cy="12" r="5"/><circle cx="30" cy="24" r="4"/><circle cx="18" cy="27" r="4"/><path d="M22 30v12"/>',tall:'<ellipse cx="22" cy="17" rx="8" ry="15"/><path d="M22 32v10"/>'};
+ const ic={dome:'<ellipse cx="22" cy="18" rx="16" ry="12"/><path d="M22 30v12"/>',cascade:'<ellipse cx="22" cy="14" rx="13" ry="9"/><path d="M22 22c-4 6 4 10 0 20"/>',wild:'<circle cx="14" cy="16" r="6"/><circle cx="27" cy="12" r="5"/><circle cx="30" cy="24" r="4"/><circle cx="18" cy="27" r="4"/><path d="M22 30v12"/>',tall:'<ellipse cx="22" cy="17" rx="8" ry="15"/><path d="M22 32v10"/>',posy:'<circle cx="22" cy="22" r="9"/><path d="M22 31v11"/>',crescent:'<path d="M7 30 C 9 12 35 12 37 30 C 31 20 13 20 7 30Z"/><path d="M22 34v8"/>',heart:'<path d="M22 32 C 8 22 6 12 13 9 C 18 7 21 11 22 13 C 23 11 26 7 31 9 C 38 12 36 22 22 32Z"/><path d="M22 32v10"/>',fan:'<path d="M22 40 L6 14 M22 40 L14 8 M22 40 L22 6 M22 40 L30 8 M22 40 L38 14"/><path d="M6 14 Q22 0 38 14"/>'};
  $('#shapes').innerHTML=SHAPES.map(s=>`<button class="shape" data-shape="${s.id}" aria-pressed="${S.shape===s.id}"><svg viewBox="0 0 44 44" class="icon" style="width:44px;height:44px;stroke-width:1.5">${ic[s.id]}</svg>${s.name}</button>`).join('');
  $('#stageSeg').innerHTML=STAGES.map(s=>`<button data-stage="${s.id}" aria-pressed="${S.stage===s.id}">${s.name}<small>${s.sub}</small></button>`).join('');
  $('#stageHint').textContent=['Tight buds open over the first days at home. Smaller heads now, the longest life.','Opening, not open. The usual way we send flowers.','Fully open for an occasion today. Biggest heads, a couple of days less in the vase.'][S.stage];
@@ -900,8 +1013,8 @@ function renderCardPane(){
 }
 function presetSVG(pr){
  const items=[];let id=1;for(const[v,c,n]of pr.items)for(let k=0;k<n;k++)items.push({id:id++,v,c,s:1,r:((id*37)%30)-15,z:V[v].kind==='green'?-1:0});
- const pts=shapePoints(items,'dome');items.forEach((it,i)=>{it.x=pts[i].x;it.y=pts[i].y});
- const saved=S;S=Object.assign(freshState(),{items,wrap:{t:pr.wrap[0],c:pr.wrap[1]},ribbon:{t:pr.ribbon[0],c:pr.ribbon[1]}});
+ const pts=shapePoints(items,pr.shape||'dome');items.forEach((it,i)=>{it.x=pts[i].x;it.y=pts[i].y});
+ const saved=S;S=Object.assign(freshState(),{shape:pr.shape||'dome',items,wrap:{t:pr.wrap[0],c:pr.wrap[1]},ribbon:{t:pr.ribbon[0],c:pr.ribbon[1]}});
  let st='',hd='';for(const[it,i]of zsort()){st+=`<path d="${stemPath(it)}" stroke="#3F6B3A" stroke-width="3" fill="none"/>`;hd+=`<g transform="${headTransform(it,it)}">${drawOf(it.v,it.c)}</g>`}
  const out=`<svg viewBox="40 40 520 740" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${wrapBack()}${st}${wrapFront()}${hd}${ribbon()}</svg>`;
  S=saved;return out;
@@ -912,12 +1025,12 @@ function renderPresets(){
  $('#palMini').innerHTML=PRESETS.map(pr=>`<button class="pal" data-preset="${pr.id}"><span class="ps">${presetStrip(pr)}</span><span class="pt"><b>${esc(pr.name)}</b><span>${pr.items.reduce((a,x)=>a+x[2],0)} stems</span></span></button>`).join('');
 }
 function renderIndex(){
- $('#idxTable').innerHTML=`<thead><tr><th>Code</th><th>Variety</th><th>Colours</th><th class="num">Stem</th><th class="num">Vase life</th><th>Traditionally says</th><th class="num">Per stem</th><th><span class="vh">Add</span></th></tr></thead><tbody>`+ALL.map(v=>`<tr><td>${v.code}</td><td class="vname">${esc(v.name)}</td><td><span class="cs">${v.colors.map(c=>`<span style="background:${c[1]}" title="${esc(c[0])}"></span>`).join('')}</span></td><td class="num">${v.cm} cm</td><td class="num">${v.dried?'dried, months':v.life[0]+'–'+v.life[1]+' days'}</td><td>${esc(v.meaning)}</td><td class="num">${aed(v.price)}</td><td><button class="add" data-add="${v.id}" data-jump="1" aria-label="Add ${esc(v.name)} to the bench"><svg class="icon"><use href="#i-plus"/></svg>Add</button></td></tr>`).join('')+'</tbody>';
+ $('#idxTable').innerHTML=`<thead><tr><th>Code</th><th><span class="vh">Photo</span></th><th>Variety</th><th>Colours</th><th class="num">Stem</th><th class="num">Vase life</th><th>Traditionally says</th><th class="num">Per stem</th><th><span class="vh">Add</span></th></tr></thead><tbody>`+ALL.map(v=>`<tr><td>${v.code}</td><td class="thumb">${PHOTO[v.id]?`<img src="${esc(PHOTO[v.id].src)}" alt="" loading="lazy" onerror="this.remove()">`:`<svg viewBox="${SPIKE.has(v.id)?'-60 -112 120 132':'-50 -50 100 100'}" aria-hidden="true">${DRAW[v.id](v.colors[0][1])}</svg>`}</td><td><span class="vname">${esc(v.name)}</span>${PHOTO[v.id]?`<br><a class="cred" href="${credUrl(PHOTO[v.id])}" target="_blank" rel="noopener">Photo credit</a>`:''}</td><td><span class="cs">${v.colors.map(c=>`<span style="background:${c[1]}" title="${esc(c[0])}"></span>`).join('')}</span></td><td class="num">${v.cm} cm</td><td class="num">${v.dried?'dried, months':v.life[0]+'–'+v.life[1]+' days'}</td><td>${esc(v.meaning)}</td><td class="num">${aed(v.price)}</td><td><button class="add" data-add="${v.id}" data-jump="1" aria-label="Add ${esc(v.name)} to the bench"><svg class="icon"><use href="#i-plus"/></svg>Add</button></td></tr>`).join('')+'</tbody>';
 }
 function loadPreset(id){
  const pr=PRESETS.find(p=>p.id===id);const old=S.items.map(x=>({x:x.x,y:x.y}));
  S.items=[];for(const[v,c,n]of pr.items)for(let k=0;k<n;k++)S.items.push({id:uid++,v,c,x:B.x,y:B.y,s:1,r:Math.round((Math.random()-.5)*30),z:V[v].kind==='green'?-1:0});
- S.wrap={t:pr.wrap[0],c:pr.wrap[1]};S.ribbon={t:pr.ribbon[0],c:pr.ribbon[1]};S.named=false;nameBump=0;S.card.tag=-1;sel=null;
+ S.wrap={t:pr.wrap[0],c:pr.wrap[1]};S.ribbon={t:pr.ribbon[0],c:pr.ribbon[1]};S.shape=pr.shape||S.shape;S.named=false;nameBump=0;S.card.tag=-1;sel=null;
  const pts=shapePoints(S.items,S.shape);animateTo(pts,S.items.map(()=>({x:B.x,y:B.y})),900);
  commit();renderPanels();say(`Loaded ${pr.name}.`);
 }
@@ -1095,7 +1208,7 @@ function say(m){$('#live').textContent=m}
 
 /* ================= boot ================= */
 const hm=location.hash.match(/^#b=(.+)$/);const fromLink=hm&&decode(hm[1]);
-renderPresets();renderIndex();
+renderPresets();renderIndex();loadPhotos();
 if(fromLink){S=fromLink;const t=S.items.map(i=>({x:i.x,y:i.y}));renderPanels();animateTo(t,S.items.map(()=>({x:B.x,y:B.y})),900);lastSnap=snap();toast('Someone shared this bouquet with you. Change anything you like.')}
 else{renderPanels();const pr=PRESETS[0];for(const[v,c,n]of pr.items)for(let k=0;k<n;k++)S.items.push({id:uid++,v,c,x:B.x,y:B.y,s:1,r:Math.round((Math.random()-.5)*30),z:V[v].kind==='green'?-1:0});S.wrap={t:pr.wrap[0],c:pr.wrap[1]};S.ribbon={t:pr.ribbon[0],c:pr.ribbon[1]};
  renderPanels();animateTo(shapePoints(S.items,S.shape),S.items.map(()=>({x:B.x,y:B.y})),1100);lastSnap=snap()}
