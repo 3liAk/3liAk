@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+291. Morning Eid Celebration
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring pink and white roses, purple lisianthus, white freesias, gypsophila, gold-tipped leaves, with eucalyptus and pittosporum, in a recycled glass bottle cluster, on a white marble countertop in a bright minimalist kitchen. Colour palette: pink, lilac, white and gold. Mood: festive, generous, joyful. Soft natural window light, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+292. Enchanted Blue Hour Hydrangea II
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring giant blue and violet hydrangeas, blue muscari, purple clematis, lavender roses, with dark green hosta leaves, wrapped in sheer organza with a long trailing velvet ribbon, on a bed of moss in a misty forest. Colour palette: blue, violet, periwinkle and lilac. Mood: cool, dreamy, twilight. Dappled light filtering through leaves, shot on Kodak Portra 400 film, soft grain. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+293. Royal Citrus Garden
+Professional photograph of a small, tight posy featuring orange roses, yellow ranunculus, kumquat branches with fruit, white orange blossom, lemon slices, with lemon leaves, in an antique brass urn, in a luxury hotel lobby. Colour palette: orange, lemon, white and glossy green. Mood: zesty, fresh, Mediterranean. Bright, airy high-key lighting, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+294. Hidden Ikebana Minimal
+Professional photograph of an asymmetric crescent-shaped arrangement sweeping to one side featuring a single branch of flowering quince, one white camellia, two stems of iris, with a curved willow branch, in a black luxury round flower box with a gold lid, on a vintage velvet chaise. Colour palette: white, deep violet and natural brown. Mood: sparse, meditative, balanced. Soft overcast diffused light, shot on a Canon EOS R5 with a 85mm f/1.4 lens, shallow depth of field. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+295. Radiant Victorian Mourning Romance
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring deep burgundy roses, black hellebores, dark purple tulips, chocolate cosmos, with dark ivy and copper leaves, in a terracotta pot with a weathered patina, against a dark charcoal plaster wall. Colour palette: oxblood, chocolate, plum and black. Mood: gothic, romantic, mysterious. Soft natural window light, shot on a Canon EOS R5 with a 85mm f/1.4 lens, shallow depth of field. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+296. Silken Sorbet Summer
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring peach roses, apricot dahlias, coral zinnias, butter-yellow lisianthus, pale orange sweet peas, with light green pittosporum, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, against a seamless pastel studio backdrop. Colour palette: peach, apricot, coral and butter. Mood: juicy, warm, summery. Backlit with a glowing rim of sunlight through the petals, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+297. Hidden Arctic Orchid
+Professional photograph of a loose, airy, garden-style bouquet with natural movement and varied stem heights featuring white cymbidium orchids, white and green vanda orchids, white anthuriums, with clear glass branches and silver tillandsia, in a woven rattan basket, on a café table on a Paris street. Colour palette: white, mint green and silver. Mood: sleek, futuristic, luxurious. Soft overcast diffused light, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+298. Sunlit Persian Garden
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring deep pink damask roses, pomegranate branches with fruit, saffron crocus, purple irises, with fig leaves and myrtle, in a terracotta pot with a weathered patina, in the desert dunes at golden hour. Colour palette: damask pink, pomegranate red, purple and saffron. Mood: poetic, ancient, abundant. Warm golden-hour sunlight, shot on Kodak Portra 400 film, soft grain. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+299. Silken Berry Bramble
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring burgundy scabiosa, raspberry ranunculus, blackberry stems, purple astrantia, wine-coloured dahlias, with bramble leaves and rose hips, wrapped in vintage newspaper with a jute bow, on a vintage velvet chaise. Colour palette: raspberry, blackberry, wine and plum. Mood: jammy, rich, late summer. Dramatic single spotlight with deep shadows, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+300. Twilight Sakura Night
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring cherry blossom branches, white sweet peas, pale pink ranunculus, tiny white spirea, with spirea branches, in a hand-thrown matte ceramic vase, on a stone balcony overlooking the sea. Colour palette: pale pink, white and silver. Mood: ethereal, moonlit, Japanese. Warm golden-hour sunlight, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

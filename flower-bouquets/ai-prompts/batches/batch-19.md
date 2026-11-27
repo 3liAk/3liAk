@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+181. Enchanted Desert Bloom
+Professional photograph of an asymmetric crescent-shaped arrangement sweeping to one side featuring flowering cactus blossoms, yellow and pink succulents (echeveria), proteas, dried banksia, with air plants and dusty sage, in a hammered copper jug, on a café table on a Paris street. Colour palette: cactus green, coral pink, sand and lemon. Mood: arid, sculptural, unexpected. Dappled light filtering through leaves, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+182. Velvet Hellebore Winter Rose
+Professional photograph of an abundant armful of flowers, as if just gathered from a field featuring plum and speckled hellebores, white anemones, burgundy ranunculus, ilex berries, with pine and cedar, in a terracotta pot with a weathered patina, in the desert dunes at golden hour. Colour palette: plum, cream, berry red and evergreen. Mood: wintry, festive, rich. Backlit with a glowing rim of sunlight through the petals, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+183. Golden Desert Rose at Dusk
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring garden roses in apricot and dusty coral, desert roses (adenium), dried palm spears, golden pampas grass, with silver-blue eucalyptus, in a white marble footed bowl, on a bed of moss in a misty forest. Colour palette: terracotta, sand, burnt apricot and soft gold. Mood: warm, earthy, Arabian dusk. Dappled light filtering through leaves, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+184. Golden Oud & Amber
+Professional photograph of an abundant armful of flowers, as if just gathered from a field featuring deep burgundy dahlias, amber spray roses, bronze chrysanthemums, dried date-palm fronds, with copper beech leaves, in a black luxury round flower box with a gold lid, in the desert dunes at golden hour. Colour palette: burgundy, amber, bronze and smoky brown. Mood: rich, opulent, fragrant. Warm golden-hour sunlight, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+185. Twilight Pearl of the Gulf
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring white phalaenopsis orchids, ivory garden roses, white lisianthus, sprays of tiny white waxflower, with trailing jasmine vine, in a hand-thrown matte ceramic vase, on a dining table set for a candlelit dinner. Colour palette: pearl white, ivory and pale champagne. Mood: luxurious, serene, coastal. Warm candlelight glow, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+186. Silken Saffron Souk
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring orange ranunculus, saffron-yellow craspedia, marigolds, orange spray roses, dried chili sprigs, with olive branches, in a hand-thrown matte ceramic vase, in the desert dunes at golden hour. Colour palette: saffron, marigold, cinnamon and olive green. Mood: vibrant, spiced, festive. Warm golden-hour sunlight, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+187. Dusky Midnight Majlis
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring black-purple calla lilies, deep plum anemones, black scabiosa, dark burgundy peonies, with black-tinted ruscus, wrapped in sheer organza with a long trailing velvet ribbon, against a dark charcoal plaster wall. Colour palette: midnight purple, black, plum and a touch of gold. Mood: moody, dramatic, nocturnal. Backlit with a glowing rim of sunlight through the petals, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+188. Moonlit Blush Wedding Cloud II
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring blush peonies, white garden roses, pale pink sweet peas, baby's breath clouds, with silver dollar eucalyptus, wrapped in vintage newspaper with a jute bow, on a wooden jetty by a still lake. Colour palette: blush, cream and sage. Mood: romantic, soft, bridal. Soft overcast diffused light, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+189. Quiet English Cottage Garden II
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring foxgloves, delphiniums, old-fashioned pink roses, sweet peas, lady's mantle, chamomile, with garden mint and wild grasses, wrapped in vintage newspaper with a jute bow, against a seamless pastel studio backdrop. Colour palette: lilac, pink, sky blue and fresh green. Mood: loose, nostalgic, just-picked. Soft overcast diffused light, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+190. Sunlit Tropical Paradise
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring red ginger, heliconia, bird of paradise, pink anthurium, protea, with monstera leaves and palm fronds, in a hammered copper jug, against a dark charcoal plaster wall. Colour palette: fiery red, orange, hot pink and jungle green. Mood: bold, exotic, sun-drenched. Warm golden-hour sunlight, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

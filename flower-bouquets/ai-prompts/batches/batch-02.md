@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+11. Enchanted Provence Lavender Market
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring fresh lavender bundles, white garden roses, chamomile daisies, purple stock, with rosemary and olive sprigs, in a clear glass cylinder vase with visible stems in water, on a white marble countertop in a bright minimalist kitchen. Colour palette: lavender, cream and silver green. Mood: rustic, fragrant, sunny. Cool blue-hour twilight, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+12. Quiet Sunflower Harvest
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring giant sunflowers, rudbeckia, golden wheat ears, orange zinnias, craspedia, with oak leaves, in a hand-thrown matte ceramic vase, on a dining table set for a candlelit dinner. Colour palette: sunflower yellow, burnt orange and wheat gold. Mood: cheerful, abundant, late summer. Bright, airy high-key lighting, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+13. Moonlit Moody Dutch Masters
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring parrot tulips, overblown garden roses, fritillaria, peonies, hellebores, with trailing ivy and blackberry branches, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, on a picnic blanket in a wildflower field. Colour palette: deep reds, peach, aubergine and gold. Mood: painterly, baroque, still-life. Backlit with a glowing rim of sunlight through the petals, shot on Kodak Portra 400 film, soft grain. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+14. Whispered Ocean Breeze
+Professional photograph of an abundant armful of flowers, as if just gathered from a field featuring blue delphiniums, white hydrangeas, blue thistle (eryngium), white sea holly, with dusty miller and sea grass, in a traditional Arabic brass dallah coffee pot, on a dining table set for a candlelit dinner. Colour palette: ocean blue, white and silver. Mood: fresh, airy, coastal. Warm candlelight glow, shot on Kodak Portra 400 film, soft grain. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+15. Enchanted Candy Pop
+Professional photograph of an asymmetric crescent-shaped arrangement sweeping to one side featuring hot pink gerberas, orange ranunculus, yellow tulips, magenta carnations, lime green chrysanthemums, with bright green aspidistra, in a woven rattan basket, on a rustic oak farmhouse table. Colour palette: hot pink, tangerine, lemon and lime. Mood: playful, joyful, pop-art. Soft natural window light, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+16. Secret Monochrome Elegance
+Professional photograph of flower heads packed tightly in a luxury round hat box featuring white calla lilies, white anthurium, white tulips, white orchids, with dark green aspidistra leaves, sculpturally folded, in a black luxury round flower box with a gold lid, on a dining table set for a candlelit dinner. Colour palette: pure white and deep green. Mood: minimal, architectural, modern. Soft overcast diffused light, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+17. Radiant Autumn Woodland
+Professional photograph of a huge, cloud-like, overflowing arrangement featuring rust chrysanthemums, burnt orange roses, dried hydrangeas, rose hips, seeded eucalyptus, with maple leaves and fern, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, on a library desk beside old books. Colour palette: rust, copper, mustard and moss. Mood: cosy, forest, autumnal. Cool blue-hour twilight, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+18. Silken Wild Meadow
+Professional photograph of an abundant armful of flowers, as if just gathered from a field featuring cornflowers, poppies, cosmos, Queen Anne's lace, daisies, scabiosa, with wild grasses and oat stems, wrapped in layered translucent tissue paper with a silk ribbon, in a sand-coloured courtyard with Arabic mashrabiya screens. Colour palette: cornflower blue, poppy red, white and green. Mood: free, wild, untamed. Backlit with a glowing rim of sunlight through the petals, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+19. Radiant King Protea Statement
+Professional photograph of flower heads packed tightly in a luxury round hat box featuring king protea, pincushion protea, banksia, leucadendron, kangaroo paw, with silver brunia and grevillea foliage, in a black luxury round flower box with a gold lid, in a luxury hotel lobby. Colour palette: dusty pink, silver, olive and rust. Mood: sculptural, South African, bold. Backlit with a glowing rim of sunlight through the petals, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+20. Wild Peony Obsession
+Professional photograph of a huge, cloud-like, overflowing arrangement featuring coral charm peonies, Sarah Bernhardt peonies, peony buds in three stages of opening, with peony foliage, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, against a seamless pastel studio backdrop. Colour palette: coral, blush and soft pink. Mood: lush, abundant, romantic. Dramatic single spotlight with deep shadows, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

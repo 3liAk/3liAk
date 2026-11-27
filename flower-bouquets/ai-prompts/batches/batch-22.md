@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+211. Morning Arctic Orchid II
+Professional photograph of an abundant armful of flowers, as if just gathered from a field featuring white cymbidium orchids, white and green vanda orchids, white anthuriums, with clear glass branches and silver tillandsia, in a traditional Arabic brass dallah coffee pot, in a Moroccan-tiled room with zellige tiles. Colour palette: white, mint green and silver. Mood: sleek, futuristic, luxurious. Soft natural window light, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+212. Hidden Persian Garden
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring deep pink damask roses, pomegranate branches with fruit, saffron crocus, purple irises, with fig leaves and myrtle, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, against a dark charcoal plaster wall. Colour palette: damask pink, pomegranate red, purple and saffron. Mood: poetic, ancient, abundant. Warm golden-hour sunlight, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+213. Sunlit Berry Bramble
+Professional photograph of flower heads arranged tightly into a perfect heart shape featuring burgundy scabiosa, raspberry ranunculus, blackberry stems, purple astrantia, wine-coloured dahlias, with bramble leaves and rose hips, in a black luxury round flower box with a gold lid, on a white marble countertop in a bright minimalist kitchen. Colour palette: raspberry, blackberry, wine and plum. Mood: jammy, rich, late summer. Moody chiaroscuro lighting, like a Dutch still-life painting, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+214. Sunlit Sakura Night
+Professional photograph of a huge, cloud-like, overflowing arrangement featuring cherry blossom branches, white sweet peas, pale pink ranunculus, tiny white spirea, with spirea branches, wrapped in kraft paper and tied with twine, in a sand-coloured courtyard with Arabic mashrabiya screens. Colour palette: pale pink, white and silver. Mood: ethereal, moonlit, Japanese. Cool blue-hour twilight, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+215. Enchanted Royal Velvet
+Professional photograph of an asymmetric crescent-shaped arrangement sweeping to one side featuring purple calla lilies, deep purple anemones, violet roses, lilac sweet peas, purple lisianthus, with silver dusty miller, in a clear glass cylinder vase with visible stems in water, in a luxury hotel lobby. Colour palette: royal purple, violet, lilac and silver. Mood: regal, velvety, luxurious. Cool blue-hour twilight, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+216. Quiet Sunrise Ombre
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring roses arranged in an ombre from deep red at the base through orange and peach to pale yellow at the top, with glossy salal leaves, in a hand-thrown matte ceramic vase, on a library desk beside old books. Colour palette: red to orange to yellow gradient. Mood: radiant, hopeful, gradient. Warm candlelight glow, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+217. Morning Tulip Mania
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring fringed tulips, parrot tulips, double peony tulips, and striped Rembrandt tulips in mixed colours, with tulip foliage, in a clear glass cylinder vase with visible stems in water, on a rustic oak farmhouse table. Colour palette: flame red, cream, purple and yellow. Mood: historic Dutch, playful, abundant. Dramatic single spotlight with deep shadows, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+218. Whispered Coastal Driftwood
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring white garden roses, blue thistle, sea lavender (limonium), dusty miller, white ranunculus, with seagrass and driftwood twigs, in a white marble footed bowl, on a library desk beside old books. Colour palette: sand, white, soft blue and silver. Mood: beachy, weathered, calm. Cool blue-hour twilight, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+219. Whispered Fire & Ice
+Professional photograph of a small, tight posy featuring fiery red and orange roses next to icy white and pale blue hydrangeas, split down the middle, with silver eucalyptus, in a hand-thrown matte ceramic vase, in a sand-coloured courtyard with Arabic mashrabiya screens. Colour palette: red-orange against icy white and blue. Mood: contrasting, dramatic, modern. Warm golden-hour sunlight, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+220. Sunlit Café au Lait II
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring café au lait dahlias, toffee roses, beige lisianthus, dried bunny tails, with dusty olive foliage, wrapped in sheer organza with a long trailing velvet ribbon, on a florist's workbench surrounded by stems and scissors. Colour palette: coffee, latte, cream and taupe. Mood: neutral, refined, soft. Warm golden-hour sunlight, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

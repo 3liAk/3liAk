@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+141. Dusky Pearl of the Gulf
+Professional photograph of a huge, cloud-like, overflowing arrangement featuring white phalaenopsis orchids, ivory garden roses, white lisianthus, sprays of tiny white waxflower, with trailing jasmine vine, in a recycled glass bottle cluster, on a café table on a Paris street. Colour palette: pearl white, ivory and pale champagne. Mood: luxurious, serene, coastal. Cool blue-hour twilight, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+142. Enchanted Saffron Souk
+Professional photograph of a small, tight posy featuring orange ranunculus, saffron-yellow craspedia, marigolds, orange spray roses, dried chili sprigs, with olive branches, in a hammered copper jug, on a white marble countertop in a bright minimalist kitchen. Colour palette: saffron, marigold, cinnamon and olive green. Mood: vibrant, spiced, festive. Backlit with a glowing rim of sunlight through the petals, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+143. Painted Midnight Majlis
+Professional photograph of a loose, airy, garden-style bouquet with natural movement and varied stem heights featuring black-purple calla lilies, deep plum anemones, black scabiosa, dark burgundy peonies, with black-tinted ruscus, in a recycled glass bottle cluster, on a stone balcony overlooking the sea. Colour palette: midnight purple, black, plum and a touch of gold. Mood: moody, dramatic, nocturnal. Warm golden-hour sunlight, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+144. Tender Blush Wedding Cloud
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring blush peonies, white garden roses, pale pink sweet peas, baby's breath clouds, with silver dollar eucalyptus, in a terracotta pot with a weathered patina, on a rustic oak farmhouse table. Colour palette: blush, cream and sage. Mood: romantic, soft, bridal. Backlit with a glowing rim of sunlight through the petals, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+145. Moonlit English Cottage Garden II
+Professional photograph of a huge, cloud-like, overflowing arrangement featuring foxgloves, delphiniums, old-fashioned pink roses, sweet peas, lady's mantle, chamomile, with garden mint and wild grasses, wrapped in layered translucent tissue paper with a silk ribbon, in a modern concrete gallery space. Colour palette: lilac, pink, sky blue and fresh green. Mood: loose, nostalgic, just-picked. Backlit with a glowing rim of sunlight through the petals, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+146. Painted Tropical Paradise II
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring red ginger, heliconia, bird of paradise, pink anthurium, protea, with monstera leaves and palm fronds, in a traditional Arabic brass dallah coffee pot, on a vintage velvet chaise. Colour palette: fiery red, orange, hot pink and jungle green. Mood: bold, exotic, sun-drenched. Dramatic single spotlight with deep shadows, shot on Kodak Portra 400 film, soft grain. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+147. Dusky Nordic Winter Frost
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring white amaryllis, white ranunculus, frosted thistles, white hellebores, snowberry branches, with blue spruce and frosted pine, in a terracotta pot with a weathered patina, in a Moroccan-tiled room with zellige tiles. Colour palette: icy white, silver and blue-green. Mood: crisp, quiet, wintry. Cool blue-hour twilight, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+148. Quiet Japanese Spring
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring cherry blossom branches, white camellias, pale pink tulips, ranunculus, with moss and bamboo leaves, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, on a florist's workbench surrounded by stems and scissors. Colour palette: soft pink, white and pale green. Mood: delicate, calm, zen. Warm golden-hour sunlight, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+149. Golden Provence Lavender Market
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring fresh lavender bundles, white garden roses, chamomile daisies, purple stock, with rosemary and olive sprigs, in a hand-thrown matte ceramic vase, on a wooden jetty by a still lake. Colour palette: lavender, cream and silver green. Mood: rustic, fragrant, sunny. Cool blue-hour twilight, shot on a Canon EOS R5 with a 85mm f/1.4 lens, shallow depth of field. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+150. Wild Sunflower Harvest
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring giant sunflowers, rudbeckia, golden wheat ears, orange zinnias, craspedia, with oak leaves, wrapped in layered translucent tissue paper with a silk ribbon, in a luxury hotel lobby. Colour palette: sunflower yellow, burnt orange and wheat gold. Mood: cheerful, abundant, late summer. Moody chiaroscuro lighting, like a Dutch still-life painting, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

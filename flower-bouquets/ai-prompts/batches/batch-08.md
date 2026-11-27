@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+71. Dusky Ramadan Lantern Glow
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring white roses, white jasmine, golden spray roses, dried date branches, white orchids, with olive leaves, in a black luxury round flower box with a gold lid, on a bed of moss in a misty forest. Colour palette: ivory, warm gold and soft green. Mood: spiritual, warm, glowing. Dappled light filtering through leaves, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+72. Moonlit Eid Celebration
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring pink and white roses, purple lisianthus, white freesias, gypsophila, gold-tipped leaves, with eucalyptus and pittosporum, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, on a bed of moss in a misty forest. Colour palette: pink, lilac, white and gold. Mood: festive, generous, joyful. Backlit with a glowing rim of sunlight through the petals, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+73. Sunlit Blue Hour Hydrangea
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring giant blue and violet hydrangeas, blue muscari, purple clematis, lavender roses, with dark green hosta leaves, in an antique brass urn, in a lush greenhouse. Colour palette: blue, violet, periwinkle and lilac. Mood: cool, dreamy, twilight. Backlit with a glowing rim of sunlight through the petals, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+74. Velvet Citrus Garden II
+Professional photograph of an asymmetric crescent-shaped arrangement sweeping to one side featuring orange roses, yellow ranunculus, kumquat branches with fruit, white orange blossom, lemon slices, with lemon leaves, in a terracotta pot with a weathered patina, on a sunlit windowsill with sheer linen curtains. Colour palette: orange, lemon, white and glossy green. Mood: zesty, fresh, Mediterranean. Warm candlelight glow, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+75. Dusky Ikebana Minimal
+Professional photograph of flower heads arranged tightly into a perfect heart shape featuring a single branch of flowering quince, one white camellia, two stems of iris, with a curved willow branch, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, on a wooden jetty by a still lake. Colour palette: white, deep violet and natural brown. Mood: sparse, meditative, balanced. Backlit with a glowing rim of sunlight through the petals, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+76. Twilight Victorian Mourning Romance
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring deep burgundy roses, black hellebores, dark purple tulips, chocolate cosmos, with dark ivy and copper leaves, in a hand-thrown matte ceramic vase, on a vintage velvet chaise. Colour palette: oxblood, chocolate, plum and black. Mood: gothic, romantic, mysterious. Cool blue-hour twilight, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+77. Hidden Sorbet Summer
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring peach roses, apricot dahlias, coral zinnias, butter-yellow lisianthus, pale orange sweet peas, with light green pittosporum, wrapped in vintage newspaper with a jute bow, in a modern concrete gallery space. Colour palette: peach, apricot, coral and butter. Mood: juicy, warm, summery. Soft natural window light, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+78. Enchanted Arctic Orchid
+Professional photograph of a small, tight posy featuring white cymbidium orchids, white and green vanda orchids, white anthuriums, with clear glass branches and silver tillandsia, in a vintage porcelain teapot, on a stone balcony overlooking the sea. Colour palette: white, mint green and silver. Mood: sleek, futuristic, luxurious. Dappled light filtering through leaves, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+79. Royal Persian Garden
+Professional photograph of flower heads arranged tightly into a perfect heart shape featuring deep pink damask roses, pomegranate branches with fruit, saffron crocus, purple irises, with fig leaves and myrtle, in a fluted crystal vase, on a sunlit windowsill with sheer linen curtains. Colour palette: damask pink, pomegranate red, purple and saffron. Mood: poetic, ancient, abundant. Warm golden-hour sunlight, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+80. Wild Berry Bramble
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring burgundy scabiosa, raspberry ranunculus, blackberry stems, purple astrantia, wine-coloured dahlias, with bramble leaves and rose hips, wrapped in sheer organza with a long trailing velvet ribbon, in a luxury hotel lobby. Colour palette: raspberry, blackberry, wine and plum. Mood: jammy, rich, late summer. Dramatic single spotlight with deep shadows, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+91. Silken Desert Bloom
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring flowering cactus blossoms, yellow and pink succulents (echeveria), proteas, dried banksia, with air plants and dusty sage, wrapped in sheer organza with a long trailing velvet ribbon, on a vintage velvet chaise. Colour palette: cactus green, coral pink, sand and lemon. Mood: arid, sculptural, unexpected. Warm candlelight glow, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+92. Radiant Hellebore Winter Rose
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring plum and speckled hellebores, white anemones, burgundy ranunculus, ilex berries, with pine and cedar, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, on a picnic blanket in a wildflower field. Colour palette: plum, cream, berry red and evergreen. Mood: wintry, festive, rich. Dappled light filtering through leaves, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+93. Velvet Desert Rose at Dusk
+Professional photograph of a small, tight posy featuring garden roses in apricot and dusty coral, desert roses (adenium), dried palm spears, golden pampas grass, with silver-blue eucalyptus, in a white marble footed bowl, on a white marble countertop in a bright minimalist kitchen. Colour palette: terracotta, sand, burnt apricot and soft gold. Mood: warm, earthy, Arabian dusk. Warm candlelight glow, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+94. Painted Oud & Amber II
+Professional photograph of an asymmetric crescent-shaped arrangement sweeping to one side featuring deep burgundy dahlias, amber spray roses, bronze chrysanthemums, dried date-palm fronds, with copper beech leaves, wrapped in sheer organza with a long trailing velvet ribbon, in a luxury hotel lobby. Colour palette: burgundy, amber, bronze and smoky brown. Mood: rich, opulent, fragrant. Moody chiaroscuro lighting, like a Dutch still-life painting, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+95. Velvet Pearl of the Gulf
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring white phalaenopsis orchids, ivory garden roses, white lisianthus, sprays of tiny white waxflower, with trailing jasmine vine, in a hammered copper jug, on a dining table set for a candlelit dinner. Colour palette: pearl white, ivory and pale champagne. Mood: luxurious, serene, coastal. Backlit with a glowing rim of sunlight through the petals, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+96. Velvet Saffron Souk
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring orange ranunculus, saffron-yellow craspedia, marigolds, orange spray roses, dried chili sprigs, with olive branches, in a fluted crystal vase, against a dark charcoal plaster wall. Colour palette: saffron, marigold, cinnamon and olive green. Mood: vibrant, spiced, festive. Dramatic single spotlight with deep shadows, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+97. Hidden Midnight Majlis
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring black-purple calla lilies, deep plum anemones, black scabiosa, dark burgundy peonies, with black-tinted ruscus, in a recycled glass bottle cluster, in a modern concrete gallery space. Colour palette: midnight purple, black, plum and a touch of gold. Mood: moody, dramatic, nocturnal. Dramatic single spotlight with deep shadows, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+98. Morning Blush Wedding Cloud II
+Professional photograph of an abundant armful of flowers, as if just gathered from a field featuring blush peonies, white garden roses, pale pink sweet peas, baby's breath clouds, with silver dollar eucalyptus, in an antique brass urn, on a picnic blanket in a wildflower field. Colour palette: blush, cream and sage. Mood: romantic, soft, bridal. Warm golden-hour sunlight, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+99. Moonlit English Cottage Garden
+Professional photograph of a small, tight posy featuring foxgloves, delphiniums, old-fashioned pink roses, sweet peas, lady's mantle, chamomile, with garden mint and wild grasses, in a fluted crystal vase, on a library desk beside old books. Colour palette: lilac, pink, sky blue and fresh green. Mood: loose, nostalgic, just-picked. Bright, airy high-key lighting, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+100. Silken Tropical Paradise II
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring red ginger, heliconia, bird of paradise, pink anthurium, protea, with monstera leaves and palm fronds, wrapped in layered translucent tissue paper with a silk ribbon, in a modern concrete gallery space. Colour palette: fiery red, orange, hot pink and jungle green. Mood: bold, exotic, sun-drenched. Cool blue-hour twilight, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

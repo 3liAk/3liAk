@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+271. Silken Blush Wedding Cloud
+Professional photograph of a loose, airy, garden-style bouquet with natural movement and varied stem heights featuring blush peonies, white garden roses, pale pink sweet peas, baby's breath clouds, with silver dollar eucalyptus, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, against a dark charcoal plaster wall. Colour palette: blush, cream and sage. Mood: romantic, soft, bridal. Cool blue-hour twilight, shot on Kodak Portra 400 film, soft grain. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+272. Moonlit English Cottage Garden III
+Professional photograph of a small, tight posy featuring foxgloves, delphiniums, old-fashioned pink roses, sweet peas, lady's mantle, chamomile, with garden mint and wild grasses, wrapped in sheer organza with a long trailing velvet ribbon, against a dark charcoal plaster wall. Colour palette: lilac, pink, sky blue and fresh green. Mood: loose, nostalgic, just-picked. Moody chiaroscuro lighting, like a Dutch still-life painting, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+273. Lush Tropical Paradise
+Professional photograph of flower heads packed tightly in a luxury round hat box featuring red ginger, heliconia, bird of paradise, pink anthurium, protea, with monstera leaves and palm fronds, in a black luxury round flower box with a gold lid, on a bed of moss in a misty forest. Colour palette: fiery red, orange, hot pink and jungle green. Mood: bold, exotic, sun-drenched. Cool blue-hour twilight, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+274. Tender Nordic Winter Frost
+Professional photograph of an asymmetric crescent-shaped arrangement sweeping to one side featuring white amaryllis, white ranunculus, frosted thistles, white hellebores, snowberry branches, with blue spruce and frosted pine, wrapped in sheer organza with a long trailing velvet ribbon, on a vintage velvet chaise. Colour palette: icy white, silver and blue-green. Mood: crisp, quiet, wintry. Soft natural window light, shot on Kodak Portra 400 film, soft grain. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+275. Radiant Japanese Spring
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring cherry blossom branches, white camellias, pale pink tulips, ranunculus, with moss and bamboo leaves, in a white marble footed bowl, against a dark charcoal plaster wall. Colour palette: soft pink, white and pale green. Mood: delicate, calm, zen. Warm candlelight glow, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+276. Secret Provence Lavender Market
+Professional photograph of an abundant armful of flowers, as if just gathered from a field featuring fresh lavender bundles, white garden roses, chamomile daisies, purple stock, with rosemary and olive sprigs, in a clear glass cylinder vase with visible stems in water, on a vintage velvet chaise. Colour palette: lavender, cream and silver green. Mood: rustic, fragrant, sunny. Backlit with a glowing rim of sunlight through the petals, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+277. Quiet Sunflower Harvest II
+Professional photograph of an abundant armful of flowers, as if just gathered from a field featuring giant sunflowers, rudbeckia, golden wheat ears, orange zinnias, craspedia, with oak leaves, wrapped in black matte florist paper with a satin bow, on a sunlit windowsill with sheer linen curtains. Colour palette: sunflower yellow, burnt orange and wheat gold. Mood: cheerful, abundant, late summer. Dramatic single spotlight with deep shadows, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+278. Radiant Moody Dutch Masters
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring parrot tulips, overblown garden roses, fritillaria, peonies, hellebores, with trailing ivy and blackberry branches, in a hand-thrown matte ceramic vase, on a bed of moss in a misty forest. Colour palette: deep reds, peach, aubergine and gold. Mood: painterly, baroque, still-life. Backlit with a glowing rim of sunlight through the petals, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+279. Enchanted Ocean Breeze
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring blue delphiniums, white hydrangeas, blue thistle (eryngium), white sea holly, with dusty miller and sea grass, in a terracotta pot with a weathered patina, in a lush greenhouse. Colour palette: ocean blue, white and silver. Mood: fresh, airy, coastal. Dappled light filtering through leaves, shot on a Canon EOS R5 with a 85mm f/1.4 lens, shallow depth of field. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+280. Morning Candy Pop
+Professional photograph of a loose, airy, garden-style bouquet with natural movement and varied stem heights featuring hot pink gerberas, orange ranunculus, yellow tulips, magenta carnations, lime green chrysanthemums, with bright green aspidistra, wrapped in kraft paper and tied with twine, in a modern concrete gallery space. Colour palette: hot pink, tangerine, lemon and lime. Mood: playful, joyful, pop-art. Moody chiaroscuro lighting, like a Dutch still-life painting, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

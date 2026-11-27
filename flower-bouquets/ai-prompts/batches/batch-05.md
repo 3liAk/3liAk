@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+41. Twilight Fire & Ice
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring fiery red and orange roses next to icy white and pale blue hydrangeas, split down the middle, with silver eucalyptus, in a terracotta pot with a weathered patina, in a lush greenhouse. Colour palette: red-orange against icy white and blue. Mood: contrasting, dramatic, modern. Warm golden-hour sunlight, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+42. Silken Neon Garden
+Professional photograph of a small, tight posy featuring electric pink orchids, vivid orange gerberas, bright yellow billy buttons, tinted blue roses, with lime green fern, wrapped in sheer organza with a long trailing velvet ribbon, on a florist's workbench surrounded by stems and scissors. Colour palette: neon pink, electric orange, lemon and electric blue. Mood: loud, fun, high-energy. Cool blue-hour twilight, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+43. Painted Café au Lait
+Professional photograph of flower heads arranged tightly into a perfect heart shape featuring café au lait dahlias, toffee roses, beige lisianthus, dried bunny tails, with dusty olive foliage, in a woven rattan basket, on a picnic blanket in a wildflower field. Colour palette: coffee, latte, cream and taupe. Mood: neutral, refined, soft. Dappled light filtering through leaves, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+44. Secret Lily of the Valley Bridal
+Professional photograph of an asymmetric crescent-shaped arrangement sweeping to one side featuring lily of the valley, white sweet peas, stephanotis, white garden roses, with myrtle, in a woven rattan basket, on a picnic blanket in a wildflower field. Colour palette: pure white and fresh green. Mood: classic, royal-wedding, delicate. Soft overcast diffused light, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+45. Twilight Desert Bloom
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring flowering cactus blossoms, yellow and pink succulents (echeveria), proteas, dried banksia, with air plants and dusty sage, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, against a dark charcoal plaster wall. Colour palette: cactus green, coral pink, sand and lemon. Mood: arid, sculptural, unexpected. Soft natural window light, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+46. Painted Hellebore Winter Rose
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring plum and speckled hellebores, white anemones, burgundy ranunculus, ilex berries, with pine and cedar, wrapped in vintage newspaper with a jute bow, in a modern concrete gallery space. Colour palette: plum, cream, berry red and evergreen. Mood: wintry, festive, rich. Soft overcast diffused light, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+47. Hidden Desert Rose at Dusk
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring garden roses in apricot and dusty coral, desert roses (adenium), dried palm spears, golden pampas grass, with silver-blue eucalyptus, wrapped in sheer organza with a long trailing velvet ribbon, in a lush greenhouse. Colour palette: terracotta, sand, burnt apricot and soft gold. Mood: warm, earthy, Arabian dusk. Backlit with a glowing rim of sunlight through the petals, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+48. Gilded Oud & Amber
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring deep burgundy dahlias, amber spray roses, bronze chrysanthemums, dried date-palm fronds, with copper beech leaves, in a hammered copper jug, in a luxury hotel lobby. Colour palette: burgundy, amber, bronze and smoky brown. Mood: rich, opulent, fragrant. Warm candlelight glow, shot on a Canon EOS R5 with a 85mm f/1.4 lens, shallow depth of field. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+49. Sunlit Pearl of the Gulf
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring white phalaenopsis orchids, ivory garden roses, white lisianthus, sprays of tiny white waxflower, with trailing jasmine vine, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, in a sand-coloured courtyard with Arabic mashrabiya screens. Colour palette: pearl white, ivory and pale champagne. Mood: luxurious, serene, coastal. Warm golden-hour sunlight, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+50. Tender Saffron Souk II
+Professional photograph of flower heads arranged tightly into a perfect heart shape featuring orange ranunculus, saffron-yellow craspedia, marigolds, orange spray roses, dried chili sprigs, with olive branches, in a terracotta pot with a weathered patina, on a vintage velvet chaise. Colour palette: saffron, marigold, cinnamon and olive green. Mood: vibrant, spiced, festive. Backlit with a glowing rim of sunlight through the petals, shot on a Canon EOS R5 with a 85mm f/1.4 lens, shallow depth of field. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

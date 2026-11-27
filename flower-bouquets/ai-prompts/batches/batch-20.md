@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+191. Hidden Nordic Winter Frost
+Professional photograph of flower heads packed tightly in a luxury round hat box featuring white amaryllis, white ranunculus, frosted thistles, white hellebores, snowberry branches, with blue spruce and frosted pine, in a black luxury round flower box with a gold lid, in a Moroccan-tiled room with zellige tiles. Colour palette: icy white, silver and blue-green. Mood: crisp, quiet, wintry. Moody chiaroscuro lighting, like a Dutch still-life painting, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+192. Silken Japanese Spring
+Professional photograph of a small, tight posy featuring cherry blossom branches, white camellias, pale pink tulips, ranunculus, with moss and bamboo leaves, in a fluted crystal vase, on a sunlit windowsill with sheer linen curtains. Colour palette: soft pink, white and pale green. Mood: delicate, calm, zen. Backlit with a glowing rim of sunlight through the petals, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+193. Quiet Provence Lavender Market
+Professional photograph of an abundant armful of flowers, as if just gathered from a field featuring fresh lavender bundles, white garden roses, chamomile daisies, purple stock, with rosemary and olive sprigs, in a hammered copper jug, on a sunlit windowsill with sheer linen curtains. Colour palette: lavender, cream and silver green. Mood: rustic, fragrant, sunny. Warm golden-hour sunlight, shot on a Canon EOS R5 with a 85mm f/1.4 lens, shallow depth of field. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+194. Radiant Ocean Breeze
+Professional photograph of a loose, airy, garden-style bouquet with natural movement and varied stem heights featuring blue delphiniums, white hydrangeas, blue thistle (eryngium), white sea holly, with dusty miller and sea grass, in a hammered copper jug, against a seamless pastel studio backdrop. Colour palette: ocean blue, white and silver. Mood: fresh, airy, coastal. Dramatic single spotlight with deep shadows, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+195. Secret Candy Pop
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring hot pink gerberas, orange ranunculus, yellow tulips, magenta carnations, lime green chrysanthemums, with bright green aspidistra, held by a bride, stems wrapped in ivory silk ribbon with pearl pins, on a rustic oak farmhouse table. Colour palette: hot pink, tangerine, lemon and lime. Mood: playful, joyful, pop-art. Moody chiaroscuro lighting, like a Dutch still-life painting, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+196. Radiant Monochrome Elegance
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring white calla lilies, white anthurium, white tulips, white orchids, with dark green aspidistra leaves, sculpturally folded, in a terracotta pot with a weathered patina, on a café table on a Paris street. Colour palette: pure white and deep green. Mood: minimal, architectural, modern. Backlit with a glowing rim of sunlight through the petals, shot on a Sony A7R V with a 50mm f/1.2 lens, creamy bokeh. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+197. Radiant Autumn Woodland II
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring rust chrysanthemums, burnt orange roses, dried hydrangeas, rose hips, seeded eucalyptus, with maple leaves and fern, wrapped in black matte florist paper with a satin bow, on a florist's workbench surrounded by stems and scissors. Colour palette: rust, copper, mustard and moss. Mood: cosy, forest, autumnal. Dramatic single spotlight with deep shadows, editorial magazine photograph, 70mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+198. Dusky Wild Meadow
+Professional photograph of flower heads arranged tightly into a perfect heart shape featuring cornflowers, poppies, cosmos, Queen Anne's lace, daisies, scabiosa, with wild grasses and oat stems, in a vintage porcelain teapot, on a café table on a Paris street. Colour palette: cornflower blue, poppy red, white and green. Mood: free, wild, untamed. Dappled light filtering through leaves, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+199. Dusky King Protea Statement
+Professional photograph of a minimalist ikebana-inspired arrangement with deliberate negative space featuring king protea, pincushion protea, banksia, leucadendron, kangaroo paw, with silver brunia and grevillea foliage, in a hand-thrown matte ceramic vase, on a picnic blanket in a wildflower field. Colour palette: dusty pink, silver, olive and rust. Mood: sculptural, South African, bold. Dappled light filtering through leaves, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+200. Painted Peony Obsession
+Professional photograph of flower heads packed tightly in a luxury round hat box featuring coral charm peonies, Sarah Bernhardt peonies, peony buds in three stages of opening, with peony foliage, in a black luxury round flower box with a gold lid, on a wooden jetty by a still lake. Colour palette: coral, blush and soft pink. Mood: lush, abundant, romantic. Backlit with a glowing rim of sunlight through the petals, close-up detail shot, 100mm macro lens, dewdrops on the front petals. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.

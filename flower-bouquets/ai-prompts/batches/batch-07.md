@@ -1,0 +1,31 @@
+Create 10 separate photo-realistic images, one for each prompt below. Make them one at a time, in order, and do not combine prompts. Avoid: illustration, cartoon, painting, 3D render, fake flowers, wilted petals, text, watermark.
+
+61. Painted Candy Pop
+Professional photograph of flower heads packed tightly in a luxury round hat box featuring hot pink gerberas, orange ranunculus, yellow tulips, magenta carnations, lime green chrysanthemums, with bright green aspidistra, in a black luxury round flower box with a gold lid, in a luxury hotel lobby. Colour palette: hot pink, tangerine, lemon and lime. Mood: playful, joyful, pop-art. Soft overcast diffused light, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+62. Lush Monochrome Elegance
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring white calla lilies, white anthurium, white tulips, white orchids, with dark green aspidistra leaves, sculpturally folded, wrapped in layered translucent tissue paper with a silk ribbon, on a white marble countertop in a bright minimalist kitchen. Colour palette: pure white and deep green. Mood: minimal, architectural, modern. Cool blue-hour twilight, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+63. Golden Autumn Woodland
+Professional photograph of an arrangement shaped like a crown or wreath, flowers circling an open centre featuring rust chrysanthemums, burnt orange roses, dried hydrangeas, rose hips, seeded eucalyptus, with maple leaves and fern, in a traditional Arabic brass dallah coffee pot, on a vintage velvet chaise. Colour palette: rust, copper, mustard and moss. Mood: cosy, forest, autumnal. Soft natural window light, shot on a Canon EOS R5 with a 85mm f/1.4 lens, shallow depth of field. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+64. Tender Wild Meadow
+Professional photograph of flower heads packed tightly in a luxury round hat box featuring cornflowers, poppies, cosmos, Queen Anne's lace, daisies, scabiosa, with wild grasses and oat stems, in a black luxury round flower box with a gold lid, on a café table on a Paris street. Colour palette: cornflower blue, poppy red, white and green. Mood: free, wild, untamed. Dappled light filtering through leaves, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+65. Lush King Protea Statement
+Professional photograph of a huge, cloud-like, overflowing arrangement featuring king protea, pincushion protea, banksia, leucadendron, kangaroo paw, with silver brunia and grevillea foliage, in a terracotta pot with a weathered patina, on a café table on a Paris street. Colour palette: dusty pink, silver, olive and rust. Mood: sculptural, South African, bold. Dappled light filtering through leaves, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+66. Sunlit Peony Obsession
+Professional photograph of a tall, dramatic statement arrangement over one metre high featuring coral charm peonies, Sarah Bernhardt peonies, peony buds in three stages of opening, with peony foliage, in a terracotta pot with a weathered patina, in the desert dunes at golden hour. Colour palette: coral, blush and soft pink. Mood: lush, abundant, romantic. Backlit with a glowing rim of sunlight through the petals, low-angle hero shot, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+67. Morning Valentine Red
+Professional photograph of flower heads packed tightly in a luxury round hat box featuring deep red Explorer roses, red ranunculus, red anemones with black centres, red hypericum berries, with dark glossy camellia leaves, in a black luxury round flower box with a gold lid, on a stone balcony overlooking the sea. Colour palette: crimson, deep red and dark green. Mood: passionate, classic, romantic. Soft overcast diffused light, shot on Kodak Portra 400 film, soft grain. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+68. Twilight Pastel Easter Basket
+Professional photograph of flower heads packed tightly in a luxury round hat box featuring pastel tulips, yellow daffodils, grape hyacinth (muscari), pale pink hyacinths, white narcissus, with pussy willow branches, in a black luxury round flower box with a gold lid, in the desert dunes at golden hour. Colour palette: butter yellow, lilac, mint and blush. Mood: fresh, springtime, gentle. Backlit with a glowing rim of sunlight through the petals, shot on a Canon EOS R5 with a 85mm f/1.4 lens, shallow depth of field. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+69. Silken Golden Anniversary
+Professional photograph of a cascading bridal bouquet with flowers and vines trailing down in a teardrop shape featuring golden yellow roses, champagne spray roses, gold-dusted dried ruscus, yellow orchids, with gilded magnolia leaves, wrapped in sheer organza with a long trailing velvet ribbon, on a picnic blanket in a wildflower field. Colour palette: gold, champagne and ivory. Mood: celebratory, elegant, luminous. Backlit with a glowing rim of sunlight through the petals, medium format Hasselblad photograph, 80mm lens, rich detail. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
+
+70. Painted Dried Boho
+Professional photograph of a dense, perfectly rounded hand-tied bouquet with stems spiralled featuring dried bunny tails, bleached ruscus, pampas grass, dried palm suns, preserved roses, dried limonium, with dried eucalyptus, wrapped in sheer organza with a long trailing velvet ribbon, on a stone balcony overlooking the sea. Colour palette: beige, terracotta, cream and blush. Mood: bohemian, textured, timeless. Dappled light filtering through leaves, overhead flat-lay composition, 35mm lens. Photorealistic, ultra-detailed petal texture, fresh flowers, award-winning floral design, 8k.
