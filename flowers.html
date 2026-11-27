@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Flower Directory</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Photos and summaries come from Wikipedia's public API when the page loads (CORS via origin=*).
+   Each card credits its image file on Wikimedia, as the photos' licences (mostly CC BY-SA) require. */
+:root{
+  --bg:#f5f2ec; --surface:#fffdf9; --sunk:#ebe6dc; --line:#ddd5c7;
+  --ink:#2a2420; --muted:#6f655b; --accent:#9b3d5a; --on-accent:#fff;
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#171412; --surface:#211d1a; --sunk:#110f0d; --line:#3a332d;
+  --ink:#eee7de; --muted:#a99e92; --accent:#e58aa6; --on-accent:#2a0c16; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#171412; --surface:#211d1a; --sunk:#110f0d; --line:#3a332d;
+  --ink:#eee7de; --muted:#a99e92; --accent:#e58aa6; --on-accent:#2a0c16; color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:28px max(16px,env(safe-area-inset-left)) 60px max(16px,env(safe-area-inset-right))}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 24px;margin-bottom:20px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(28px,5vw,42px);margin:0;line-height:1.1}
+.sub{color:var(--muted);margin:4px 0 0;font-size:15px}
+.tools{margin-inline-start:auto;display:flex;gap:8px;flex-wrap:wrap;width:100%;max-width:420px}
+input,select{font:inherit;color:inherit;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:9px 12px;min-width:0}
+input{flex:1 1 200px}
+.count{color:var(--muted);font-size:13px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;list-style:none;padding:0;margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/3;background:var(--sunk);position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .3s}
+.ph img.on{opacity:1}
+.ph .msg{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:13px;padding:12px;text-align:center}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+h2{font-family:var(--serif);font-weight:500;font-size:20px;margin:0}
+.sci{font-style:italic;color:var(--muted);font-size:14px;margin:0}
+.fam{display:inline-block;align-self:flex-start;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--accent);margin-top:2px}
+.desc{font-size:14px;margin:6px 0 0;color:var(--ink)}
+.credit{margin-top:auto;padding-top:8px;font-size:12px;color:var(--muted)}
+.credit a{color:inherit}
+footer{margin-top:32px;font-size:13px;color:var(--muted)}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Flower Directory</h1>
+      <p class="sub">Common flower types with photos and short descriptions from Wikipedia.</p>
+    </div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search by name or family…" aria-label="Search flowers">
+      <select id="fam" aria-label="Filter by family"><option value="">All families</option></select>
+    </div>
+  </header>
+  <p class="count" id="count"></p>
+  <ul class="grid" id="grid"></ul>
+  <footer>Photos and text: <a href="https://en.wikipedia.org" rel="noopener">Wikipedia</a> / <a href="https://commons.wikimedia.org" rel="noopener">Wikimedia Commons</a>, under each file's own licence. Tap a credit link to see the author and licence.</footer>
+</div>
+<script>
+// name, scientific name, family, Wikipedia article title (chosen so the lead image is the flower itself)
+const FLOWERS = [
+  ["Rose","Rosa","Rosaceae","Rose"],
+  ["Tulip","Tulipa","Liliaceae","Tulip"],
+  ["Sunflower","Helianthus annuus","Asteraceae","Common sunflower"],
+  ["Orchid","Orchidaceae","Orchidaceae","Orchidaceae"],
+  ["Lily","Lilium","Liliaceae","Lilium"],
+  ["Daisy","Bellis perennis","Asteraceae","Bellis perennis"],
+  ["Lavender","Lavandula","Lamiaceae","Lavandula"],
+  ["Jasmine","Jasminum","Oleaceae","Jasminum"],
+  ["Arabian Jasmine","Jasminum sambac","Oleaceae","Jasminum sambac"],
+  ["Carnation","Dianthus caryophyllus","Caryophyllaceae","Dianthus caryophyllus"],
+  ["Peony","Paeonia","Paeoniaceae","Peony"],
+  ["Hibiscus","Hibiscus","Malvaceae","Hibiscus"],
+  ["Lotus","Nelumbo nucifera","Nelumbonaceae","Nelumbo nucifera"],
+  ["Water Lily","Nymphaea","Nymphaeaceae","Nymphaea"],
+  ["Marigold","Tagetes","Asteraceae","Tagetes"],
+  ["Daffodil","Narcissus","Amaryllidaceae","Narcissus (plant)"],
+  ["Hydrangea","Hydrangea","Hydrangeaceae","Hydrangea"],
+  ["Chrysanthemum","Chrysanthemum","Asteraceae","Chrysanthemum"],
+  ["Dahlia","Dahlia","Asteraceae","Dahlia"],
+  ["Magnolia","Magnolia","Magnoliaceae","Magnolia"],
+  ["Camellia","Camellia japonica","Theaceae","Camellia japonica"],
+  ["Gardenia","Gardenia jasminoides","Rubiaceae","Gardenia jasminoides"],
+  ["Bougainvillea","Bougainvillea","Nyctaginaceae","Bougainvillea"],
+  ["Frangipani","Plumeria","Apocynaceae","Plumeria"],
+  ["Desert Rose","Adenium obesum","Apocynaceae","Adenium obesum"],
+  ["Oleander","Nerium oleander","Apocynaceae","Nerium"],
+  ["Iris","Iris","Iridaceae","Iris (plant)"],
+  ["Poppy","Papaver rhoeas","Papaveraceae","Papaver rhoeas"],
+  ["Violet","Viola","Violaceae","Viola (plant)"],
+  ["Lilac","Syringa vulgaris","Oleaceae","Syringa vulgaris"],
+  ["Zinnia","Zinnia","Asteraceae","Zinnia"],
+  ["Petunia","Petunia","Solanaceae","Petunia"],
+  ["Begonia","Begonia","Begoniaceae","Begonia"],
+  ["Geranium","Pelargonium","Geraniaceae","Pelargonium"],
+  ["Gerbera","Gerbera","Asteraceae","Gerbera"],
+  ["Freesia","Freesia","Iridaceae","Freesia"],
+  ["Gladiolus","Gladiolus","Iridaceae","Gladiolus"],
+  ["Anemone","Anemone coronaria","Ranunculaceae","Anemone coronaria"],
+  ["Ranunculus","Ranunculus asiaticus","Ranunculaceae","Ranunculus asiaticus"],
+  ["Snapdragon","Antirrhinum majus","Plantaginaceae","Antirrhinum majus"],
+  ["Cosmos","Cosmos bipinnatus","Asteraceae","Cosmos bipinnatus"],
+  ["Azalea","Rhododendron","Ericaceae","Azalea"],
+  ["Morning Glory","Ipomoea purpurea","Convolvulaceae","Ipomoea purpurea"],
+  ["Cherry Blossom","Prunus serrulata","Rosaceae","Cherry blossom"],
+  ["Calla Lily","Zantedeschia aethiopica","Araceae","Zantedeschia aethiopica"],
+  ["Bird of Paradise","Strelitzia reginae","Strelitziaceae","Strelitzia reginae"],
+  ["King Protea","Protea cynaroides","Proteaceae","Protea cynaroides"],
+  ["Amaryllis","Hippeastrum","Amaryllidaceae","Hippeastrum"],
+  ["Hyacinth","Hyacinthus orientalis","Asparagaceae","Hyacinthus orientalis"],
+  ["Bluebell","Hyacinthoides non-scripta","Asparagaceae","Hyacinthoides non-scripta"],
+  ["Crocus","Crocus","Iridaceae","Crocus"],
+  ["Foxglove","Digitalis purpurea","Plantaginaceae","Digitalis purpurea"],
+  ["Sweet Pea","Lathyrus odoratus","Fabaceae","Sweet pea"],
+  ["Forget-me-not","Myosotis","Boraginaceae","Myosotis"],
+  ["Lantana","Lantana camara","Verbenaceae","Lantana camara"],
+  ["Passion Flower","Passiflora","Passifloraceae","Passiflora"],
+  ["Edelweiss","Leontopodium nivale","Asteraceae","Leontopodium nivale"],
+  ["Periwinkle","Catharanthus roseus","Apocynaceae","Catharanthus roseus"],
+  ["Pansy","Viola × wittrockiana","Violaceae","Pansy"],
+  ["Aster","Aster amellus","Asteraceae","Aster amellus"],
+];
+
+const grid = document.getElementById("grid");
+const q = document.getElementById("q");
+const famSel = document.getElementById("fam");
+const count = document.getElementById("count");
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+[...new Set(FLOWERS.map(f => f[2]))].sort().forEach(f => famSel.add(new Option(f, f)));
+
+const cards = FLOWERS.map(([name, sci, fam, title]) => {
+  const li = document.createElement("li");
+  li.className = "card";
+  li.dataset.search = (name + " " + sci + " " + fam).toLowerCase();
+  li.dataset.fam = fam;
+  li.innerHTML = `
+    <div class="ph"><span class="msg">Loading photo…</span></div>
+    <div class="body">
+      <h2>${esc(name)}</h2>
+      <p class="sci">${esc(sci)}</p>
+      <span class="fam">${esc(fam)}</span>
+      <p class="desc"></p>
+      <div class="credit"></div>
+    </div>`;
+  grid.appendChild(li);
+  return { title, li };
+});
+
+function filter() {
+  const term = q.value.trim().toLowerCase(), fam = famSel.value;
+  let n = 0;
+  for (const { li } of cards) {
+    const show = (!term || li.dataset.search.includes(term)) && (!fam || li.dataset.fam === fam);
+    li.hidden = !show; if (show) n++;
+  }
+  count.textContent = `${n} of ${cards.length} flowers`;
+}
+q.addEventListener("input", filter);
+famSel.addEventListener("change", filter);
+filter();
+
+// Wikipedia allows 20 extracts per query, so fetch in batches of 20.
+const API = "https://en.wikipedia.org/w/api.php";
+async function loadBatch(batch) {
+  const p = new URLSearchParams({
+    action: "query", format: "json", formatversion: "2", origin: "*", redirects: "1",
+    prop: "pageimages|extracts", piprop: "thumbnail|name", pithumbsize: "640", pilimit: "50",
+    exintro: "1", explaintext: "1", exsentences: "2", exlimit: "20",
+    titles: batch.map(c => c.title).join("|"),
+  });
+  const data = await (await fetch(`${API}?${p}`)).json();
+  const resolve = {};
+  for (const m of [...(data.query.normalized || []), ...(data.query.redirects || [])]) resolve[m.from] = m.to;
+  const pages = {};
+  for (const pg of data.query.pages) pages[pg.title] = pg;
+  for (const c of batch) {
+    let t = c.title; while (resolve[t]) t = resolve[t];
+    render(c, pages[t]);
+  }
+}
+function render({ li }, pg) {
+  const ph = li.querySelector(".ph");
+  const msg = ph.querySelector(".msg");
+  if (pg && pg.extract) li.querySelector(".desc").textContent = pg.extract;
+  if (!pg || !pg.thumbnail) { msg.textContent = "No photo found"; return; }
+  const img = new Image();
+  img.alt = li.querySelector("h2").textContent;
+  img.loading = "lazy";
+  img.src = pg.thumbnail.source;
+  img.onload = () => { img.classList.add("on"); msg.remove(); };
+  img.onerror = () => { msg.textContent = "Photo failed to load"; };
+  ph.prepend(img);
+  const art = encodeURIComponent(pg.title.replace(/ /g, "_"));
+  // en.wikipedia.org/wiki/File: works for both Commons-hosted and locally hosted files.
+  const fileLink = pg.pageimage
+    ? `<a href="https://en.wikipedia.org/wiki/File:${encodeURIComponent(pg.pageimage)}" target="_blank" rel="noopener">Photo credit &amp; licence</a> · `
+    : "";
+  li.querySelector(".credit").innerHTML = fileLink +
+    `<a href="https://en.wikipedia.org/wiki/${art}" target="_blank" rel="noopener">Wikipedia</a>`;
+}
+(async () => {
+  for (let i = 0; i < cards.length; i += 20) {
+    const batch = cards.slice(i, i + 20);
+    try { await loadBatch(batch); }
+    catch { batch.forEach(({ li }) => li.querySelector(".msg") && (li.querySelector(".msg").textContent = "Couldn't reach Wikipedia")); }
+  }
+})();
+</script>
+</body>
+</html>
