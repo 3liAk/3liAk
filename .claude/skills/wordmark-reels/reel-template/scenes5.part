@@ -1,0 +1,66 @@
+// ---------- finjan brand reel ----------
+const COFFEE='#3B2416', CREAM='#F4ECDF', BEANC='#9A5B2E', BEANL='#D9A066';
+function textEl(x,y,str,size,fam,col,ls=0){return `<text x="${x}" y="${y}" font-family="${fam}" font-size="${size}" font-weight="600" fill="${col}" text-anchor="middle" letter-spacing="${ls}">${str}</text>`;}
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mix=(a,b,p)=>{const A=hx(a),B=hx(b);return '#'+A.map((v,i)=>Math.round(lerp(v,B[i],p)).toString(16).padStart(2,'0')).join('');};
+
+const SAR=0.30, SEN=0.22, YAR=900, YEN=1215;
+const ARB=[343,613,74,98,-25], ENB1=[527.5,714,92,118,-25], ENB2=[1520.5,714,92,118,-25];
+const bA=bean(...ARB), bE1=bean(...ENB1), bE2=bean(...ENB2);
+const SPAR={word:'far',s:SAR,cx:540,y:YAR,hide:['0.1'],selBB:[266,552,420,674],parts:[{d:bA.outer,slit:bA.slit,sw:bA.sw,fill:BEANC}],t0:0.8};
+const SPEN={word:'fen',s:SEN,cx:540,y:YEN,hide:['1.0','3.0'],selBB:[413,613,1635,815],parts:[{d:bE1.outer,slit:bE1.slit,sw:bE1.sw,fill:BEANC},{d:bE2.outer,slit:bE2.slit,sw:bE2.sw,fill:BEANC}],t0:3.4};
+
+// the finished logo, drawn directly (used once the build is done) with any colours
+function wordInk(key,s,cx,y,hide,ink,op=1){const L=wordSVG(key,s,cx,y,{hide:new Set(hide)});return {L,svg:`<g opacity="${op}">${L.open.replace(`fill="${INK}"`,`fill="${ink}"`)}${L.close}</g>`};}
+function beanSVG(L,b,col,slitCol,op=1){return `<g opacity="${op}" transform="translate(${L.ox},${L.baseY}) scale(${L.s},${-L.s})"><path d="${b.outer}" fill="${col}"/><path d="${b.slit}" fill="none" stroke="${slitCol}" stroke-width="${b.sw}" stroke-linecap="round"/></g>`;}
+function finalLogo(bg,{arOp=1,restOp=1,enOp=1}={}){ // returns svg + the Arabic layout
+  // Arabic: draw ن (glyph 0) separately so it can travel to the icon
+  const A=wordInk('far',SAR,540,YAR,['0.0','0.1'],COFFEE,arOp*restOp);
+  const N=wordInk('far',SAR,540,YAR,['1.0','1.1','1.2','2.0','2.1','2.2','2.3','2.4','3.0','3.1','3.2','3.3','3.4','4.0','4.1','4.2','0.1'],COFFEE,arOp);
+  const E=wordInk('fen',SEN,540,YEN,['1.0','3.0'],COFFEE,enOp);
+  return {A,N,E,svg:A.svg+N.svg+beanSVG(N.L,bA,BEANC,bg,arOp)+E.svg+beanSVG(E.L,bE1,BEANC,bg,enOp)+beanSVG(E.L,bE2,BEANC,bg,enOp)};
+}
+
+const T_HOLD=5.9, T_CREAM=7.3, T_ICON=9.0, T_FINAL=12.0, TOTAL=15.0;
+const cur={x:820,y:1500,k:'arrow'};
+let SLITC='#fafafa';
+function render(t){
+  let out='';
+  if(t<T_HOLD){
+    out+=`<rect width="1080" height="1920" fill="#fafafa"/>`;
+    out+=editBeat(SPAR,Math.max(t,SPAR.t0-1),cur);
+    out+=editBeat(SPEN,Math.max(t,SPEN.t0-1),cur);
+    out+=cursor(cur.x,cur.y,cur.k);
+  } else if(t<T_ICON){
+    const c=easeOut(seg(t,T_CREAM,T_CREAM+.6)), bg=mix('#fafafa',CREAM,c);
+    const z=1+0.05*easeOut(seg(t,T_HOLD,T_HOLD+.6));
+    out+=`<rect width="1080" height="1920" fill="${bg}"/>`;
+    out+=`<g transform="translate(540 1060) scale(${z}) translate(-540 -1060)">${finalLogo(bg).svg}`;
+    out+=`<g opacity="${seg(t,T_CREAM+.3,T_CREAM+.9)}">${textEl(540,1330,'COFFEE · DUBAI',30,'Pop',COFFEE,10)}</g></g>`;
+  } else if(t<T_FINAL){
+    // icon reveal: everything but ن fades; ن + bean travel to centre, circle grows, colours invert
+    const r=t-T_ICON, f=easeOut(seg(r,0,.5)), mv=ease(seg(r,.35,1.25)), cg=easeOut(seg(r,.75,1.4)), inv=seg(r,.9,1.4);
+    out+=`<rect width="1080" height="1920" fill="${CREAM}"/>`;
+    const z=1.05;
+    const FL=finalLogo(CREAM,{restOp:1-f,enOp:1-f,arOp:1});
+    out+=`<g transform="translate(540 1060) scale(${z}) translate(-540 -1060)">${FL.A.svg}${FL.E.svg}${beanSVG(FL.E.L,bE1,BEANC,CREAM,1-f)}${beanSVG(FL.E.L,bE2,BEANC,CREAM,1-f)}<g opacity="${(1-f)}">${textEl(540,1330,'COFFEE · DUBAI',30,'Pop',COFFEE,10)}</g></g>`;
+    // ن in screen space: font centre of ن (incl. bean) ≈ (342, 230)
+    const NL=FL.N.L, from=NL.tf(342,230), fx=540+(from[0]-540)*z, fy=1060+(from[1]-1060)*z;
+    const tx=lerp(fx,540,mv), ty=lerp(fy,960,mv), sc=lerp(SAR*z,SAR*1.45,mv);
+    out+=`<circle cx="540" cy="960" r="${330*cg}" fill="${COFFEE}"/>`;
+    const ink=mix(COFFEE,CREAM,inv), bc=mix(BEANC,BEANL,inv), sl=mix(CREAM,COFFEE,inv);
+    const nd=WORDS.far.glyphs[0].contours[0].d;
+    out+=`<g transform="translate(${tx} ${ty}) scale(${sc} ${-sc}) translate(-342 -230)"><path d="${nd}" fill="${ink}"/><path d="${bA.outer}" fill="${bc}"/><path d="${bA.slit}" fill="none" stroke="${sl}" stroke-width="${bA.sw}" stroke-linecap="round"/></g>`;
+  } else {
+    // sign-off: icon above, full logo below, everything still
+    const a=easeOut(seg(t,T_FINAL,T_FINAL+.5));
+    out+=`<rect width="1080" height="1920" fill="${CREAM}"/>`;
+    const sc=lerp(SAR*1.45,SAR*0.75,a), cy=lerp(960,600,a), cr=lerp(330,170,a);
+    const nd=WORDS.far.glyphs[0].contours[0].d;
+    out+=`<circle cx="540" cy="${cy}" r="${cr}" fill="${COFFEE}"/><g transform="translate(540 ${cy}) scale(${sc} ${-sc}) translate(-342 -230)"><path d="${nd}" fill="${CREAM}"/><path d="${bA.outer}" fill="${BEANL}"/><path d="${bA.slit}" fill="none" stroke="${COFFEE}" stroke-width="${bA.sw}" stroke-linecap="round"/></g>`;
+    out+=`<g opacity="${seg(t,T_FINAL+.25,T_FINAL+.75)}" transform="translate(540 1150) scale(.62) translate(-540 -1060)">${finalLogo(CREAM).svg}${textEl(540,1330,'COFFEE · DUBAI',30,'Pop',COFFEE,10)}</g>`;
+  }
+  document.getElementById('c').innerHTML=out;
+}
+window.render=render; window.TOTAL=TOTAL;
+render(0);
