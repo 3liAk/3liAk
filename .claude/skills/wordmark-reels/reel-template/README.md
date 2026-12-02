@@ -12,3 +12,8 @@ Run from this folder:
 
 To make a new reel, edit `words` in build_data.py, then `SPECS` (what to hide, what to draw, timing) and `finale()` in reel.html.
 Frames must render in order, because the cursor carries state from frame to frame.
+
+## Reel 2: separate ideas (`reel2.html`, `build_data2.py`, `sfx2.py`) → `../videos/smart-logos-01.mp4`
+Four separate words, not translations: wifi (arcs over the i-dot), ثلج (the three dots of ث become snowflakes), unlock (o becomes a padlock that opens), and the finale نقطة, where the dots are clicked in one by one.
+Render it with `REEL=reel2.html node frames.js full2 30`, then use `sfx2.wav` in the ffmpeg step.
+This mix of English and Arabic in one reel is the format the user wants. Each idea stands alone.

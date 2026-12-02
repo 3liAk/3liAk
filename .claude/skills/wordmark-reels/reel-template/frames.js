@@ -2,7 +2,7 @@
 const {chromium}=require('playwright');const path=require('path');const fs=require('fs');
 (async()=>{const [out,fps='30',only]=process.argv.slice(2);fs.mkdirSync(out,{recursive:true});const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
 const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
-await p.goto('file://'+path.resolve('reel.html'));await p.waitForTimeout(300);
+await p.goto('file://'+path.resolve(process.env.REEL||'reel.html'));await p.waitForTimeout(300);
 const total=await p.evaluate(()=>TOTAL);const n=Math.round(total*fps);
 const times=only?only.split(',').map(Number):null;
 for(let i=0;i<n;i++){const t=i/fps;await p.evaluate(t=>render(t),t);

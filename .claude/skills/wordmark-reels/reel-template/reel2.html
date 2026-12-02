@@ -1,0 +1,197 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<script src="data.js"></script>
+<style>
+html,body{margin:0;background:#fafafa}
+#c{width:1080px;height:1920px;display:block}
+</style></head>
+<body>
+<svg id="c" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920"></svg>
+<svg id="m" width="0" height="0" style="position:absolute"></svg>
+<script>
+const W=1080,H=1920, BLUE='#1E88FF', INK='#111', FIRE='#FF5A1F', BEAN='#6B4226';
+document.head.insertAdjacentHTML('beforeend',`<style>
+@font-face{font-family:Pop;src:url(data:font/woff2;base64,${FONTS.pop}) format('woff2');font-weight:700}
+@font-face{font-family:Cai;src:url(data:font/woff2;base64,${FONTS.cai}) format('woff2');font-weight:700}</style>`);
+
+// ---------- helpers ----------
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const easeOut=x=>1-Math.pow(1-x,3);
+const lerp=(a,b,p)=>a+(b-a)*p;
+const meas=document.getElementById('m');
+function pathInfo(d){ // length + sample points (in path coords)
+  const p=document.createElementNS('http://www.w3.org/2000/svg','path'); p.setAttribute('d',d); meas.appendChild(p);
+  const L=p.getTotalLength(); const pts=[]; for(let i=0;i<=60;i++){const q=p.getPointAtLength(L*i/60); pts.push([q.x,q.y]);}
+  meas.removeChild(p); return {L,pts};
+}
+function ptAt(info,f){const i=Math.min(59,Math.floor(f*60)),r=f*60-i,a=info.pts[i],b=info.pts[i+1];return [lerp(a[0],b[0],r),lerp(a[1],b[1],r)];}
+
+// objects, in font units (y up), absolute word coords
+function flame(cx,by,w,h){
+  const P=(x,y)=>`${(cx+x*w).toFixed(1)} ${(by+y*h).toFixed(1)}`;
+  return {outer:`M${P(0,0)} C${P(-.52,0)} ${P(-.56,.38)} ${P(-.32,.62)} C${P(-.2,.74)} ${P(-.2,.86)} ${P(-.05,1)} C${P(-.02,.86)} ${P(.1,.8)} ${P(.18,.7)} C${P(.23,.8)} ${P(.27,.84)} ${P(.32,.9)} C${P(.58,.6)} ${P(.52,0)} ${P(0,0)} Z`,
+          inner:`M${P(0,.07)} C${P(-.2,.07)} ${P(-.23,.3)} ${P(-.09,.45)} C${P(-.04,.5)} ${P(-.01,.55)} ${P(.02,.63)} C${P(.08,.5)} ${P(.22,.42)} ${P(.2,.25)} C${P(.19,.13)} ${P(.1,.07)} ${P(0,.07)} Z`};
+}
+function bean(cx,cy,rx,ry,rot){
+  const r=rot*Math.PI/180, c=Math.cos(r), s=Math.sin(r);
+  const T=(x,y)=>`${(cx+x*c-y*s).toFixed(1)} ${(cy+x*s+y*c).toFixed(1)}`;
+  const k=0.5523;
+  const outer=`M${T(0,ry)} C${T(rx*k,ry)} ${T(rx,ry*k)} ${T(rx,0)} C${T(rx,-ry*k)} ${T(rx*k,-ry)} ${T(0,-ry)} C${T(-rx*k,-ry)} ${T(-rx,-ry*k)} ${T(-rx,0)} C${T(-rx,ry*k)} ${T(-rx*k,ry)} ${T(0,ry)} Z`;
+  const slit=`M${T(0,ry*.78)} C${T(-rx*.55,ry*.25)} ${T(rx*.55,-ry*.25)} ${T(0,-ry*.78)}`;
+  return {outer,slit,sw:Math.max(rx,ry)*0.16};
+}
+
+// ---------- word layout ----------
+function wordBox(key){ // ink bbox in font units
+  let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(const g of WORDS[key].glyphs) for(const c of g.contours){ if(!c.bbox) continue; x0=Math.min(x0,g.x+c.bbox[0]);x1=Math.max(x1,g.x+c.bbox[2]);y0=Math.min(y0,c.bbox[1]);y1=Math.max(y1,c.bbox[3]); }
+  return {x0,x1,y0,y1};
+}
+// draw word: opts.hide = set of "gi.ci", opts.dx = per-glyph x shift fn, opts.sx = per-glyph scaleX
+function wordSVG(key,s,cx,baseY,opts={}){
+  const w=WORDS[key], hide=opts.hide||new Set();
+  const bx=opts.box||wordBox(key); const width=(bx.x1-bx.x0)+(opts.extra||0);
+  const ox=cx-width*s/2 - bx.x0*s;
+  let g=`<g transform="translate(${ox.toFixed(2)},${baseY}) scale(${s},${-s})" fill="${INK}">`;
+  w.glyphs.forEach((gl,i)=>{
+    const ds=gl.contours.map((c,j)=>hide.has(i+'.'+j)?'':c.d).join(' ');
+    const dx=opts.dx?opts.dx(i):0, sx=opts.sx?opts.sx(i):1, pivot=opts.pivot?opts.pivot(i):0;
+    if(ds.trim()) g+=`<path transform="translate(${gl.x+dx+pivot},0) scale(${sx},1) translate(${-pivot},0)" d="${ds}"/>`;
+  });
+  return {open:g, close:'</g>', ox, s, baseY, tf:(x,y)=>[ox+x*s, baseY-y*s]};
+}
+
+// ---------- UI pieces (screen px) ----------
+function cursor(x,y,kind='arrow'){
+  if(kind==='pen') return `<g transform="translate(${x},${y})"><path d="M0 0 L10 26 L4 30 L-4 30 L-10 26 Z" fill="#111" stroke="#fff" stroke-width="2.5" transform="rotate(-35)"/><circle cx="0" cy="0" r="3" fill="#fff" transform="rotate(-35)"/></g>`;
+  return `<path transform="translate(${x},${y})" d="M0 0 L0 38 L10 29 L17 45 L24 42 L17 26 L30 26 Z" fill="#111" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>`;
+}
+function selBox(x0,y0,x1,y1,a=1){
+  const h=(x,y)=>`<rect x="${x-6}" y="${y-6}" width="12" height="12" fill="#fff" stroke="${BLUE}" stroke-width="2"/>`;
+  return `<g opacity="${a}"><rect x="${x0}" y="${y0}" width="${x1-x0}" height="${y1-y0}" fill="none" stroke="${BLUE}" stroke-width="2.5"/>${h(x0,y0)}${h(x1,y0)}${h(x0,y1)}${h(x1,y1)}</g>`;
+}
+function bboxPx(L,b,pad=14){const [a,c]=[L.tf(b[0],b[3]),L.tf(b[2],b[1])];return [a[0]-pad,a[1]-pad,c[0]+pad,c[1]+pad];}
+
+function textEl(x,y,str,size,fam,col='#8a8a8a',w=600,anchor='middle'){return `<text x="${x}" y="${y}" font-family="${fam}" font-size="${size}" font-weight="700" fill="${col}" text-anchor="${anchor}">${str}</text>`;}
+// ---------- reel 2: four separate ideas ----------
+const ICE='#22AEE3';
+const BASE_Y=1010;
+function scaleFor(key,maxW=840,maxS=.5){const b=wordBox(key);return Math.min(maxS,maxW/(b.x1-b.x0));}
+
+// shapes (font units, y up, absolute word coords)
+function arcBand(cx,cy,r,th,a0=42,a1=138){ // annular sector, angles in degrees (0 = right, 90 = up)
+  const P=(rr,a)=>`${(cx+rr*Math.cos(a*Math.PI/180)).toFixed(1)} ${(cy+rr*Math.sin(a*Math.PI/180)).toFixed(1)}`;
+  const ro=r+th/2, ri=r-th/2;
+  return `M${P(ro,a1)} A${ro} ${ro} 0 0 0 ${P(ro,a0)} A${th/2} ${th/2} 0 0 0 ${P(ri,a0)} A${ri} ${ri} 0 0 1 ${P(ri,a1)} A${th/2} ${th/2} 0 0 0 ${P(ro,a1)} Z`;
+}
+// note: y is up in font units, so "A ... sweep" flags are mirrored on screen; shape is symmetric so it doesn't matter
+function flake(cx,cy,r){
+  let d='';
+  for(let k=0;k<3;k++){const a=k*Math.PI/3, c=Math.cos(a), s=Math.sin(a);
+    d+=`M${(cx-r*c).toFixed(1)} ${(cy-r*s).toFixed(1)} L${(cx+r*c).toFixed(1)} ${(cy+r*s).toFixed(1)} `;
+    for(const sg of [1,-1]){ // small V branches near both ends
+      const bx=cx+sg*r*.55*c, by=cy+sg*r*.55*s, b=r*.32;
+      for(const t of [1,-1]){const aa=a+(sg>0?0:Math.PI)+t*Math.PI/4; d+=`M${bx.toFixed(1)} ${by.toFixed(1)} L${(bx+b*Math.cos(aa)).toFixed(1)} ${(by+b*Math.sin(aa)).toFixed(1)} `;}
+    }}
+  return d;
+}
+// wifi: last i dot (keep it), arcs above. dot centre (1720.5, 714)
+const WX=1720.5, WY=714;
+// unlock: o at x 1680; ring 1704..2292, hole 1904..2093 x 163..398
+const SHACKLE='M1808 470 V760 A190 190 0 0 0 2188 760 V470';
+const KEYHOLE='M1998 345 m-48 0 a48 48 0 1 0 96 0 a48 48 0 1 0 -96 0 Z M1972 330 L2024 330 L2040 190 L1956 190 Z';
+
+const SA=0, SB=5.5, SC=11, SD=16.5, END=22.5, TOTAL=25.5;
+const SPECS=[
+  {word:'wifi',  s:scaleFor('wifi'),  t0:SA+0.9, hide:[], selBB:[1606,613,1835,815],
+   parts:[{d:arcBand(WX,WY,215,78),fill:INK},{d:arcBand(WX,WY,345,78),fill:INK}]},
+  {word:'thalj', s:scaleFor('thalj',760,.48), t0:SB+0.9, hide:['2.2','2.3','2.4'], selBB:[1116,596,1459,861],
+   parts:[{d:flake(1180,650,64),stroke:ICE,sw:21},{d:flake(1395,650,64),stroke:ICE,sw:21},{d:flake(1287.5,830,64),stroke:ICE,sw:21}]},
+  {word:'unlock',s:scaleFor('unlock',900,.5), t0:SC+0.9, hide:[], selBB:[1704,-7,2292,568],
+   parts:[{d:SHACKLE,stroke:INK,sw:92,cap:'butt',dy:r=>230*easeOut(seg(r,2.75,3.0))},{d:KEYHOLE,fill:INK,under:true}]},
+];
+
+function editBeat2(spec,t,cur){
+  const r=t-spec.t0, hasDel=spec.hide.length>0;
+  const L=wordSVG(spec.word,spec.s,540,BASE_Y,{hide: (hasDel&&r>=.75)? new Set(spec.hide):new Set()});
+  let out=L.open+L.close;
+  const sb=bboxPx(L,spec.selBB);
+  if(r>=.45 && r<(hasDel?.8:.95)) out+=selBox(...sb, hasDel&&r>=.75?1-(r-.75)/.05:1);
+  const pd=ease(seg(r,.85,2.05)), fillA=seg(r,2.05,2.4);
+  let objs='',lines='',anchors='';
+  if(r>=.85){
+    spec.parts.forEach((p,i)=>{
+      if(!p.info) p.info=pathInfo(p.d);
+      const local=clamp(pd*spec.parts.length-i), dy=p.dy?p.dy(r):0;
+      if(local>0 && fillA<1){
+        lines+=`<path d="${p.d}" fill="none" stroke="${BLUE}" stroke-width="3" vector-effect="non-scaling-stroke" stroke-dasharray="${p.info.L}" stroke-dashoffset="${p.info.L*(1-local)}" opacity="${1-fillA}"/>`;
+        for(let k=0;k<6;k++){const f=k/6; if(f<=local){const q=ptAt(p.info,f), sp=L.tf(q[0],q[1]); anchors+=`<rect x="${sp[0]-5}" y="${sp[1]-5}" width="10" height="10" fill="#fff" stroke="${BLUE}" stroke-width="2" opacity="${1-fillA}"/>`;}}
+      }
+      if(fillA>0){
+        const g=p.stroke? `<path d="${p.d}" fill="none" stroke="${p.stroke}" stroke-width="${p.sw}" stroke-linecap="${p.cap||'round'}" stroke-linejoin="round"/>` : `<path d="${p.d}" fill="${p.fill}"/>`;
+        objs+=`<g opacity="${fillA}" transform="translate(0,${dy})">${g}</g>`;
+      }
+    });
+  }
+  out+=`<g transform="translate(${L.ox},${L.baseY}) scale(${L.s},${-L.s})">${objs}${lines}</g>`+anchors;
+  const target=[(sb[0]+sb[2])/2+20,(sb[1]+sb[3])/2+10];
+  if(r>=0 && !spec.from) spec.from={x:cur.x,y:cur.y};
+  if(r>=0 && r<.85){ const p=ease(seg(r,0,.45)); cur.x=lerp(spec.from.x,target[0],p); cur.y=lerp(spec.from.y,target[1],p); cur.k='arrow'; }
+  else if(r>=.85 && fillA<1){ const n=spec.parts.length, idx=Math.min(n-1,Math.floor(pd*n*0.9999)), p=spec.parts[idx]; const q=ptAt(p.info,clamp(pd*n-idx)); const sp=L.tf(q[0],q[1]); cur.x=sp[0];cur.y=sp[1];cur.k='pen'; }
+  else if(r>=2.4){ cur.k='arrow'; if(!spec.rest) spec.rest={x:cur.x,y:cur.y}; const p=ease(seg(r,2.4,2.8)); cur.x=lerp(spec.rest.x,sb[2]+40,p); cur.y=lerp(spec.rest.y,sb[3]+60,p); }
+  return out;
+}
+
+// finale: نقطة, dots clicked in one by one (reading order: ن, ق, ق, ة, ة)
+const sD=scaleFor('nuqta',800,.42);
+const DOTS=[['3.2',2128],['2.4',1454],['2.5',1454],['0.2',0],['0.3',0]]; // contour id, glyph x
+function finale2(t,cur){
+  const r=t-SD, w=WORDS.nuqta;
+  const T0=1.3, GAP=.55;
+  const L=wordSVG('nuqta',sD,540,BASE_Y,{hide:new Set(DOTS.map(d=>d[0]))});
+  let out=L.open+L.close, dots='';
+  if(!finale2.f) finale2.f={x:cur.x,y:cur.y};
+  DOTS.forEach(([id,gx],k)=>{
+    const [gi,ci]=id.split('.').map(Number), c=w.glyphs[gi].contours[ci], tk=T0+k*GAP;
+    const bb=c.bbox, cxp=L.tf(gx+(bb[0]+bb[2])/2,(bb[1]+bb[3])/2);
+    // cursor travels to the dot spot just before its click
+    if(r>=tk-GAP && r<tk){ const from=k===0?finale2.f:finale2['p'+(k-1)]; const p=ease(seg(r,tk-GAP,tk-.12)); cur.x=lerp(from.x,cxp[0]+8,p); cur.y=lerp(from.y,cxp[1]+18,p); cur.k='arrow'; }
+    if(r>=tk && !finale2['p'+k]) finale2['p'+k]={x:cur.x,y:cur.y};
+    if(r>=tk){ const p=seg(r,tk,tk+.28); const drop=(1-easeOut(p))*220; const sq=p<1? 1+0.25*Math.sin(p*Math.PI):1;
+      dots+=`<g transform="translate(${gx},${drop})"><path d="${c.d}" transform="translate(${(bb[0]+bb[2])/2},${bb[1]}) scale(${1/sq},${sq}) translate(${-(bb[0]+bb[2])/2},${-bb[1]})"/></g>`; }
+  });
+  out+=`<g transform="translate(${L.ox},${L.baseY}) scale(${L.s},${-L.s})" fill="${INK}">${dots}</g>`;
+  // small question before the dots, answer after
+  const q=1-seg(r,1.0,1.3), a=seg(r,T0+4*GAP+.5,T0+4*GAP+.9);
+  out+=`<g opacity="${q*seg(r,0,.3)}">${textEl(540,640,'بدون نقاط؟',54,'Cai','#9a9a9a')}${textEl(540,712,'Arabic without dots?',40,'Pop','#9a9a9a')}</g>`;
+  out+=`<g opacity="${a}">${textEl(540,1260,'“dot”',46,'Pop','#9a9a9a')}</g>`;
+  if(r>T0+4*GAP+.4){ if(!finale2.rest) finale2.rest={x:cur.x,y:cur.y}; const p=ease(seg(r,T0+4*GAP+.4,T0+4*GAP+.9)); cur.x=lerp(finale2.rest.x,820,p); cur.y=lerp(finale2.rest.y,1380,p); }
+  return out;
+}
+
+function endCard2(t){
+  const a=seg(t,END,END+.25);
+  return `<g opacity="${a}"><rect width="1080" height="1920" fill="#f1f1f1"/>
+  ${textEl(540,880,'Smart logos',80,'Pop','#111')}
+  ${textEl(540,1000,'شعارات ذكية',88,'Cai','#111')}
+  ${textEl(540,1120,'English · عربي',44,'Pop','#8a8a8a')}
+  ${textEl(540,1300,'@yourhandle',40,'Pop','#9a9a9a')}</g>`;
+}
+
+const cur={x:780,y:1500,k:'arrow'};
+function render(t){
+  let out=`<rect width="1080" height="1920" fill="#fafafa"/>`;
+  if(t<SB){ out+=editBeat2(SPECS[0],t,cur);
+    out+=`<g opacity="${1-seg(t,2.2,2.7)}">${textEl(540,400,'Logos that say what they mean',44,'Pop','#9a9a9a')}${textEl(540,475,'شعارات تقول معناها',52,'Cai','#9a9a9a')}</g>`; }
+  else if(t<SC) out+=editBeat2(SPECS[1],t,cur);
+  else if(t<SD) out+=editBeat2(SPECS[2],t,cur);
+  else if(t<END) out+=finale2(t,cur);
+  if(t<END) out+=cursor(cur.x,cur.y,cur.k);
+  out+=endCard2(t);
+  document.getElementById('c').innerHTML=out;
+}
+window.render=render; window.TOTAL=TOTAL;
+render(0);
+</script></body></html>
