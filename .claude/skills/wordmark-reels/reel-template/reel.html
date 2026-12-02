@@ -1,0 +1,188 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<script src="data.js"></script>
+<style>
+html,body{margin:0;background:#fafafa}
+#c{width:1080px;height:1920px;display:block}
+</style></head>
+<body>
+<svg id="c" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920"></svg>
+<svg id="m" width="0" height="0" style="position:absolute"></svg>
+<script>
+const W=1080,H=1920, BLUE='#1E88FF', INK='#111', FIRE='#FF5A1F', BEAN='#6B4226';
+document.head.insertAdjacentHTML('beforeend',`<style>
+@font-face{font-family:Pop;src:url(data:font/woff2;base64,${FONTS.pop}) format('woff2');font-weight:700}
+@font-face{font-family:Cai;src:url(data:font/woff2;base64,${FONTS.cai}) format('woff2');font-weight:700}</style>`);
+
+// ---------- helpers ----------
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const easeOut=x=>1-Math.pow(1-x,3);
+const lerp=(a,b,p)=>a+(b-a)*p;
+const meas=document.getElementById('m');
+function pathInfo(d){ // length + sample points (in path coords)
+  const p=document.createElementNS('http://www.w3.org/2000/svg','path'); p.setAttribute('d',d); meas.appendChild(p);
+  const L=p.getTotalLength(); const pts=[]; for(let i=0;i<=60;i++){const q=p.getPointAtLength(L*i/60); pts.push([q.x,q.y]);}
+  meas.removeChild(p); return {L,pts};
+}
+function ptAt(info,f){const i=Math.min(59,Math.floor(f*60)),r=f*60-i,a=info.pts[i],b=info.pts[i+1];return [lerp(a[0],b[0],r),lerp(a[1],b[1],r)];}
+
+// objects, in font units (y up), absolute word coords
+function flame(cx,by,w,h){
+  const P=(x,y)=>`${(cx+x*w).toFixed(1)} ${(by+y*h).toFixed(1)}`;
+  return {outer:`M${P(0,0)} C${P(-.52,0)} ${P(-.56,.38)} ${P(-.32,.62)} C${P(-.2,.74)} ${P(-.2,.86)} ${P(-.05,1)} C${P(-.02,.86)} ${P(.1,.8)} ${P(.18,.7)} C${P(.23,.8)} ${P(.27,.84)} ${P(.32,.9)} C${P(.58,.6)} ${P(.52,0)} ${P(0,0)} Z`,
+          inner:`M${P(0,.07)} C${P(-.2,.07)} ${P(-.23,.3)} ${P(-.09,.45)} C${P(-.04,.5)} ${P(-.01,.55)} ${P(.02,.63)} C${P(.08,.5)} ${P(.22,.42)} ${P(.2,.25)} C${P(.19,.13)} ${P(.1,.07)} ${P(0,.07)} Z`};
+}
+function bean(cx,cy,rx,ry,rot){
+  const r=rot*Math.PI/180, c=Math.cos(r), s=Math.sin(r);
+  const T=(x,y)=>`${(cx+x*c-y*s).toFixed(1)} ${(cy+x*s+y*c).toFixed(1)}`;
+  const k=0.5523;
+  const outer=`M${T(0,ry)} C${T(rx*k,ry)} ${T(rx,ry*k)} ${T(rx,0)} C${T(rx,-ry*k)} ${T(rx*k,-ry)} ${T(0,-ry)} C${T(-rx*k,-ry)} ${T(-rx,-ry*k)} ${T(-rx,0)} C${T(-rx,ry*k)} ${T(-rx*k,ry)} ${T(0,ry)} Z`;
+  const slit=`M${T(0,ry*.78)} C${T(-rx*.55,ry*.25)} ${T(rx*.55,-ry*.25)} ${T(0,-ry*.78)}`;
+  return {outer,slit,sw:Math.max(rx,ry)*0.16};
+}
+
+// ---------- word layout ----------
+function wordBox(key){ // ink bbox in font units
+  let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(const g of WORDS[key].glyphs) for(const c of g.contours){ if(!c.bbox) continue; x0=Math.min(x0,g.x+c.bbox[0]);x1=Math.max(x1,g.x+c.bbox[2]);y0=Math.min(y0,c.bbox[1]);y1=Math.max(y1,c.bbox[3]); }
+  return {x0,x1,y0,y1};
+}
+// draw word: opts.hide = set of "gi.ci", opts.dx = per-glyph x shift fn, opts.sx = per-glyph scaleX
+function wordSVG(key,s,cx,baseY,opts={}){
+  const w=WORDS[key], hide=opts.hide||new Set();
+  const bx=opts.box||wordBox(key); const width=(bx.x1-bx.x0)+(opts.extra||0);
+  const ox=cx-width*s/2 - bx.x0*s;
+  let g=`<g transform="translate(${ox.toFixed(2)},${baseY}) scale(${s},${-s})" fill="${INK}">`;
+  w.glyphs.forEach((gl,i)=>{
+    const ds=gl.contours.map((c,j)=>hide.has(i+'.'+j)?'':c.d).join(' ');
+    const dx=opts.dx?opts.dx(i):0, sx=opts.sx?opts.sx(i):1, pivot=opts.pivot?opts.pivot(i):0;
+    if(ds.trim()) g+=`<path transform="translate(${gl.x+dx+pivot},0) scale(${sx},1) translate(${-pivot},0)" d="${ds}"/>`;
+  });
+  return {open:g, close:'</g>', ox, s, baseY, tf:(x,y)=>[ox+x*s, baseY-y*s]};
+}
+
+// ---------- UI pieces (screen px) ----------
+function cursor(x,y,kind='arrow'){
+  if(kind==='pen') return `<g transform="translate(${x},${y})"><path d="M0 0 L10 26 L4 30 L-4 30 L-10 26 Z" fill="#111" stroke="#fff" stroke-width="2.5" transform="rotate(-35)"/><circle cx="0" cy="0" r="3" fill="#fff" transform="rotate(-35)"/></g>`;
+  return `<path transform="translate(${x},${y})" d="M0 0 L0 38 L10 29 L17 45 L24 42 L17 26 L30 26 Z" fill="#111" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>`;
+}
+function selBox(x0,y0,x1,y1,a=1){
+  const h=(x,y)=>`<rect x="${x-6}" y="${y-6}" width="12" height="12" fill="#fff" stroke="${BLUE}" stroke-width="2"/>`;
+  return `<g opacity="${a}"><rect x="${x0}" y="${y0}" width="${x1-x0}" height="${y1-y0}" fill="none" stroke="${BLUE}" stroke-width="2.5"/>${h(x0,y0)}${h(x1,y0)}${h(x0,y1)}${h(x1,y1)}</g>`;
+}
+function bboxPx(L,b,pad=14){const [a,c]=[L.tf(b[0],b[3]),L.tf(b[2],b[1])];return [a[0]-pad,a[1]-pad,c[0]+pad,c[1]+pad];}
+
+// ---------- the "edit" beat used in scenes 1–2 ----------
+// spec: {word, s, cx, y, hide:[...], selBB:[x0,y0,x1,y1] font units, parts:[{d, fill, slit?}], t0}
+// timeline relative to t0: 0 move cursor, .5 select, .7 delete, .8–2.1 pen draw, 2.1–2.5 fill
+const beats=[];
+function editBeat(spec,t,cur){
+  const r=t-spec.t0, L=wordSVG(spec.word,spec.s,spec.cx,spec.y,{hide: r>=.75? new Set(spec.hide):new Set()});
+  let out=L.open+L.close;
+  const sb=bboxPx(L,spec.selBB);
+  if(r>=.45 && r<.8) out+=selBox(...sb, r<.75?1:1-(r-.75)/.05);
+  // outline drawing
+  const pd=ease(seg(r,.85,2.05)), fillA=seg(r,2.05,2.4);
+  let objs='',lines='',anchors='';
+  if(r>=.85){
+    spec.parts.forEach((p,i)=>{
+      if(!p.info) p.info=pathInfo(p.d);
+      const local=clamp(pd*spec.parts.length-i);
+      if(local>0 && fillA<1){
+        lines+=`<path d="${p.d}" fill="none" stroke="${BLUE}" stroke-width="3" vector-effect="non-scaling-stroke" stroke-dasharray="${p.info.L}" stroke-dashoffset="${p.info.L*(1-local)}" opacity="${1-fillA}"/>`;
+        for(let k=0;k<6;k++){const f=k/6; if(f<=local){const q=ptAt(p.info,f), sp=L.tf(q[0],q[1]); anchors+=`<rect x="${sp[0]-5}" y="${sp[1]-5}" width="10" height="10" fill="#fff" stroke="${BLUE}" stroke-width="2" opacity="${1-fillA}"/>`;}}
+      }
+      if(fillA>0){
+        objs+=`<path d="${p.d}" fill="${p.fill}" opacity="${fillA}"/>`;
+        if(p.inner) objs+=`<path d="${p.inner}" fill="#fafafa" opacity="${fillA}"/>`;
+        if(p.slit) objs+=`<path d="${p.slit}" fill="none" stroke="#fafafa" stroke-width="${p.sw}" stroke-linecap="round" opacity="${fillA}"/>`;
+      }
+    });
+  }
+  out+=`<g transform="translate(${L.ox},${L.baseY}) scale(${L.s},${-L.s})">${objs}${lines}</g>`+anchors;
+  // cursor position
+  const target=[(sb[0]+sb[2])/2+20,(sb[1]+sb[3])/2+10];
+  if(r>=0 && !spec.from) spec.from={x:cur.x,y:cur.y};
+  if(r>=0 && r<.85){ const p=ease(seg(r,0,.45)); cur.x=lerp(spec.from.x,target[0],p); cur.y=lerp(spec.from.y,target[1],p); cur.k='arrow'; cur.on=true; }
+  else if(r>=.85 && fillA<1){ const p=spec.parts[Math.min(spec.parts.length-1,Math.floor(pd*spec.parts.length*0.999))]; if(!p.info)p.info=pathInfo(p.d); const local=clamp(pd*spec.parts.length-spec.parts.indexOf(p)); const q=ptAt(p.info,local); const sp=L.tf(q[0],q[1]); cur.x=sp[0];cur.y=sp[1];cur.k='pen';cur.on=true; }
+  else if(r>=2.4 && r<2.6){ cur.k='arrow'; }
+  return out;
+}
+
+// ---------- scenes ----------
+const S1=0, S2=7.5, S3=15, END=22.5, TOTAL=25.5;
+function pairScale(a,b,maxW=820,maxS=.42){const wa=wordBox(a),wb=wordBox(b);return Math.min(maxS,maxW/Math.max(wa.x1-wa.x0,wb.x1-wb.x0));}
+const s1=pairScale('fire','nar'), s2=pairScale('coffee','qahwa',840,.3);
+const YE=860, YA=1260;
+const fireF=flame(527.5,600,250,400), narF=flame(875,590,190,300);
+const cofB=bean(925,280,262,318,-22), qb1=bean(223,660,72,98,-25), qb2=bean(420,660,72,98,-25);
+const SPECS=[
+  {word:'fire',s:s1,cx:540,y:YE,hide:['1.0'],selBB:[413,613,642,815],parts:[{d:fireF.outer,inner:fireF.inner,fill:FIRE}],t0:S1+0.9},
+  {word:'nar', s:s1,cx:540,y:YA,hide:['2.2'],selBB:[798,596,952,718],parts:[{d:narF.outer,inner:narF.inner,fill:FIRE}],t0:S1+3.6},
+  {word:'coffee',s:s2,cx:540,y:YE,hide:['1.0','1.1'],selBB:[631,-7,1219,568],parts:[{d:cofB.outer,slit:cofB.slit,sw:cofB.sw,fill:BEAN}],t0:S2+0.9},
+  {word:'qahwa',s:s2,cx:540,y:YA,hide:['0.2','0.3'],selBB:[150,596,493,718],parts:[{d:qb1.outer,slit:qb1.slit,sw:qb1.sw,fill:BEAN},{d:qb2.outer,slit:qb2.slit,sw:qb2.sw,fill:BEAN}],t0:S2+3.6},
+];
+
+function textEl(x,y,str,size,fam,col='#8a8a8a',w=600,anchor='middle'){return `<text x="${x}" y="${y}" font-family="${fam}" font-size="${size}" font-weight="700" fill="${col}" text-anchor="${anchor}">${str}</text>`;}
+
+// finale: long / طويل
+const s3=.3;
+function finale(t,cur){
+  const r=t-S3; let out='';
+  // English: the o stretches awkwardly, then snaps back
+  const grow = r<1.4?0 : r<2.7? ease(seg(r,1.4,2.7)) : 1-easeOut(seg(r,2.7,3.0));
+  const wob = r>2.7&&r<3.3? Math.sin((r-2.7)*30)*Math.exp(-(r-2.7)*8)*0.06:0;
+  const oW=588, sxO=1+1.6*grow+wob, extraE=oW*(sxO-1);
+  const LE=wordSVG('long',s3,540,YE,{extra:extraE, sx:i=>i===1?sxO:1, pivot:i=>i===1?24:0, dx:i=>i>=2?extraE:0});
+  out+=LE.open+LE.close;
+  const oBB=[308+24,-7,308+612,568];
+  if(r>=.7&&r<1.4){const sb=bboxPx(LE,oBB); out+=selBox(...sb);}
+  // English cursor
+  if(!finale.f1) finale.f1={x:cur.x,y:cur.y};
+  if(r<1.4){const sb=bboxPx(LE,oBB); const p=ease(seg(r,0,.6)); cur.x=lerp(finale.f1.x,sb[2],p); cur.y=lerp(finale.f1.y,(sb[1]+sb[3])/2,p); cur.k='arrow';}
+  else if(r<2.7){const sb=bboxPx(LE,[oBB[0],oBB[1],oBB[0]+oW*sxO,oBB[3]]); cur.x=sb[2]; cur.y=(sb[1]+sb[3])/2;}
+  // Arabic: the kashida stretches
+  const tw=WORDS.tawil, base=wordBox('tawil'); // glyphs visual: ل ي و ـ ط  (indexes 0..4)
+  const maxL=(940/s3)-(base.x1-base.x0-250);
+  const st = r<3.9?0: ease(seg(r,3.9,6.0));
+  const L = -250 + (maxL)*st; // added length vs. word without tatweel... starts at 0-width tatweel
+  const tatW = 250+L; // current tatweel bar width
+  const LA=wordSVG('tawil',s3,540,YA,{extra:L, hide: tatW<=1? new Set(['3.0','3.1','3.2']):new Set(),
+      sx:i=>i===3?Math.max(tatW,0.001)/250:1, dx:i=>i===4?L:0});
+  out+=LA.open+LA.close;
+  // select & drag the ط
+  const tB=[2030+L,0,2030+L+736,703];
+  if(r>=3.4&&r<3.9){out+=selBox(...bboxPx(LA,[2030-250,0,2030-250+736,703]));}
+  if(r>=3.0&&!finale.f2) finale.f2={x:cur.x,y:cur.y};
+  if(r>=3.0&&r<3.9){const sb=bboxPx(LA,[2030-250,0,2030-250+736,703]); const p=ease(seg(r,3.0,3.4)); cur.x=lerp(finale.f2.x,sb[2]-30,p); cur.y=lerp(finale.f2.y,(sb[1]+sb[3])/2,p);}
+  else if(r>=3.9&&r<6.2){const sb=bboxPx(LA,tB); cur.x=sb[2]-30; cur.y=(sb[1]+sb[3])/2;}
+  return out;
+}
+
+function endCard(t){
+  const a=seg(t,END,END+.25);
+  return `<g opacity="${a}"><rect width="1080" height="1920" fill="#f1f1f1"/>
+  ${textEl(540,840,'One idea.',76,'Pop','#111')}
+  ${textEl(540,950,'فكرة واحدة.',84,'Cai','#111')}
+  ${textEl(540,1080,'Two languages.',76,'Pop','#111')}
+  ${textEl(540,1190,'بلغتين.',84,'Cai','#111')}
+  ${textEl(540,1360,'@yourhandle',40,'Pop','#9a9a9a')}</g>`;
+}
+
+const cur={x:760,y:1500,k:'arrow',on:true};
+function render(t){
+  let out=`<rect width="1080" height="1920" fill="#fafafa"/>`;
+  if(t<S2){ out+=editBeat(SPECS[0],Math.max(t,SPECS[0].t0-1),cur); out+=editBeat(SPECS[1],Math.max(t,SPECS[1].t0-1),cur);
+    if(t<3) out+=`<g opacity="${1-seg(t,2.5,3)}">${textEl(540,330,'One idea. Two languages.',46,'Pop','#9a9a9a')}${textEl(540,405,'فكرة واحدة. بلغتين.',52,'Cai','#9a9a9a')}</g>`; }
+  else if(t<S3){ out+=editBeat(SPECS[2],Math.max(t,SPECS[2].t0-1),cur); out+=editBeat(SPECS[3],Math.max(t,SPECS[3].t0-1),cur); }
+  else if(t<END){ out+=finale(t,cur); }
+  if(t<END) out+=cursor(cur.x,cur.y,cur.k);
+  out+=endCard(t);
+  document.getElementById('c').innerHTML=out;
+}
+// cursor state depends on history, so allow sequential rendering only
+window.render=render; window.TOTAL=TOTAL;
+render(0);
+</script></body></html>
