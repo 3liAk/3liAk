@@ -1,6 +1,10 @@
 import json, base64, sys
+import os
+HERE=os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE,'..','scripts'))
 import glyphs
-FD='../fonts/'
+# folder holding unpacked fontsource packages: npm pack @fontsource/poppins @fontsource/cairo, then untar
+FD=os.environ.get('FONT_DIR', os.path.join(HERE,'fonts'))+'/'
 P=FD+'poppins/package/files/poppins-latin-800-normal.woff2'
 C=FD+'fontsource-cairo-5.3.0/package/files/cairo-arabic-800-normal.woff2'
 words={'fire':('fire',P),'nar':('نار',C),'coffee':('coffee',P),'qahwa':('قهوة',C),'long':('long',P),'tawil':('طـويل',C)}
