@@ -16,6 +16,8 @@ instead of from nothing.
 - `references/reel-format.md` — how the reference videos are built (timing, screen, end card) and the bilingual formats for this channel.
 - `references/ingest-log.md` — which reference videos have been studied. Add a row for each new video you study.
 - `scripts/extract_frames.sh` — turns a video into a frame grid (contact sheet) you can view with the Read tool.
+- `scripts/glyphs.py`, `compose.py`, `mock.py` — Arabic mockup generator. It shapes the word with HarfBuzz using the bundled Cairo font (`assets/`, OFL licence), so joins and letter forms are real. Every glyph is split into contours (each dot is its own contour), so you can drop a dot or loop and draw a replacement in font units. `python3 mock.py sheet.html` writes the SVGs to `mockups/` plus a review sheet. Needs `pip install fonttools brotli uharfbuzz`.
+- `mockups/` — mockups made so far, and the verdict on each (see the end of `arabic-adaptation.md`).
 
 ## Workflow A — user sends new reference videos
 
@@ -30,7 +32,7 @@ instead of from nothing.
 1. Write out the word's meaning and 5–10 objects, actions or feelings tied to it.
 2. Look at every letter (in Arabic, look at the actual joined form the letter takes in this word, and at its dots) and ask: *which object already looks like this shape?* The best ideas change **one** letter, or move one part of a letter.
 3. Write at least 6 ideas, each using a different trick, then pick the best 2–3. Judge every idea with the test below and say plainly which ones fail.
-4. Show the winners as SVG mockups. Set the word in a real font (via `<text>` or a converted path), then draw only the changed letter as a custom path. Keep it black on white, adding at most one accent colour. That matches the reference style.
+4. Show the winners as SVG mockups (for Arabic, use `scripts/mock.py`; always include a small-size preview and the unedited word as a control). Set the word in a real font (via `<text>` or a converted path), then draw only the changed letter as a custom path. Keep it black on white, adding at most one accent colour. That matches the reference style.
 5. If the user asks for video, write the shot list using `reel-format.md`.
 
 ## The test (apply to every idea, including your own)

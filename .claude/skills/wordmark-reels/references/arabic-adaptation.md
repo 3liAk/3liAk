@@ -36,3 +36,17 @@ The reference tricks were built for Latin script. Arabic differs in four ways th
 
 If one brand needs both scripts, the idea should work in **both** with the *same object*.
 For example, the same cup in coffee/قهوة: the o in English, the ة in Arabic. A matching pair like that is the strongest content for this channel (see `reel-format.md`, format B).
+
+## Mockup results (v1, 2026-12-02, Cairo ExtraBold) — `mockups/arabic-mockups-v1.png`
+
+| Concept | Verdict | Why |
+|---|---|---|
+| قهوة: ة dots → 2 coffee beans | **Pass, the strongest** | Same count and same place as the dots, so ة still reads. At 32px the beans just look like dots. One edit. Brown accent. |
+| قط: ق dots → 2 cat eyes | **Pass** | Reads as a cat peeking over a wall (the ق body). One edit. Could be a cliché, but it works. |
+| قط: eyes + ط upright → tail | Weak | Two edits, and the curled upright reads more like a cane or a hook than a tail. |
+| هلال: ه loop → crescent (black) | Pass, but subtle | Still reads هلال. The crescent lies tips-down, so many viewers won't notice it without the reveal. Best as a video punchline. |
+| هلال: same crescent in gold | Risky | At small size the gold drops out and the word starts to read **حلال**. |
+| هلال: loop removed | **Fail** | It reads **حلال** ("halal"), a different word. |
+
+**Rule learned:** the inner loop of initial ه is what tells it apart from ح. Reshape it, recolour it, but never remove it.
+Before trusting an idea, check every edit at 90px or smaller, the size people see while scrolling.
