@@ -47,3 +47,8 @@ The strongest beats *move* letters with the tools, rather than redrawing them:
 - Pen-draw, then fill, is only one of the beats.
 **Rule for this channel:** each logo should end with the letters *doing* the word (spin, escape, snap into focus, fly away), not just showing an object.
 Reel 2 (`reel-template/reel3.html` → `videos/smart-logos-02.mp4`) uses this: undo (the arrow spins with an Angle readout), هروب (the dot of ب runs off screen with a dX readout, then peeks back in), focus (blurred until the o becomes a focus ring), حرية (the dots of ة become birds that fly).
+
+## User rule: end on a still logo (2026-12-02)
+The movement is only *how the logo is made*. Every scene must end with the finished logo **held still** (~1–1.7 s): no cursor, no editing tools, a slight ease-in zoom, then no motion.
+The final logo must work as a static logo on its own. A motion idea is only allowed if its frozen end state still tells the story (هروب: the dot stopped just outside ب with speed lines; حرية: the birds settled where the dots were).
+The reel ends with a still 2×2 grid of all the final logos, not a text card. Export each final logo with `reel-template/export_logos.js` (SVG + 3× PNG) into `logos/`.
