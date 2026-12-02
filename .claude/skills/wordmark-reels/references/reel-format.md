@@ -38,3 +38,12 @@ LOGO n — <word> / <Arabic word>       trick: T#
 - Arabic fonts with clean geometric shapes are closest to the reference look. Check the licence for each font before using it in published content.
 - Record at 1080×1920 even though the reference is 720p. TikTok compresses heavily.
 - Write the idea down before recording. The pen-tool step looks smooth only when the path is pre-planned. Re-trace a finished SVG for the recording.
+
+## Motion vocabulary (from the second look at reels #1–#3)
+
+The strongest beats *move* letters with the tools, rather than redrawing them:
+- **Rotate with the bounding-box handle**, showing an `Angle: 63.79°` readout by the cursor (killed: the i is laid flat; broken: "ken" rotated one letter at a time).
+- **Drag**, showing a `dX / dY` readout.
+- Pen-draw, then fill, is only one of the beats.
+**Rule for this channel:** each logo should end with the letters *doing* the word (spin, escape, snap into focus, fly away), not just showing an object.
+Reel 2 (`reel-template/reel3.html` → `videos/smart-logos-02.mp4`) uses this: undo (the arrow spins with an Angle readout), هروب (the dot of ب runs off screen with a dX readout, then peeks back in), focus (blurred until the o becomes a focus ring), حرية (the dots of ة become birds that fly).

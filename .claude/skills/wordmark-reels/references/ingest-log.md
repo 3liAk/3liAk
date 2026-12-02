@@ -17,3 +17,6 @@ Each reference video studied, so nothing is analysed twice. Add a row per new vi
 | 11 | 2026-12-02 | logomaker.vn reel | bamboo, MOTHER, fish, Shark | **repeat of #9** |
 | 12 | 2026-12-02 | logomaker.vn reel | GUN, bird, Rain, SANDALS, slow | new |
 | 13 | 2026-12-02 | logomaker.vn reel | CAT cutout, SPACE, shoot, OCEAN, PARIS | new |
+| 14 | 2026-12-02 | logomaker.vn reel | BOXING, killed, broken, swim, HEAVY | **repeat of #1**. New detail: motion (see reel-format.md) |
+| 15 | 2026-12-02 | logomaker.vn reel | SHADOW, Orange, growth, swan, pilot | **repeat of #3** |
+| 16 | 2026-12-02 | logomaker.vn reel | umbrella, STEPS, KICK, HELP, foot | **repeat of #2** |
